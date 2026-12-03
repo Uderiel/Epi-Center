@@ -1,3 +1,41 @@
+## Room F — all approved decor and furniture interactions wired and verified2026-12-02
+
+The owner explicitly confirmed that all appearance/furniture proposals are approved. Earlier statements that those proposals remained unapproved are superseded. All listed decor is in the actual shared room description. Examination,current-appearance mirror,actual owner-specific live service terminal,two customer seats and stand/departure handling are wired through native/menu/natural-language controls. Saved posture survives reload and accepted humanoid restoration;leaving F releases the seat. A single examination selector/button and contextual sit/stand button preserve the compact service panel.
+
+Current verification:**763 checks across41 suites and25 phone workflows**,zero browser errors,current source stable;receipt `repository-room-f-approved-furnishings-final`,work/room-f-approved-furnishings/summary.json. Existing consultation/payment/optional-restoration,wall-art/friend provenance,Room E storage/gates and corridor regressions pass. Frozen release Bible hashes are unchanged. This completes the approved local Room F room/service/furnishing increment;no commit or publication. New cursed-item providers remain separate future content,not unfinished approved furniture work. Next established room:Room G,Spectra’s conversion suite.
+
+## Room F consultation and optional restoration — current local increment2026-12-02
+
+The approved flow is wired through actual Reception assessment,Anya’s physical C–D–E–F escort,control assessment,existing Erin persuasion,original-player response,direct-contact paid timing and a separate optional appearance choice. Same heels,earned mastery/progress/resources and receipts are preserved. No numeric influence reset is introduced:an inactive detached anchor cannot control the player while the retained appearance remains. Restoration is always offered and only accepted restoration reverses it.
+
+One compact current-step service panel and contextual natural-language input share the native controller. AI-off dialogue varies by actual stage/knowledge;original appearance is known only after observed restoration. Actual unworn Erin heels and held unbound Priya flats support free item inquiry;the paid removal outcome remains Erin-specific. No universal cure,new gothic item,multiplayer server or publication is claimed.
+
+Authoritative implementation/limits:FORM-REPOSITORY-ROOM-F-IMPLEMENTATION.md. Current machine verification and phone results:work/repository-room-f-runtime/summary.json and browser.json. Final completion requires a successful current workflow receipt;candidate results are not reused for changed source.
+
+## Room E approved gate and storage systems — locally verified2026-12-02
+
+The owner supplied the final gate contract. **Epic: one rune-only gate** for Lee,Aniya,Anya. **Legendary gate1: the same rune-only check. Legendary gate2: one live drop of blood from an obsidian pinprick panel plus the same operator’s optic scan.** The pinprick heals; no new damage, resource refill or blood inventory item is granted. **Spectra has an explicit trusted bypass for both Legendary gates.** No biometric scan is required at the first gates. Current native controller/UI/text and saved visit records enforce gate order, original worn ownership, same-operator samples and invalidation of earlier candidate unlocks.
+
+All five form rarities digitize into progressively compressed cubes/miniature data discs at the appropriate D/E storage area and re-expand as the same original form on staff retrieval. Ownership,mastery,XP,resources and identities remain;legacy classified saves migrate without another charge/receipt. Missing rarity stays classification-pending. Ordinary Register C handovers and compulsory field overflow retain their actual rules.
+
+Room E is a cool basic-concrete sublevel with a **consultation corridor** linking D to F(Anya’s removal suite) and G(Spectra’s conversion suite). It has no elevator landing. Rune/biometric vault checks do not restrict this ordinary corridor;actual specialist escort and lockdown controls remain.
+
+Verification: **590checks across34suites and30phone workflows**,zero browser errors,source stable;receipt `repository-room-e-final-policy-second`,work/repository-room-e/summary.json. These are current final-policy results;earlier candidate runs do not define the final gate scheme. No paid call,owner-save use,commit or publication. This completes the approved local storage/gate systems increment,not a new Anya acquisition/form,multiplayer server or final illustrated room artwork. Next established review:Room F.
+
+## Room D staff monitoring and lockdown — approved and implemented locally2026-12-02
+
+The owner approved the Room D proposal and controlled lockdown exits. `repository-security.js` now supplies normal green/stable/cool server status, multi-screen algorithmic synchronization displays, aggregate storage counts and exact classification filters/sorts for rarity/archetype/gender/species/size, exterior recorded entry/exit cameras and explicit facility lockdown/release. Counts use actual stored records, exclude private ownership/character dossiers and do not invent multiplayer stock. Actual recorded denied attempts remain visible.
+
+Lockdown blocks new customer arrivals and unsupervised departure. Actual specialist escorts retain logged overrides through secured doors; available staff can supervise a one-use body-bound Lobby A exit. Release restores ordinary private-access guards. Existing service custody/payment/progress, Cstaff storage and compulsory field overflow remain intact. Anya physically walks C–D for quiet server rounds and returns, yielding to customers/reservations; Aniya reconciles actual totals and transfer receipts; Lee reuses actual access/footage review with exterior-event and lockdown context.
+
+Staff-only native/menu/text controls enforce actual authority. Existing NPC operators work natively. No playable Anya form/acquisition route was created: genuine staff-form use requires an authored source-identity adapter, and positive player-staff phone cases use a clearly labeled test-only adapter. A name, disguise, friendship score or copied save permission grants no authority. This is a completed local systems increment, not completion of Room D art or the whole Repository.
+
+Verification: **560 checks across31 suites and14 phone workflows**, zero browser errors; `work/repository-room-d/summary.json`, receipt `repository-room-d-final`. No paid model call, owner-save use, commit or publication. Next location sequence remains Room E High-Security Storage; broader stock, consignment, housing and parked form gaps stay open.
+
+## Active facility checkpoint — owner resumes Repository completion
+
+The owner parks full Layla development. Approved prototype code/design/evidence remain, but no complete playable sale offering or live stock is claimed. Remaining Layla work is itemizedD29–D45 with external dependenciesD27/D28. Current facility plan and next Reception C service/menu proposal:FORM-REPOSITORY-COMPLETION-PLAN.md. Actual standard checkout/storage,A/B interaction foundations and the approved chip core exist(38suites/727checks/13phone workflows;work/autonomous-chip-runtime/summary.json).The current chip catalogue is operational locally;ordinary Room Bform stock remains empty; F/G paid services, catalogue/consignment/procurement, ranking data and final layouts/art remain unfinished. Earlier “current/next” paragraphs below are chronological history, not the active build order. No new publication.
+
 ## Current universal form prices and Arousal scaling direction
 
 Owner sets Common3500/Uncommon7000/Rare14000/Epic28000/Legendary56000gold base prices. Shared helpers/quotes and shop/player display-price validation are locally implemented, preserving existing discounts, free storage and actual gold/ownership. Werewolf price is7000;2500is superseded. Owner also requires rarity-scaled Arousal and reality-based Common forms. The proposed Endurance/Willpower formula and230werewolf capacity remain review items; no runtime Arousal threshold/damage/migration change is claimed.

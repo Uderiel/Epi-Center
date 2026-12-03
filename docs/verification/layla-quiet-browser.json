@@ -1,0 +1,16 @@
+{
+  "scope": "Real clock/composer/reload wiring using a synthetic Layla body and near-threshold accumulated-time fixture, not a complete72-hour survival playthrough or production stock",
+  "checks": [
+    "actual private submission resets before its two conversation minutes can cross the mastery boundary",
+    "normal clock time and unsolicited encouragement preserve the streak",
+    "removal pauses actual clock credit and re-equipping preserves accumulated minutes",
+    "paused-and-resumed progress persists through save reload",
+    "crossing the actual threshold grants genuine mastery restores speech choice and preserves possessions",
+    "mastery survives reload and later ticks never duplicate the award"
+  ],
+  "errors": [],
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "generationRequests": 0,
+  "passed": true
+}

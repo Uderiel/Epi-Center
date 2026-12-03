@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    "mastered: actual appointment and connected corridor reach Elena without B3access",
+    "mastered: native release button/text ends indenture,preserves one artifact and survives reload",
+    "mastered: actual departure works after discharge,including permanent body binding",
+    "unmastered: actual appointment and connected corridor reach Elena without B3access",
+    "unmastered: native release button/text ends indenture,preserves one artifact and survives reload",
+    "unmastered: actual appointment refits the same artifact without new debt,job or mastery reset",
+    "unmastered: actual departure works after discharge,including permanent body binding",
+    "permanent: actual appointment and connected corridor reach Elena without B3access",
+    "permanent: native release button/text ends indenture,preserves one artifact and survives reload",
+    "permanent: actual departure works after discharge,including permanent body binding"
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Isolated slot3,preset paid intake account and earned form state only",
+    "Actual Elena actor,appointment,movement,release UI/text,retention and reload",
+    "Payment through a full career not asserted by this endpoint test",
+    "No live stock opening,paid AI or publication"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "realProvider": false,
+  "retainedActualProviderResponse": true,
+  "sourceRequestId": "43fda054-7b6a-436c-adca-1f8cefc5513b",
+  "newPaidRequests": 0,
+  "ownerSavesUsed": false,
+  "requests": [
+    {
+      "kind": "npc",
+      "actor": {
+        "id": "npc:nadia",
+        "name": "Nadia Voss",
+        "dossier": "You are Nadia Voss. Speak ONLY as Nadia Voss to Morgan. Deliver your own recorded natural-departure remark. Do not resume the old question as the player, thank yourself or take the player’s role. Do not speak as any other NPC. Asterisks depict actions, thoughts or inner dialogue, NEVER spoken words or commands. External NPCs cannot hear private narration. Forms may understand internal thoughts and imagery. Dreams remain dreams: never answer as if spoken, wake the player or urge sleep because of dream content. Only the game confirms physical actions. In mixed input, distinguish expressed words from narration. PUBLIC PLACE DIRECTORY: [\"Central Hub Spire\",\"Burke's Sweets\",\"Neko Cafe\",\"Applewood Apartments\",\"Technology Center\"]. Names are recorded; use the supplied venue descriptions for services/hours. Reviews and opening dates are unknown. Do not invent another venue; proposals are not bookings. Nadia Voss is a polished, confident adult with economical courteous speech and subtle condescension. Her dog Dart brings out her gentler side, but is present only when listed in the scene. Respond to the recorded event and actual visitor body; identity linkage exists only if explicitly recorded. Respect actual permissions and body capabilities. Do not turn a household or body event into an unrelated work assignment, greeting or physical action. Only the current response contract or recorded controller outcome establishes an offer.",
+        "communication": "Polished courteous adult speech, confident and economical; subtle condescension, no constant insults or villain speeches. No compulsory closing question. Current room facts establish props; character facts establish personal history. Earlier generated dialogue is not proof of new objects or biography. Preserve normal expression without filling these unknowns. Reply with actual spoken words in quotation marks, without physical staging or new actions. This turn is spoken dialogue only. Put the actual spoken answer in quotation marks; do not add visible actions, scenery, props or stage directions."
+      },
+      "scene": "{\"turn\":{\"speaker\":\"Nadia Voss\",\"addressee\":\"Morgan\",\"scope\":\"player\",\"latestMessage\":\"\",\"playerIdentity\":\"Morgan\",\"playerIsAddressee\":true,\"inputKind\":\"npc-initiative\",\"playerEmployment\":\"unrecorded; do not assume a visitor is an employee\",\"continuity\":\"Initiate your own recorded remark as the named NPC. There is no new player utterance to answer; never speak as the player.\"},\"contextVersion\":\"scene-contract-v1\",\"publicVenues\":[{\"name\":\"Burke's Sweets\",\"description\":\"Burke’s Sweets has a candy entrance, bakery display and customer-facing café/register. Its preparation/storage area is staff-only.\",\"hours\":\"Weekdays08:00–20:00; weekend hours not recorded\"},{\"name\":\"Neko Cafe\",\"description\":\"An updated cat-friendly cafe with wall booths, circular tables, a modern kitchen, a register and staff rooms.\",\"hours\":\"Monday–Friday: 24 hours; Saturday–Sunday: 09:00–17:00\"}],\"publicVenueNotes\":\"Reviews and opening dates are unrecorded\",\"visibleParticipants\":[{\"id\":\"npc:nadia\",\"name\":\"Nadia Voss\",\"perception\":\"same room\"}],\"physicalContext\":{\"space\":\"Technology Center:3:F\",\"roomId\":\"F\",\"publicIdentity\":\"Morgan\",\"wornItems\":[],\"clothingKnowledge\":\"Only the listed items are recorded as worn; unlisted socks, shoes or garments are unknown, not implied.\",\"activeForm\":null,\"body\":null,\"property\":null,\"travelMode\":{\"id\":\"walk\",\"minutes\":8,\"stamina\":0},\"perspiration\":{\"playerVisible\":null,\"nearby\":[]},\"conversationRoles\":{\"speaker\":\"Nadia Voss\",\"addressee\":\"Morgan\",\"speakerIsPlayer\":false,\"addresseeHasOneBody\":true,\"addresseeCurrentBodyType\":\"human\",\"addresseeCurrentBodyLabel\":\"Morgan\",\"addresseeHasSeparateHumanBody\":false,\"bodyChangeSubject\":\"The player; an NPC does not transform unless an actual NPC change is recorded.\"},\"responseEvidence\":{\"version\":\"source-membership-v1\",\"recordedProps\":[\"desk\"],\"recordedPersonalHistory\":[],\"recordedPastStatements\":[],\"recordedPlayerPossession\":false,\"localRailServices\":\"Not authored; a player’s collection/story is not evidence of local transport services.\",\"recordedSurfaceTransfer\":false,\"historyAuthority\":\"Prior generated replies are conversation, not new canonical objects or biography. Unknown facts stay unknown; normal gestures and hypothetical stories remain possible.\"}},\"eventStatus\":\"unrecorded\",\"playerInput\":{\"expressed\":\"\",\"expressedChannel\":\"no new player utterance; NPC initiates\",\"narrationIsNotSpeech\":true},\"location\":\"Technology Center · Erin’s Reception\",\"room\":\"Erin’s Reception\",\"time\":\"Mon · 10:00\",\"currentForm\":null,\"visibleNPCs\":[\"Nadia Voss\"],\"eventOutcomeIsFinal\":false,\"conversation\":{\"mode\":\"npc-initiated\",\"topic\":\"natural-departure\",\"goal\":\"Close the actual conversation before departing. The schedule can be briefly delayed; no invented attendance or promise.\",\"outputMode\":\"speech-only\"},\"currentAppearance\":\"{\\\"age\\\":\\\"28\\\",\\\"gender\\\":\\\"Male\\\",\\\"hair\\\":\\\"Dark hair\\\"}\",\"characterState\":{\"activity\":\"At reception\",\"relationship\":0,\"household\":null},\"datingReadiness\":{\"eligible\":false,\"consentGranted\":false},\"carrierSocialPolicy\":{\"playerCarrier\":false,\"npcCarrier\":false,\"affinityGainsAllowed\":true,\"datingAllowed\":true,\"deeperRelationshipAllowed\":true,\"avoidProlongedContact\":false,\"refuseSharedPersonalItems\":false},\"relationship\":{\"entityId\":\"npc:nadia\",\"score\":0,\"threshold\":0,\"sign\":0,\"label\":\"Neutral\",\"guidance\":\"No strong familiarity is established by this score.\",\"limits\":\"Relationship is not permission, consent, undisclosed identity recognition, resource recovery or control. Actual schedules, access rules and resolved mechanics remain authoritative.\",\"reactions\":{\"positive\":[\"Actual reliable contributions and praise\"],\"negative\":[\"Recorded criticism, insults or aggression\"],\"controllerResolvedOnly\":true}},\"witnessedBodyChange\":null,\"loreDisclosureScope\":{\"version\":\"speaker-disclosure-v1\",\"speakerId\":\"npc:nadia\",\"authorLoreIncluded\":false,\"knowledgeDoesNotEqualDisclosure\":true,\"relationshipDoesNotGrantKnowledge\":true,\"technologyCenterEnquiry\":false,\"incidentDisclosureAllowed\":false,\"instructions\":\"Use only explicitly supplied, permitted speaker facts. Author-only lore is not public lore, NPC knowledge or player knowledge. Player theories, questions and earlier generated claims do not establish facts. Never fill knowledge gaps with a hidden explanation.\"},\"tone\":\"standard\"}\nFrom the south entrance, a clear central walkway leads north to Erin’s mahogany reception desk, parallel to the north wall. Leather armchairs and two small side tables flank the southern waiting area. East interior windows look into the sales cubicles. Richard’s office door is on the west wall.",
+      "message": "",
+      "event": "I need to get back to taking Dart home. Let me finish this thought with you, then I’ll have to go.",
+      "history": [],
+      "requestId": "c148ff0e-0b7d-4f2d-8982-33c2f231a107",
+      "clientTimeoutMs": 120000
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "Native departure produces an NPC-initiative packet",
+    "Original valid paid reply passes once without authored fallback",
+    "Meaning and reason survive final rendering",
+    "Accepted generated speech persists through reload without regeneration"
+  ],
+  "delivered": {
+    "speaker": "Nadia Voss",
+    "text": "I need to take Dart home. Let me finish this thought.\n\nI appreciate our chat, but I really do need to get going now. It's been interesting talking with you. Take care!",
+    "at": 600,
+    "origin": "dialogue",
+    "initiative": true,
+    "initiativeTopic": "natural-departure",
+    "initiativeGoal": "Close the actual conversation before departing. The schedule can be briefly delayed; no invented attendance or promise.",
+    "recordedRoom": "From the south entrance, a clear central walkway leads north to Erin’s mahogany reception desk, parallel to the north wall. Leather armchairs and two small side tables flank the southern waiting area. East interior windows look into the sales cubicles. Richard’s office door is on the west wall.",
+    "dialogueTurnId": "5fa4dd75-f4c4-472d-b670-3b8bec8d2809",
+    "aiRequestId": "c148ff0e-0b7d-4f2d-8982-33c2f231a107",
+    "aiFailure": null,
+    "feedId": "feed-1",
+    "canonicalText": "I need to get back to taking Dart home. Let me finish this thought with you, then I’ll have to go.",
+    "preserveAuthored": false,
+    "aiFinishReason": null,
+    "aiTruncated": false,
+    "aiGenerated": true,
+    "aiModel": "TheDrummer/Cydonia-24B-v4.3",
+    "knowledgeRefs": [],
+    "knowledgeEventId": "legacy:nadia-delivery-isolated-qa:1",
+    "knowledgeOwnerId": "nadia-delivery-isolated-qa"
+  }
+}

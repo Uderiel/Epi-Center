@@ -1,0 +1,1257 @@
+{
+  "schema": 1,
+  "purpose": "Revisit existing tracker rows during development;surfacing does not approve,activate or complete deferred work.",
+  "items": {
+    "D01": {
+      "triggers": [
+        {
+          "locations": [
+            "underworld",
+            "underworld-research-center"
+          ]
+        },
+        {
+          "systems": [
+            "cure-acquisition",
+            "research-center"
+          ]
+        }
+      ]
+    },
+    "D02": {
+      "triggers": [
+        {
+          "systems": [
+            "cure-quest",
+            "infection-lifecycle"
+          ]
+        }
+      ]
+    },
+    "D03": {
+      "triggers": [
+        {
+          "systems": [
+            "acute-symptoms",
+            "disease-appearance"
+          ]
+        }
+      ]
+    },
+    "D04": {
+      "triggers": [
+        {
+          "systems": [
+            "npc-relationships",
+            "dating",
+            "npc-template"
+          ]
+        }
+      ]
+    },
+    "D05": {
+      "triggers": [
+        {
+          "locations": [
+            "pet-boutique",
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "nadia"
+          ]
+        },
+        {
+          "systems": [
+            "canine-relationship"
+          ]
+        }
+      ]
+    },
+    "D06": {
+      "triggers": [
+        {
+          "locations": [
+            "cherished-touch"
+          ]
+        },
+        {
+          "entities": [
+            "charity"
+          ]
+        },
+        {
+          "systems": [
+            "charity-coverage",
+            "charity-quests"
+          ]
+        }
+      ]
+    },
+    "D08": {
+      "triggers": [
+        {
+          "locations": [
+            "cherished-touch"
+          ]
+        },
+        {
+          "entities": [
+            "charity"
+          ]
+        },
+        {
+          "systems": [
+            "charity-coverage",
+            "charity-quests"
+          ]
+        }
+      ]
+    },
+    "D07": {
+      "triggers": [
+        {
+          "locations": [
+            "daily-needs",
+            "cherished-touch"
+          ]
+        },
+        {
+          "entities": [
+            "charity"
+          ]
+        },
+        {
+          "systems": [
+            "fatigue-help"
+          ]
+        }
+      ]
+    },
+    "D09": {
+      "triggers": [
+        {
+          "locations": [
+            "burkes-sweets"
+          ]
+        },
+        {
+          "entities": [
+            "tits"
+          ]
+        },
+        {
+          "systems": [
+            "baking-quests"
+          ]
+        }
+      ]
+    },
+    "D12": {
+      "triggers": [
+        {
+          "locations": [
+            "burkes-sweets"
+          ]
+        },
+        {
+          "entities": [
+            "tits"
+          ]
+        },
+        {
+          "systems": [
+            "baking-quests"
+          ]
+        }
+      ]
+    },
+    "D10": {
+      "triggers": [
+        {
+          "locations": [
+            "wet-lily-apartments"
+          ]
+        },
+        {
+          "entities": [
+            "tits"
+          ]
+        },
+        {
+          "systems": [
+            "nightlife",
+            "household-suppliers"
+          ]
+        }
+      ]
+    },
+    "D11": {
+      "triggers": [
+        {
+          "locations": [
+            "daily-needs",
+            "groceries-aplenty"
+          ]
+        },
+        {
+          "systems": [
+            "hub-businesses",
+            "shopkeeper-template"
+          ]
+        }
+      ]
+    },
+    "D13": {
+      "triggers": [
+        {
+          "entities": [
+            "kibbles"
+          ]
+        },
+        {
+          "systems": [
+            "canine-appearance"
+          ]
+        }
+      ]
+    },
+    "D14": {
+      "triggers": [
+        {
+          "systems": [
+            "danger-area",
+            "enemy-design"
+          ]
+        }
+      ]
+    },
+    "D15": {
+      "triggers": [
+        {
+          "systems": [
+            "multiplayer",
+            "authoritative-world",
+            "offline-simulation"
+          ]
+        }
+      ]
+    },
+    "D16": {
+      "triggers": [
+        {
+          "systems": [
+            "real-model-acceptance",
+            "continuous-play",
+            "ai-dialogue"
+          ]
+        }
+      ]
+    },
+    "D18": {
+      "triggers": [
+        {
+          "systems": [
+            "npc-appearance",
+            "form-appearance",
+            "appearance-alignment"
+          ]
+        }
+      ],
+      "status": "preserve-implemented-review-only",
+      "must_preserve": [
+        "Published approved18-profile alignment is implemented;only remaining unapproved proposals need review."
+      ]
+    },
+    "D19": {
+      "triggers": [
+        {
+          "systems": [
+            "portraits",
+            "character-images"
+          ]
+        }
+      ]
+    },
+    "D20": {
+      "triggers": [
+        {
+          "systems": [
+            "combat-resources",
+            "arousal-scaling",
+            "combat-tuning"
+          ]
+        }
+      ]
+    },
+    "D21": {
+      "triggers": [
+        {
+          "locations": [
+            "northern-forest"
+          ]
+        },
+        {
+          "systems": [
+            "forest",
+            "prey",
+            "werewolf-packs",
+            "hunting"
+          ]
+        }
+      ]
+    },
+    "D22": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository",
+            "northern-forest"
+          ]
+        },
+        {
+          "entities": [
+            "markus"
+          ]
+        },
+        {
+          "systems": [
+            "werewolf",
+            "forest",
+            "prey",
+            "werewolf-packs"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner explicitly parked the entire Markus form until a real forest/prey/pack environment exists.",
+        "Exclude him from opening sale stock;do not resume his development merely because the reminder appears."
+      ],
+      "next_action": "Surface the approved forest dependency and retained native mechanics. Carry the unfinished form explicitly;no broad full-completion claim while it remains pending."
+    },
+    "D23": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "systems": [
+            "repository-catalogue",
+            "repository-checkout"
+          ]
+        }
+      ]
+    },
+    "D25": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "systems": [
+            "repository-catalogue",
+            "repository-checkout"
+          ]
+        }
+      ]
+    },
+    "D26": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "systems": [
+            "repository-catalogue",
+            "repository-checkout"
+          ]
+        }
+      ]
+    },
+    "D24": {
+      "triggers": [
+        {
+          "locations": [
+            "pet-boutique"
+          ]
+        },
+        {
+          "entities": [
+            "preeti",
+            "pri",
+            "priya"
+          ]
+        },
+        {
+          "systems": [
+            "priya-cat-forms"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner explicitly deferred further cat-form work during Repository work;preserve implemented state."
+      ]
+    },
+    "D27": {
+      "triggers": [
+        {
+          "systems": [
+            "player-residence",
+            "player-housing"
+          ]
+        }
+      ]
+    },
+    "D28": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "player-residence",
+            "session-persistence"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Housing/debt activation requires actual residence,session and earning/repayment systems;do not invent a free residence or lock without repayment."
+      ]
+    },
+    "D29": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D30": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D31": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D32": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D33": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D34": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D35": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D36": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D37": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D38": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D39": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D40": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D41": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D42": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D43": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D44": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D45": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "layla-hamza",
+            "layla"
+          ]
+        },
+        {
+          "systems": [
+            "layla-lifecycle"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner parked Layla to complete Repository register/merchandise/service infrastructure first.",
+        "Retain approved components;do not interpret a reminder as permission to resume all Layla development."
+      ],
+      "next_action": "Recover the individual unfinished Layla requirement and dependency. Integrate applicable shared infrastructure;retain the parked remainder in scoped status until explicitly resumed."
+    },
+    "D46": {
+      "triggers": [
+        {
+          "locations": [
+            "going-out-of-business"
+          ]
+        },
+        {
+          "systems": [
+            "phone-acquisition"
+          ]
+        }
+      ]
+    },
+    "D47": {
+      "triggers": [
+        {
+          "locations": [
+            "leaf-and-laurel"
+          ]
+        }
+      ]
+    },
+    "D48": {
+      "triggers": [
+        {
+          "locations": [
+            "only-on-time"
+          ]
+        },
+        {
+          "systems": [
+            "delivery-service"
+          ]
+        }
+      ]
+    },
+    "D49": {
+      "triggers": [
+        {
+          "locations": [
+            "nip-tite-cosmetics",
+            "nip-tuck-cosmetics"
+          ]
+        },
+        {
+          "systems": [
+            "cosmetics-shop"
+          ]
+        }
+      ]
+    },
+    "D50": {
+      "triggers": [
+        {
+          "locations": [
+            "applewood-apartments",
+            "applewood"
+          ]
+        },
+        {
+          "systems": [
+            "apartment-building"
+          ]
+        }
+      ]
+    },
+    "D51": {
+      "triggers": [
+        {
+          "locations": [
+            "technology-center"
+          ]
+        },
+        {
+          "systems": [
+            "technology-building"
+          ]
+        }
+      ]
+    },
+    "D52": {
+      "triggers": [
+        {
+          "locations": [
+            "silver-shackle-casino",
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "aiko"
+          ]
+        },
+        {
+          "systems": [
+            "aiko-headband",
+            "cursed-item-checkout"
+          ]
+        }
+      ]
+    },
+    "D53": {
+      "triggers": [
+        {
+          "locations": [
+            "silver-shackle-casino"
+          ]
+        },
+        {
+          "systems": [
+            "casino-staffing",
+            "casino-economy",
+            "casino-service"
+          ]
+        }
+      ]
+    },
+    "D54": {
+      "triggers": [
+        {
+          "locations": [
+            "silver-shackle-casino"
+          ]
+        },
+        {
+          "entities": [
+            "crystal-mercer",
+            "daniel-mercer"
+          ]
+        },
+        {
+          "systems": [
+            "roulette-staff",
+            "mercer-household"
+          ]
+        }
+      ],
+      "sources": [
+        "docs/DANIEL-MERCER-CHARACTER-DESIGN.md",
+        "docs/DANIEL-IMPLEMENTATION.md"
+      ],
+      "must_preserve": [
+        "Crystal Mercer is a non-indentured roulette table attendant.",
+        "Daniel and Crystal share a loving five-year marriage and Applewood4C.",
+        "Floor,watch,age and appearance are not established in the inspected record."
+      ],
+      "next_action": "Bring Crystal's existing record into casino staff planning;draft the missing personal character/work/schedule details for review without replacing settled facts."
+    },
+    "D55": {
+      "triggers": [
+        {
+          "locations": [
+            "technology-center",
+            "silver-shackle-casino",
+            "cherished-touch",
+            "burkes-sweets"
+          ]
+        },
+        {
+          "entities": [
+            "richard",
+            "nadia",
+            "daniel-mercer"
+          ]
+        },
+        {
+          "systems": [
+            "payroll",
+            "compensation",
+            "casino-economy",
+            "promotions"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Unspecified wages remain undecided;do not infer zero or copy another role's rate.",
+        "Preserve actual existing approvals and distinguish wages,owner income and debt credit."
+      ]
+    },
+    "D56": {
+      "triggers": [
+        {
+          "locations": [
+            "technology-center"
+          ]
+        },
+        {
+          "systems": [
+            "office-staffing",
+            "third-floor-staff",
+            "sales-staff",
+            "marketing-staff"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Existing staff and owner-authored third-floor layout/work systems remain."
+      ]
+    },
+    "D57": {
+      "triggers": [
+        {
+          "locations": [
+            "cherished-touch"
+          ]
+        },
+        {
+          "entities": [
+            "charity"
+          ]
+        },
+        {
+          "systems": [
+            "shop-services",
+            "cherished-touch-services"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Audit remaining actual basic services;preserve working retail and separately deferred quests."
+      ]
+    },
+    "D58": {
+      "triggers": [
+        {
+          "locations": [
+            "cherished-touch"
+          ]
+        },
+        {
+          "systems": [
+            "enchanted-catalogue",
+            "replacement-items",
+            "enchanted-restock"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Keep approved enchanted products/effects/prices and real stock rules;no invented replacement catalogue."
+      ]
+    },
+    "D59": {
+      "triggers": [
+        {
+          "locations": [
+            "burkes-sweets",
+            "wet-lily-apartments"
+          ]
+        },
+        {
+          "entities": [
+            "tits"
+          ]
+        },
+        {
+          "systems": [
+            "bakery-routines",
+            "tits-routines"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Audit full work/off-duty coverage while preserving actual implemented routines and evidence."
+      ]
+    },
+    "D60": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository"
+          ]
+        },
+        {
+          "entities": [
+            "lee-singh",
+            "aniya-singh",
+            "anya-singh",
+            "spectra"
+          ]
+        },
+        {
+          "systems": [
+            "repository-staff",
+            "repository-services"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Preserve approved NPC designs/components;verify exact remaining facility integration instead of restarting them."
+      ]
+    },
+    "D61": {
+      "triggers": [
+        {
+          "locations": [
+            "applewood-apartments",
+            "wet-lily-apartments",
+            "gilded-key-apartments"
+          ]
+        },
+        {
+          "systems": [
+            "housing",
+            "hotels",
+            "residences",
+            "occupancy",
+            "character-home-placement"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Existing residences remain;no invented tenancy or free accommodation."
+      ]
+    },
+    "D62": {
+      "triggers": [
+        {
+          "locations": [
+            "form-repository",
+            "silver-shackle-casino"
+          ]
+        },
+        {
+          "systems": [
+            "npc-initialization",
+            "starting-inventory",
+            "starting-wardrobe",
+            "character-spawn",
+            "essential-staff"
+          ]
+        }
+      ],
+      "must_preserve": [
+        "Owner reports naked starting characters;verify physical starting garments/inventory rather than treating portraits as equipment.",
+        "No duplicate grants or overwriting existing owned/equipped state."
+      ]
+    },
+    "D63": {
+      "triggers": [
+        {
+          "locations": [
+            "Technology Center"
+          ]
+        },
+        {
+          "systems": [
+            "technology-center",
+            "sub-levels",
+            "private-lore"
+          ]
+        }
+      ]
+    },
+    "D64": {
+      "status": "deferred",
+      "triggers": [
+        {
+          "locations": [
+            "form-repository",
+            "cherished-touch"
+          ]
+        },
+        {
+          "entities": [
+            "charity"
+          ]
+        },
+        {
+          "systems": [
+            "room-e",
+            "legendary-storage",
+            "hidden-doorways",
+            "secret-access",
+            "tunnels",
+            "shared-tunnel"
+          ]
+        }
+      ],
+      "sources": [
+        "docs/FORM-REPOSITORY-CHERISHED-TOUCH-TUNNEL-DEFERRAL.md",
+        "rebuild/hub/cherished-touch.js",
+        "work/repository-room-e/OWNER-REQUIREMENTS.md"
+      ],
+      "must_preserve": [
+        "Room E hidden doorway is in the northern wall past the first gate toward Legendary storage; absent from the blueprint, not an elevator landing.",
+        "Both access points connect to the same tunnel; only Charity can expose the Cherished Touch private-storage access point.",
+        "Private author lore; public disclosure, tunnel layout and traversal are not established.",
+        "Tunnel development remains deferred until more owner details; preserve existing Charity reveal restrictions.",
+        "Only Lee or Aniya can provide Room E secret-entrance access with their own worn rune shackles/manacles and collar.",
+        "Only Lee,Aniya and Spectra know about Room E’s secret passage; knowledge alone does not authorize Spectra to open it; Anya is not a knowledge holder.",
+        "The F/G consultation corridor is distinct; naming/correcting it does not activate or remove security from D64."
+      ],
+      "next_action": "Surface D64 for either endpoint/tunnel work; recover private owner record and actual access controllers. Keep traversal and further tunnel design deferred until the owner supplies details."
+    }
+  }
+}

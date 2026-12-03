@@ -1,0 +1,9 @@
+{
+  "sourceRequestId": "e66ada29-0aef-488f-92e3-0c8e01649b0e",
+  "newPaidRequests": 0,
+  "currentFaults": [
+    "No such new work assignment is recorded. Keep the supplied departure reason without inventing a named project or campaign.",
+    "The staged phone is not recorded in the current physical scene. Keep normal expression without creating a prop."
+  ],
+  "passed": true
+}

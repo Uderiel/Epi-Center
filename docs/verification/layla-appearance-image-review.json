@@ -1,0 +1,21 @@
+{
+  "appearanceFields": 24,
+  "focusedAppearanceChecks": 18,
+  "schemaValid": true,
+  "image": "rebuild/hub/assets/character-art-review/layla-v3.png",
+  "sha256": "026d02c053b8a3f31bc05f0d5e25b8f42f04b2f64addd802479b94eacc7f7378",
+  "imageApproval": "Owner-approved V3, including corrected barefoot stance and physical stand",
+  "outfitExactDesignApproval": "accepted from v1",
+  "portraitConnected": false,
+  "stockCreated": false,
+  "published": false,
+  "referenceHistory": [
+    "layla-v1.png: original, foot pose correction requested",
+    "layla-v2.png: barefoot stance correction",
+    "layla-v3.png: physical stand and room visual consistency reference"
+  ],
+  "roomLayoutStandConsistencyRequired": true,
+  "roomLayoutImagesBuilt": false,
+  "portraitReferenceConnected": true,
+  "roomLayoutStandReferenceApproved": true
+}

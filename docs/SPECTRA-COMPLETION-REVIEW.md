@@ -1,3 +1,11 @@
+## Current Room G owner procedure and approved room —2026-12-02
+
+Current binding account:FORM-REPOSITORY-ROOM-G-IMPLEMENTATION.md. Spectra interweaves copper/components with her manifestation,overlays the mastered submitted form,and places wiring between tissue layers with3.5mm spinal charging/interface ports through the cervical nexus. Reversal removes components and restores the spine;advanced artificial-organ work adds five active minutes. Biomechanical brains cannot become bio-organic brains;direct Mecha Foundation creations are rejected for biological conversion. Full mastery remains mandatory. Ports are visible when back/neck exposure permits;actual physical cable connection can bypass computer security. The approved colder medical-table room,compact fixtures,read-only owner appointment console and thorough timed observer narrative are wired locally. Existing source statements below that call these current systems pending are historical. Current verification:work/repository-room-g/. No publication.
+
+## Current facility fee integration — 2026-12-01
+
+Owner approved revised rarity base fees:removal1,000/2,000/4,000/8,000/16,000gold;conversion2,000/4,000/8,000/16,000/32,000gold.Shared pricing,read-only eligible discounts and public staff/Reception information are connected. Earlier price-undefined statements below are historical;conversion active durations5/10/15/20/25game minutes in either direction are separately approved and connected,with paused time excluded;native supported-target eligibility/outcomes/custody/payment/clock/return are now connected in repository-conversion.js. Unsupported item-specific profiles and charm/summon activation remain separate.No service is performed by this fee information. Current contract:FORM-REPOSITORY-SERVICE-PRICING-PROPOSAL.md.
+
 # Spectra — NPC template review
 
 Current owner-directed character: Spectra, after Anya's spoken design review. Unpublished. Her character design is closed for this stage. The persistent actor, approved portrait, local dialogue/relationship/contact boundaries and family-peer routes are now implemented locally; conversion services, charm inventory/summoning and final facility acceptance remain separate. No publication has occurred. Continue one section at a time aloud; the owner is driving. Do not request repeat approval for established facts.
@@ -113,7 +121,7 @@ Spectra can intermittently become physical and selectively solidify. During form
 
 **Explicit owner clarification:** the player removes the form and submits the unequipped form for conversion. The player is **not wearing it** while Spectra works. Her spectral overlay, entry and selective solidity act on that submitted form, not on the player's occupied body. Descriptions must not imply she modifies implants inside a player currently wearing it, narrate bodily sensations from an unworn form as the player's own, or automatically equip the result. Form ownership, actual custody, existing removal/binding restrictions and the submitted form's precise identity must remain authoritative. Payment/service initiation uses that removed-form workflow; the service never silently removes a currently equipped or locked form.
 
-This is an approved description of her specialist method, not a completed conversion controller. Exact eligibility, implant provenance, ownership, prices, timing, outcomes, limitations and specialist access will be reconciled during the appropriate character/facility sections. No unrestricted possession, player mind control, new implant stock or equipment is inferred.
+This is an approved description of her specialist method, not a completed conversion controller. Fees and active-work durations are now settled in the current facility contract above.Owner subsequently approved preserving identity/ownership/rarity/basic mastery and unspentXP,resetting upgrade tiers/bonuses/abilities,and refunding actual spentXP.Owner also approved same species/shape/nonweightdimensions/baseattributes/resourcecaps with5percentheaviercyberneticconstruction,biologicalbaseline restored on reverse,no stacking.The result/weight planner is read-only.Full initial mastery is now explicitly binding before either conversion direction and enforced in target estimates.Remaining explicit form restrictions,limitations,custody and actual conversion completion remain part of facility service integration.No conversion-core prerequisite is approved. No unrestricted possession, player mind control, new implant stock or equipment is inferred.
 
 ### Attribute allocation — owner approved, runtime pending
 
@@ -154,7 +162,7 @@ Spectra cannot die. On combat defeat she dissipates out of the encounter and sur
 
 Latest explicit owner recovery rule: for **three in-game days after defeat** she cannot conduct either standard-to-cybernetic or cybernetic-to-standard form conversions. Use an absolute saved game-clock expiry, defeat timestamp plus 4,320 game minutes. No real-time three-day wait, supply/feeding requirement, new death mechanic or automatic resource refill is authored. Normal victorious return alone does not trigger this defeat-specific downtime. At expiry, this recovery gate clears; other actual service/ownership/availability gates still apply. Do not silently suspend the family's other services or assign extra restrictions to her social/backup duties.
 
-Conversion UI/text/quotes must report actual temporary unavailability consistently and preserve submitted forms/ownership. An already-running conversion pauses with progress and custody retained under the latest approved continuation rule; no extra charge, instant finished conversion or destroyed customer form is inferred. Recovery timing and dissipation are approved design, not implemented service behavior.
+Conversion UI/text/quotes must report actual temporary unavailability consistently and preserve submitted forms/ownership. An already-running conversion pauses with progress and custody retained under the latest approved continuation rule; no extra charge, instant finished conversion or destroyed customer form is inferred. The native conversion controller now enforces the actual recovery expiry and pauses custody/progress without a second charge;actual charm/summon battle activation remains separate.
 
 ### Passive charm scope — owner approved
 
@@ -166,7 +174,7 @@ The owner approved deliberate invocation while the actual necklace is worn, spen
 
 ### Conversion interruption — owner approved; service dependency
 
-The owner approved pausing an active conversion during a valid summon: retain the submitted form securely and retain completed progress; resume after Spectra returns. If defeated, her existing three-game-day recovery blocks resuming until expiry. This does not create a booking, conversion price/duration or asynchronous job controller. Those remain part of Repository facility design. No conversion is performed on a wearing player.
+The owner approved pausing an active conversion during a valid summon: retain the submitted form securely and retain completed progress; resume after Spectra returns. If defeated, her existing three-game-day recovery blocks resuming until expiry. This does not create a booking or asynchronous job controller.The later approved prices/durations above do not supply that missing controller. No conversion is performed on a wearing player.
 
 ### Combat resource maxima — approved shared formula replaces rejected isolated pool
 
@@ -221,7 +229,7 @@ The written character template is closed for this stage. Exact unauthored physic
 | 5 Home/belongings | Downstairs sculptures and private journal; interests, ambition and worry | Dialogue facts implemented; exact private placement/procurement remains facility work |
 | 6 Wardrobe/care/diet | Spectral battle garb, no ordinary physical-needs routine | Portrait and needs exemptions implemented; no invented garment upkeep, food or sleep |
 | 7 Relationships/social agency | Slow rolling gains, weekly sculpture reward, boundaries, aunt-like guidance and consultant-partner ties; no dating; +90 player touch and familiar family comfort | Ledger, actual gifts, player handclasp/hug controller, directed speech and all six staff-pair routes implemented; autonomous family physical comfort remains an unwired approved action |
-| 8 Work/public life | Converts only removed/submitted forms; pauses during summon | No paid conversion or quote controller until facility design |
+| 8 Work/public life | Converts only removed/submitted forms; pauses during summon | Native supported-form conversion quote/payment/clock/return is connected;charm/summoning and whole facility acceptance remain separate |
 | 9 Special reward/combat | +100 necklace, one Underworld summon, retained item and post-use two-world spirit sense; two signature moves; nonlethal defeat and three-day conversion downtime | Approved design, not playable reward/summon/combat service; requires spectral-opponent and ally encounter adapters |
 | 10 AI/dialogue | Selected scar fragments, no premature secrets, no invented events/items/services | Topic/tier packet and validation paths implemented; rejected replies preserve authored text; history and stale-result boundaries tested |
 | 11 Persistence | Stable actor, player/appearance-specific recognition and saved timers | Actor damage, social receipts, daily/weekly caps and backup location persist locally; future item/service state not fabricated |

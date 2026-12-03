@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "focusedPassed": 355,
+  "focusedSuites": 19,
+  "browserPassed": 4,
+  "scope": "Approved NPC section4source daily rhythm, boundary projection and native private schedule/sleep replies",
+  "evidence": [
+    "aiko-rhythm-tests.json",
+    "aiko-rhythm-browser.json"
+  ],
+  "limits": [
+    "Source timetable is not actual venue attendance, sleeping, travel, eating or pay",
+    "No owner save, paid model call or publication"
+  ]
+}

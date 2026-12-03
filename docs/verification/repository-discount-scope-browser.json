@@ -1,0 +1,16 @@
+{
+  "scope": "Real Reception form checkout and discount/disclosure helpers with synthetic QA form stock and voucher; no production stock",
+  "checks": [
+    "form checkout UI shows fixed price and offers no voucher button",
+    "actual form review charges the full7000base despite15percent courtesy",
+    "native form voucher attempt is refused and voucher remains available",
+    "actual cursed disclosure quote and register-goods quote retain20percent with the voucher",
+    "actual full-price payment grants one owned form without equipping or consuming the voucher",
+    "full-price receipt and retained voucher survive reload without duplicate payment"
+  ],
+  "errors": [],
+  "paidCalls": 0,
+  "ownerSavesUsed": false,
+  "generationRequests": 0,
+  "passed": true
+}

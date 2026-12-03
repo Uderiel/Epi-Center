@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "scope": "NPC relationship-card gift taste and native private reply; no gift reward or inventory controller",
+  "focusedPassed": 359,
+  "focusedSuites": 19,
+  "browserPassed": 2,
+  "evidence": [
+    "aiko-gifts-tests.json",
+    "aiko-gifts-browser.json"
+  ],
+  "limits": [
+    "Actual serving/consumption/gift event source remains deferred",
+    "No new reward, item grant, actor spawn, paid call, owner-save mutation or publication"
+  ]
+}

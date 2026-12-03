@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks": [
+    "real pickup button performs one saved risky choice and records refusal without taking drink stock",
+    "live feed shows actual refusal and first infraction starts override without a daily fine",
+    "reload preserves both decision and original override expiry",
+    "typed pickup during override cannot reroll,repeat refusal or collect the drink",
+    "institutional override time does not advance the eligible Aiko decision clock",
+    "after override expiry typed pickup finishes the real order without rerolling the resolved refusal"
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Isolated slot3,QA contract/staff/customer/drink stock",
+    "No live casino actors,stock activation,paid AI or publication"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "totalPassed": 359,
+  "suites": [
+    {
+      "suite": "ai-context",
+      "passed": 65,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/ai-context-gifts.log"
+    },
+    {
+      "suite": "aiko-capabilities",
+      "passed": 4,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-capabilities-gifts.log"
+    },
+    {
+      "suite": "aiko-care",
+      "passed": 11,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-care-gifts.log"
+    },
+    {
+      "suite": "aiko-casino-contract",
+      "passed": 8,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-casino-contract-gifts.log"
+    },
+    {
+      "suite": "aiko-control",
+      "passed": 11,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-control-gifts.log"
+    },
+    {
+      "suite": "aiko-persona",
+      "passed": 27,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-persona-gifts.log"
+    },
+    {
+      "suite": "appearance-alignment",
+      "passed": 18,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/appearance-alignment-gifts.log"
+    },
+    {
+      "suite": "current-appearance",
+      "passed": 18,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/current-appearance-gifts.log"
+    },
+    {
+      "suite": "equipment-storage",
+      "passed": 30,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/equipment-storage-gifts.log"
+    },
+    {
+      "suite": "form-minds",
+      "passed": 43,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-minds-gifts.log"
+    },
+    {
+      "suite": "form-origins",
+      "passed": 17,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-origins-gifts.log"
+    },
+    {
+      "suite": "form-presence",
+      "passed": 28,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-presence-gifts.log"
+    },
+    {
+      "suite": "layla-capabilities",
+      "passed": 7,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/layla-capabilities-gifts.log"
+    },
+    {
+      "suite": "layla-persona",
+      "passed": 9,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/layla-persona-gifts.log"
+    },
+    {
+      "suite": "repository-retail",
+      "passed": 9,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/repository-retail-gifts.log"
+    },
+    {
+      "suite": "resistance-availability",
+      "passed": 8,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/resistance-availability-gifts.log"
+    },
+    {
+      "suite": "aiko-enforcement",
+      "passed": 26,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-enforcement-gifts.log"
+    },
+    {
+      "suite": "aiko-retention",
+      "passed": 10,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-retention-gifts.log"
+    },
+    {
+      "suite": "aiko-rhythm",
+      "passed": 10,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-rhythm-gifts.log"
+    }
+  ]
+}

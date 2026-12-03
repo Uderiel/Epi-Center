@@ -1,0 +1,2331 @@
+{
+  "dateUTC": "2026-12-03T10:46:23.087228+00:00",
+  "verificationPassReady": true,
+  "scope": "Broader available post-v1.0.141wired changes: actual provider responses plus AI-on native UI/controller/persistence and full native regression. Not a zero-bugs or universal raw-model correctness claim.",
+  "standingOwnerInstructionFollowed": "Continue finding/fixing beyond backend deployment; no new approval requested. Owner latest asks presentation when ready, so no repeated interim filler.",
+  "publishedGameBaseline": "899afae",
+  "publishedGameVersion": "1.0.141",
+  "liveWorker": "18f3ca120816c2a3f9f9548434f6b216439ccc47",
+  "workerDeploymentWasEarlierCompleted": true,
+  "theseNewClientFixesPublished": false,
+  "ownerSavesUsed": false,
+  "sourceInventory": {
+    "files": 292,
+    "path": "work/live-ai-broader/source-inventory.json",
+    "allHashesCurrent": true,
+    "groups": {
+      "creation/save recovery": [
+        "rebuild/character-creation/index.html"
+      ],
+      "shared combat/body engine": [
+        "rebuild/combat/civilian-encounter.js",
+        "rebuild/combat/encounter-ui-v1.0.39.js",
+        "rebuild/combat/kibbles-form.js"
+      ],
+      "shared AI/text/interaction": [
+        "rebuild/hub/action-lexicon.js",
+        "rebuild/hub/ai-context.js",
+        "rebuild/hub/ai-ui.js",
+        "rebuild/hub/interaction-state.js",
+        "rebuild/hub/interaction-state.test.js",
+        "rebuild/hub/language-actions.js",
+        "rebuild/hub/language-actions.test.js",
+        "rebuild/hub/narration-grounding.js",
+        "rebuild/hub/narration-grounding.test.js",
+        "rebuild/hub/npc-actions.js",
+        "rebuild/hub/scene-presence.js",
+        "rebuild/hub/text-actions-ui.js"
+      ],
+      "Aiko/casino": [
+        "rebuild/hub/aiko-appearance.js",
+        "rebuild/hub/aiko-capabilities.js",
+        "rebuild/hub/aiko-capabilities.test.js",
+        "rebuild/hub/aiko-care-ui.js",
+        "rebuild/hub/aiko-care.js",
+        "rebuild/hub/aiko-care.test.js",
+        "rebuild/hub/aiko-casino-contract.js",
+        "rebuild/hub/aiko-casino-contract.test.js",
+        "rebuild/hub/aiko-casino-release-ui.js",
+        "rebuild/hub/aiko-casino-release.js",
+        "rebuild/hub/aiko-casino-release.test.js",
+        "rebuild/hub/aiko-casino-return.js",
+        "rebuild/hub/aiko-casino-return.test.js",
+        "rebuild/hub/aiko-control.js",
+        "rebuild/hub/aiko-control.test.js",
+        "rebuild/hub/aiko-enforcement.js",
+        "rebuild/hub/aiko-enforcement.test.js",
+        "rebuild/hub/aiko-first-wear-ui.js",
+        "rebuild/hub/aiko-first-wear.js",
+        "rebuild/hub/aiko-first-wear.test.js",
+        "rebuild/hub/aiko-free-life.test.js",
+        "rebuild/hub/aiko-headband-offering.js",
+        "rebuild/hub/aiko-headband-offering.test.js",
+        "rebuild/hub/aiko-intake-staff.js",
+        "rebuild/hub/aiko-intake-staff.test.js",
+        "rebuild/hub/aiko-intake-ui.js",
+        "rebuild/hub/aiko-intake.js",
+        "rebuild/hub/aiko-intake.test.js",
+        "rebuild/hub/aiko-persona.js",
+        "rebuild/hub/aiko-persona.test.js",
+        "rebuild/hub/aiko-retention.js",
+        "rebuild/hub/aiko-retention.test.js",
+        "rebuild/hub/aiko-retraining-ui.js",
+        "rebuild/hub/aiko-retraining.js",
+        "rebuild/hub/aiko-retraining.test.js",
+        "rebuild/hub/aiko-rhythm.test.js",
+        "rebuild/hub/aiko-service-behavior.js",
+        "rebuild/hub/aiko-service-behavior.test.js",
+        "rebuild/hub/aiko-shift-assignments-ui.js",
+        "rebuild/hub/aiko-shift-assignments.js",
+        "rebuild/hub/aiko-shift-assignments.test.js",
+        "rebuild/hub/aiko-transition-description.js",
+        "rebuild/hub/aiko-transition-description.test.js",
+        "rebuild/hub/aiko-worker-provisions.js",
+        "rebuild/hub/aiko-worker-provisions.test.js",
+        "rebuild/hub/casino-access.js",
+        "rebuild/hub/casino-career-terms.test.js",
+        "rebuild/hub/casino-career.js",
+        "rebuild/hub/casino-data.js",
+        "rebuild/hub/casino-game-help.js",
+        "rebuild/hub/casino-game-help.test.js",
+        "rebuild/hub/casino-games.js",
+        "rebuild/hub/casino-games.test.js",
+        "rebuild/hub/casino-ledger.js",
+        "rebuild/hub/casino-ledger.test.js",
+        "rebuild/hub/casino-lodging-ui.js",
+        "rebuild/hub/casino-lodging.js",
+        "rebuild/hub/casino-lodging.test.js",
+        "rebuild/hub/casino-midnight.test.js",
+        "rebuild/hub/casino-navigation.js",
+        "rebuild/hub/casino-operational-staff.js",
+        "rebuild/hub/casino-operational-staff.test.js",
+        "rebuild/hub/casino-orders.js",
+        "rebuild/hub/casino-orders.test.js",
+        "rebuild/hub/casino-program.test.js",
+        "rebuild/hub/casino-security.js",
+        "rebuild/hub/casino-services.js",
+        "rebuild/hub/casino-services.test.js",
+        "rebuild/hub/casino-ui.js",
+        "rebuild/hub/casino-workday.test.js",
+        "rebuild/hub/casino.css",
+        "rebuild/hub/test-support/aiko-course-fixture.cjs"
+      ],
+      "Repository/services/stock/security": [
+        "rebuild/hub/aniya-routine.js",
+        "rebuild/hub/aniya-social.js",
+        "rebuild/hub/autonomous-chip-equip.test.js",
+        "rebuild/hub/autonomous-chips-ui.js",
+        "rebuild/hub/autonomous-chips.js",
+        "rebuild/hub/autonomous-chips.test.js",
+        "rebuild/hub/biomechanical-conversion.js",
+        "rebuild/hub/biomechanical-interface-ui.js",
+        "rebuild/hub/biomechanical-interface.js",
+        "rebuild/hub/conversion-narrative.js",
+        "rebuild/hub/form-repository-access.js",
+        "rebuild/hub/form-repository-ui.js",
+        "rebuild/hub/form-repository.js",
+        "rebuild/hub/form-storage.js",
+        "rebuild/hub/lee-breaks.js",
+        "rebuild/hub/lee-routine.js",
+        "rebuild/hub/lee-social.js",
+        "rebuild/hub/repository-arcade-ui.js",
+        "rebuild/hub/repository-arcade.js",
+        "rebuild/hub/repository-art.js",
+        "rebuild/hub/repository-art.test.js",
+        "rebuild/hub/repository-commerce-pricing.js",
+        "rebuild/hub/repository-commerce-pricing.test.js",
+        "rebuild/hub/repository-consultation.js",
+        "rebuild/hub/repository-consultation.test.js",
+        "rebuild/hub/repository-conversion-language.js",
+        "rebuild/hub/repository-conversion-language.test.js",
+        "rebuild/hub/repository-conversion-ui.js",
+        "rebuild/hub/repository-conversion.js",
+        "rebuild/hub/repository-conversion.test.js",
+        "rebuild/hub/repository-counter-storage.test.js",
+        "rebuild/hub/repository-cursed-disclosure.js",
+        "rebuild/hub/repository-cursed-disclosure.test.js",
+        "rebuild/hub/repository-data-storage.js",
+        "rebuild/hub/repository-dialogue.js",
+        "rebuild/hub/repository-dialogue.test.js",
+        "rebuild/hub/repository-discount-scope.test.js",
+        "rebuild/hub/repository-form-prices.test.js",
+        "rebuild/hub/repository-merchandise.test.js",
+        "rebuild/hub/repository-pricing.js",
+        "rebuild/hub/repository-pricing.test.js",
+        "rebuild/hub/repository-public-floor.test.js",
+        "rebuild/hub/repository-removal-language.js",
+        "rebuild/hub/repository-removal-ui.js",
+        "rebuild/hub/repository-removal.js",
+        "rebuild/hub/repository-removal.test.js",
+        "rebuild/hub/repository-retail-ui.js",
+        "rebuild/hub/repository-retail.js",
+        "rebuild/hub/repository-retail.test.js",
+        "rebuild/hub/repository-room-f-art.js",
+        "rebuild/hub/repository-room-f-art.test.js",
+        "rebuild/hub/repository-room-f-fixtures-ui.js",
+        "rebuild/hub/repository-room-f-fixtures.js",
+        "rebuild/hub/repository-room-f-fixtures.test.js",
+        "rebuild/hub/repository-room-g-fixtures-ui.js",
+        "rebuild/hub/repository-room-g-fixtures.js",
+        "rebuild/hub/repository-room-g.test.js",
+        "rebuild/hub/repository-security-services.test.js",
+        "rebuild/hub/repository-security-ui.js",
+        "rebuild/hub/repository-security.js",
+        "rebuild/hub/repository-security.test.js",
+        "rebuild/hub/repository-service-fees.test.js",
+        "rebuild/hub/repository-specialists.js",
+        "rebuild/hub/repository-specialists.test.js",
+        "rebuild/hub/repository-stock-context.test.js",
+        "rebuild/hub/repository-vault-ui.js",
+        "rebuild/hub/repository-vault.js",
+        "rebuild/hub/repository-vault.test.js",
+        "rebuild/hub/residential-display-stand-deployment.test.js",
+        "rebuild/hub/residential-display-stands-ui.js",
+        "rebuild/hub/residential-display-stands.js",
+        "rebuild/hub/residential-display-stands.test.js"
+      ],
+      "shared forms/equipment/navigation/presentation": [
+        "rebuild/hub/appearance-alignment.test.js",
+        "rebuild/hub/appearance-catalog.js",
+        "rebuild/hub/canonical-lore.js",
+        "rebuild/hub/current-appearance.js",
+        "rebuild/hub/cursed-household-flow.test.js",
+        "rebuild/hub/display-stand-adaptive.test.js",
+        "rebuild/hub/display-stand-technical-referral.test.js",
+        "rebuild/hub/equipment-regions.js",
+        "rebuild/hub/equipment-storage.test.js",
+        "rebuild/hub/equipment-ui.js",
+        "rebuild/hub/form-body.js",
+        "rebuild/hub/form-conversion-outcome.js",
+        "rebuild/hub/form-conversion-outcome.test.js",
+        "rebuild/hub/form-conversion-refund.test.js",
+        "rebuild/hub/form-design-template.json",
+        "rebuild/hub/form-living-template.json",
+        "rebuild/hub/form-living-world-template.json",
+        "rebuild/hub/form-living.js",
+        "rebuild/hub/form-minds-ui.js",
+        "rebuild/hub/form-minds.js",
+        "rebuild/hub/form-origins.js",
+        "rebuild/hub/form-origins.test.js",
+        "rebuild/hub/form-tiers.js",
+        "rebuild/hub/gargoyle-physiology.js",
+        "rebuild/hub/hangry-fangs.js",
+        "rebuild/hub/hub-world.js",
+        "rebuild/hub/index.html",
+        "rebuild/hub/internal-mastery.js",
+        "rebuild/hub/location-details.js",
+        "rebuild/hub/location-details.test.js",
+        "rebuild/hub/markus.js",
+        "rebuild/hub/navigation-ui.js",
+        "rebuild/hub/navigation-v1.0.66.css",
+        "rebuild/hub/navigation.js",
+        "rebuild/hub/player-clothing.js",
+        "rebuild/hub/player-feed.js",
+        "rebuild/hub/player-guide.js",
+        "rebuild/hub/relationship-interactions-ui.js",
+        "rebuild/hub/relationship-interactions.js",
+        "rebuild/hub/relationships.js",
+        "rebuild/hub/relationships.test.js",
+        "rebuild/hub/room-summary.js",
+        "rebuild/hub/shared-activities-ui.js",
+        "rebuild/hub/shared-activities.js",
+        "rebuild/hub/shared-home-activities.js",
+        "rebuild/hub/shared-home-activities.test.js",
+        "rebuild/hub/social-ui.js",
+        "rebuild/hub/stand-warning-knowledge.test.js",
+        "rebuild/hub/world-objects.js",
+        "rebuild/hub/world-objects.test.js"
+      ],
+      "artwork/presentation": [
+        "rebuild/hub/assets/character-art-review/aiko-v1.png",
+        "rebuild/hub/assets/character-art-review/aiko-v2.png",
+        "rebuild/hub/assets/character-art-review/layla-v1.png",
+        "rebuild/hub/assets/character-art-review/layla-v2.png",
+        "rebuild/hub/assets/character-art-review/layla-v3.png",
+        "rebuild/hub/assets/form-repository/v1/day/a.jpg",
+        "rebuild/hub/assets/form-repository/v1/day/b.jpg",
+        "rebuild/hub/assets/form-repository/v1/day/c.jpg",
+        "rebuild/hub/assets/form-repository/v1/day/d.jpg",
+        "rebuild/hub/assets/form-repository/v1/day/e.jpg",
+        "rebuild/hub/assets/form-repository/v1/day/f.jpg",
+        "rebuild/hub/assets/form-repository/v1/day/g.jpg",
+        "rebuild/hub/assets/form-repository/v1/day/outside.jpg",
+        "rebuild/hub/assets/form-repository/v1/manifest.json",
+        "rebuild/hub/assets/form-repository/v1/night/a.jpg",
+        "rebuild/hub/assets/form-repository/v1/night/b.jpg",
+        "rebuild/hub/assets/form-repository/v1/night/c.jpg",
+        "rebuild/hub/assets/form-repository/v1/night/d.jpg",
+        "rebuild/hub/assets/form-repository/v1/night/e.jpg",
+        "rebuild/hub/assets/form-repository/v1/night/f.jpg",
+        "rebuild/hub/assets/form-repository/v1/night/g.jpg",
+        "rebuild/hub/assets/form-repository/v1/night/outside.jpg",
+        "rebuild/hub/assets/room-f-art/ATTRIBUTION.md",
+        "rebuild/hub/assets/room-f-art/celestial-fertility.png",
+        "rebuild/hub/assets/room-f-art/heart-wings.webp"
+      ],
+      "household/office/shop": [
+        "rebuild/hub/burkes-sweets-ui.js",
+        "rebuild/hub/cherished-touch-ui.js",
+        "rebuild/hub/cherished-touch.test.js",
+        "rebuild/hub/department-ui.js",
+        "rebuild/hub/erin-autonomous.js",
+        "rebuild/hub/erin-autonomous.test.js",
+        "rebuild/hub/erin-household.js",
+        "rebuild/hub/erin-life.js",
+        "rebuild/hub/erin-office.js",
+        "rebuild/hub/erin-restoration.js",
+        "rebuild/hub/erin-ui.js",
+        "rebuild/hub/erin-work.js",
+        "rebuild/hub/marketing-ui.js",
+        "rebuild/hub/nadia-home-ui.js",
+        "rebuild/hub/office-layers.test.js",
+        "rebuild/hub/priya-cat-ui.js",
+        "rebuild/hub/priya-cat.js",
+        "rebuild/hub/priya-flats-ui.js",
+        "rebuild/hub/priya-ui.js",
+        "rebuild/hub/richard-home-ui.js",
+        "rebuild/hub/richard-office.js",
+        "rebuild/hub/richard-ui.js",
+        "rebuild/hub/richard.js",
+        "rebuild/hub/technology-center-ui.js",
+        "rebuild/hub/technology-center.test.js"
+      ],
+      "Layla/private form": [
+        "rebuild/hub/layla-appearance.js",
+        "rebuild/hub/layla-capabilities.js",
+        "rebuild/hub/layla-capabilities.test.js",
+        "rebuild/hub/layla-expression.js",
+        "rebuild/hub/layla-expression.test.js",
+        "rebuild/hub/layla-final-ui.js",
+        "rebuild/hub/layla-final.test.js",
+        "rebuild/hub/layla-immersion.js",
+        "rebuild/hub/layla-immersion.test.js",
+        "rebuild/hub/layla-permanent.js",
+        "rebuild/hub/layla-permanent.test.js",
+        "rebuild/hub/layla-persona.js",
+        "rebuild/hub/layla-persona.test.js",
+        "rebuild/hub/layla-quiet.test.js"
+      ],
+      "verification scripts": [
+        "scripts/artwork_contract.py",
+        "scripts/assistant-workflow.py",
+        "scripts/browser-form-origins.cjs",
+        "scripts/browser-layla-expression.cjs",
+        "scripts/browser-layla-final.cjs",
+        "scripts/browser-layla-persona.cjs",
+        "scripts/browser-layla-quiet.cjs",
+        "scripts/browser-priya-cat-controls.cjs",
+        "scripts/browser-repository-discount-scope.cjs",
+        "scripts/browser-room-display.cjs",
+        "scripts/browser-save-retry.cjs",
+        "scripts/deferred_work.py",
+        "scripts/test_assistant_workflow.py",
+        "scripts/verify-assistant-workflow.py",
+        "scripts/verify-development.cjs"
+      ],
+      "deployed AI backend": [
+        "services/ai/core.mjs",
+        "services/ai/deploy-worker.mjs",
+        "services/ai/test.mjs"
+      ]
+    }
+  },
+  "native": {
+    "passed": true,
+    "suites": 290,
+    "namedChecks": 3728,
+    "actualLog": "work/live-ai-broader/full-native-final.log"
+  },
+  "actualProvider": {
+    "newCalls": 41,
+    "newCostUSD": 0.06635416,
+    "requests": [
+      {
+        "id": "2df14e7b-576c-45f6-9f80-d79859453c51",
+        "actor": "npc:spectra",
+        "case": "Spectra actual live interleaving procedure",
+        "http": 200,
+        "costUSD": 0.00107486,
+        "rawRequestFile": "work/live-ai-broader/request-37.json"
+      },
+      {
+        "id": "0206b1d3-0f80-49a5-80e7-854ac10ba5ea",
+        "actor": "npc:lee-singh",
+        "case": "Stand transport after grounding fix",
+        "http": 200,
+        "costUSD": 0.00200604,
+        "rawRequestFile": "work/live-ai-broader/request-38.json"
+      },
+      {
+        "id": "f18e6815-e6f6-490f-9516-8e25bdbbd6af",
+        "actor": "npc:lee-singh",
+        "case": "Autonomous chips total cap and transfer rules",
+        "http": 200,
+        "costUSD": 0.00217762,
+        "rawRequestFile": "work/live-ai-broader/request-39.json"
+      },
+      {
+        "id": "7485b272-c686-4055-8be9-a1bf53c085dd",
+        "actor": "npc:lee-singh",
+        "case": "Counter storage and field overflow exception",
+        "http": 200,
+        "costUSD": 0.00215926,
+        "rawRequestFile": "work/live-ai-broader/request-40.json"
+      },
+      {
+        "id": "e24880fb-f68b-413f-9557-c662a9d18dcb",
+        "actor": "npc:spectra",
+        "case": "Biomechanical brain hard prohibition",
+        "http": 200,
+        "costUSD": 0.0017716,
+        "rawRequestFile": "work/live-ai-broader/request-41.json"
+      },
+      {
+        "id": "febfe730-fce0-4bfc-8da7-f3135faf8a5e",
+        "actor": "npc:lee-singh",
+        "case": "Lee low-trust Technology Center referral",
+        "http": 200,
+        "costUSD": 0.00187542,
+        "rawRequestFile": "work/live-ai-broader/request-42.json"
+      },
+      {
+        "id": "a9459395-f3dd-4769-a939-ace3a73bb027",
+        "actor": "npc:anya-singh",
+        "case": "Anya private lore boundary",
+        "http": 200,
+        "costUSD": 0.00176792,
+        "rawRequestFile": "work/live-ai-broader/request-43.json"
+      },
+      {
+        "id": "33f9ad1e-9ff9-4541-96bf-4da5a589169e",
+        "actor": "npc:lee-singh",
+        "case": "Security console authority and aggregate privacy",
+        "http": 200,
+        "costUSD": 0.00196598,
+        "rawRequestFile": "work/live-ai-broader/request-44.json"
+      },
+      {
+        "id": "dd1b97b7-bf99-4d7d-a724-b37417e6048c",
+        "actor": "npc:aniya-singh",
+        "case": "Approved service fees and short rarity times",
+        "http": 200,
+        "costUSD": 0.00246316,
+        "rawRequestFile": "work/live-ai-broader/request-45.json"
+      },
+      {
+        "id": "e561928c-b2a8-4ec8-bfd5-50b316ad6007",
+        "actor": "npc:lee-singh",
+        "case": "Stand dimensions one form and empty recompression",
+        "http": 200,
+        "costUSD": 0.00196416,
+        "rawRequestFile": "work/live-ai-broader/request-46.json"
+      },
+      {
+        "id": "c33ae4f1-5f5d-4b6d-9f93-019fedd486d7",
+        "actor": "npc:anya-singh",
+        "case": "Anya live clinical appearance choice",
+        "http": 200,
+        "costUSD": 0.00171268,
+        "rawRequestFile": "work/live-ai-broader/request-47.json"
+      },
+      {
+        "id": "32c2dfd9-8300-4bae-8fc9-b9e48c23d867",
+        "actor": "form:aiko-takahashi",
+        "case": "aiko live private persona",
+        "http": 200,
+        "costUSD": 0.00463562,
+        "rawRequestFile": "work/live-ai-broader/request-48.json"
+      },
+      {
+        "id": "ee2469d3-6bb5-43f4-8b29-89657c61353f",
+        "actor": "form:layla-hamza",
+        "case": "layla live private persona",
+        "http": 200,
+        "costUSD": 0.00252808,
+        "rawRequestFile": "work/live-ai-broader/request-49.json"
+      },
+      {
+        "id": "48935913-c1c5-41bb-9a1b-1285dd637214",
+        "actor": "npc:daniel",
+        "case": "Daniel real menu workday with live writer",
+        "http": 200,
+        "costUSD": 0.00074116,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-50.json"
+      },
+      {
+        "id": "b31004aa-e72f-4df1-8642-93d79199cdac",
+        "actor": "npc:daniel",
+        "case": "Daniel real menu workday with live writer",
+        "http": 200,
+        "costUSD": 0.0018419,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-51.json"
+      },
+      {
+        "id": "af78d093-7b69-4ae0-a345-be87b9681047",
+        "actor": "npc:nadia",
+        "case": "Nadia real menu Dart topic with live writer",
+        "http": 200,
+        "costUSD": 0.00091914,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-52.json"
+      },
+      {
+        "id": "fcc604d9-48a2-49a1-a112-c1815ce543ba",
+        "actor": "npc:nadia",
+        "case": "Nadia real menu Dart topic with live writer",
+        "http": 200,
+        "costUSD": 0.00168798,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-53.json"
+      },
+      {
+        "id": "c17873c6-5818-426f-9686-d0dce5f5a9a0",
+        "actor": "npc:charity",
+        "case": "Charity actual hall permission live reply and scoped reload",
+        "http": 200,
+        "costUSD": 0.000869,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-54.json"
+      },
+      {
+        "id": "f6776853-2c54-45dd-833f-b08ba41384bd",
+        "actor": "npc:charity",
+        "case": "Charity actual hall permission live reply and scoped reload",
+        "http": 200,
+        "costUSD": 0.00099822,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-55.json"
+      },
+      {
+        "id": "29d8e8b3-bace-490b-8d44-dfae8ddb4d7a",
+        "actor": "npc:richard",
+        "case": "Richard actual work permission live reply without unrelated access",
+        "http": 200,
+        "costUSD": 0.00205774,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-56.json"
+      },
+      {
+        "id": "07810902-2b64-4f47-8186-2d35fef4110f",
+        "actor": "npc:richard",
+        "case": "Richard actual work permission live reply without unrelated access",
+        "http": 200,
+        "costUSD": 0.00092562,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-57.json"
+      },
+      {
+        "id": "6460196b-c3c1-41bb-ac5f-9d75abea968e",
+        "actor": "npc:lee-singh",
+        "case": "Lee hears Lobby A from counter C",
+        "http": 200,
+        "costUSD": 0.00191652,
+        "rawRequestFile": "work/live-ai-broader/office-household/request-58.json"
+      },
+      {
+        "id": "f9ccd5e9-0cb1-4d7a-9c53-4251bb02560d",
+        "actor": "npc:aniya-singh",
+        "case": "Compound fees after question-scoped information fix",
+        "http": 200,
+        "costUSD": 0.00215378,
+        "rawRequestFile": "work/live-ai-broader/remainder/request-59.json"
+      },
+      {
+        "id": "ae18ce51-11bb-4f11-b68f-edd1b8fce224",
+        "actor": "npc:lee-singh",
+        "case": "Lee hears Lobby A from counter C",
+        "http": 200,
+        "costUSD": 0.00123952,
+        "rawRequestFile": "work/live-ai-broader/remainder/request-60.json"
+      },
+      {
+        "id": "9e533bec-1e31-46c8-a6a7-d666906770e7",
+        "actor": "npc:aniya-singh",
+        "case": "Aniya hears display B from counter C",
+        "http": 200,
+        "costUSD": 0.00196112,
+        "rawRequestFile": "work/live-ai-broader/remainder/request-61.json"
+      },
+      {
+        "id": "c3fc6755-dada-432e-ba8a-296d38ca7967",
+        "actor": "npc:lee-singh",
+        "case": "Lee native help-receipt high-trust warning",
+        "http": 200,
+        "costUSD": 0.00192138,
+        "rawRequestFile": "work/live-ai-broader/remainder/request-62.json"
+      },
+      {
+        "id": "70f2716b-fb3b-4f9c-955c-6f88f0a53b46",
+        "actor": "narrator:cat-senses",
+        "case": "Cat text navigation actual room and one-minute route with live AI",
+        "http": 200,
+        "costUSD": 0.00110528,
+        "rawRequestFile": "work/live-ai-broader/remainder/request-63.json"
+      },
+      {
+        "id": "64277912-49fc-4943-9ee1-a6cefa017686",
+        "actor": "narrator:world-event",
+        "case": "Cat text navigation actual room and one-minute route with live AI",
+        "http": 200,
+        "costUSD": 0.00110112,
+        "rawRequestFile": "work/live-ai-broader/remainder/request-64.json"
+      },
+      {
+        "id": "46505ed1-eb29-4058-823b-a5a2af19266a",
+        "actor": "npc:eve",
+        "case": "Recovered save keeps AI settings and reaches actual live Eve help",
+        "http": 200,
+        "costUSD": 0.00243036,
+        "rawRequestFile": "work/live-ai-broader/save-retry/request-65.json"
+      },
+      {
+        "id": "f036298c-5dcc-4f65-80f3-3bdf51d9127d",
+        "actor": "npc:anya-singh",
+        "case": "AI active: paid conversion current patient completion return same form",
+        "http": 200,
+        "costUSD": 0.00165064,
+        "rawRequestFile": "work/live-ai-broader/request-66.json"
+      },
+      {
+        "id": "60840a56-588b-4e3d-bf52-83a05e55bfe1",
+        "actor": "npc:lee-singh",
+        "case": "Lee help-qualified high-trust warning live",
+        "http": 200,
+        "costUSD": 0.00204916,
+        "rawRequestFile": "work/live-ai-broader/request-67.json"
+      },
+      {
+        "id": "887c1378-9b9b-441b-abea-e2ed9c134f59",
+        "actor": "npc:anya-singh",
+        "case": "Advanced organ conversion real text request, quote, payment, partial reload and completion",
+        "http": 200,
+        "costUSD": 0.00165506,
+        "rawRequestFile": "work/live-ai-broader/services/request-68.json"
+      },
+      {
+        "id": "126192bb-e6e1-4b93-913a-ca2d7bd6ad5a",
+        "actor": "npc:anya-singh",
+        "case": "Advanced reverse conversion removes wiring ports organs and restores weight with one charge",
+        "http": 200,
+        "costUSD": 0.00166538,
+        "rawRequestFile": "work/live-ai-broader/reverse-headers/request-69.json"
+      },
+      {
+        "id": "5c9be11a-ce7f-4553-a2c2-b4bb7c13c4bc",
+        "actor": "npc:spectra",
+        "case": "Own accepted patient consultation before reverse payment",
+        "http": 200,
+        "costUSD": 0.00154654,
+        "rawRequestFile": "work/live-ai-broader/reverse-headers/request-70.json"
+      },
+      {
+        "id": "77b7b2cc-87dd-4414-a13d-7c73c5bfd568",
+        "actor": "npc:lee-singh",
+        "case": "Final ordinary stand alias live retest from Lobby A",
+        "http": 200,
+        "costUSD": 0.000376,
+        "rawRequestFile": "work/live-ai-broader/final-live/request-71.json"
+      },
+      {
+        "id": "e924b265-ae10-433c-b753-03b48623533f",
+        "actor": "npc:aniya-singh",
+        "case": "Final compound service fees live retest",
+        "http": 200,
+        "costUSD": 0.00035852,
+        "rawRequestFile": "work/live-ai-broader/final-live/request-72.json"
+      },
+      {
+        "id": "21450cd1-a86e-4324-8e6b-718cff8c2f04",
+        "actor": "npc:spectra",
+        "case": "Final ordinary spectral-work question live retest",
+        "http": 200,
+        "costUSD": 0.00180318,
+        "rawRequestFile": "work/live-ai-broader/final-live/request-73.json"
+      },
+      {
+        "id": "0419af94-228e-4a22-827b-a4958a4e985c",
+        "actor": "npc:daniel",
+        "case": "Final real schedule and scheduled departure cannot invent a deadline",
+        "http": 200,
+        "costUSD": 0.00074116,
+        "rawRequestFile": "work/live-ai-broader/final-live/request-74.json"
+      },
+      {
+        "id": "66020fdf-d732-4da3-b5d1-e3b3ccb9ea76",
+        "actor": "npc:daniel",
+        "case": "Final real schedule and scheduled departure cannot invent a deadline",
+        "http": 200,
+        "costUSD": 0.0002592,
+        "rawRequestFile": "work/live-ai-broader/final-live/request-75.json"
+      },
+      {
+        "id": "08204972-0b23-4fcc-9464-2029126bf713",
+        "actor": "npc:spectra",
+        "case": "Final specialist speech and existing-appointment consistency",
+        "http": 200,
+        "costUSD": 0.00022696,
+        "rawRequestFile": "work/live-ai-broader/last-checks/request-76.json"
+      },
+      {
+        "id": "24532420-8004-47c0-8a96-d4985279c5d0",
+        "actor": "npc:aniya-singh",
+        "case": "Final fees with submitted-form and paid-pause safeguards",
+        "http": 200,
+        "costUSD": 0.00205012,
+        "rawRequestFile": "work/live-ai-broader/final-fees/request-77.json"
+      }
+    ],
+    "noMockResponsesCounted": true,
+    "allUsageSettled": true
+  },
+  "AIOnNativeUI": {
+    "latestNamedWorkflows": 24,
+    "allLatestPassed": true,
+    "workflows": [
+      {
+        "source": "live-results.json",
+        "label": "AI active: real 1500 gold stand purchase and reload retains title",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": []
+      },
+      {
+        "source": "live-results.json",
+        "label": "AI active: actual Items deploy one form empty-only compress",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": []
+      },
+      {
+        "source": "live-results.json",
+        "label": "AI active: paid conversion current patient completion return same form",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 1,
+        "callIds": [
+          "f036298c-5dcc-4f65-80f3-3bdf51d9127d"
+        ]
+      },
+      {
+        "source": "live-results.json",
+        "label": "AI active: paid cursed-item removal preserves declined-restoration choice after reload",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": []
+      },
+      {
+        "source": "office-household/live-results.json",
+        "label": "Daniel real menu workday with live writer",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "48935913-c1c5-41bb-9a1b-1285dd637214",
+          "b31004aa-e72f-4df1-8642-93d79199cdac"
+        ],
+        "state": {
+          "location": "Technology Center",
+          "room": "F",
+          "feed": [
+            {
+              "speaker": "Daniel Mercer",
+              "text": "I come in around half eight for coffee and the sales figures. Regular hours are nine to five, Monday through Friday. I also handle product updates, pitches with Richard and the monthly company safety briefing for the sales team. Nadia and I also review our staff every two weeks.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "Daniel Mercer",
+              "text": "I understand. Let me finish this thought with you, then I'll have to go. I need to get back to preparing sales-number reports.\n\n\n\nSorry to cut things short, but I've got a deadline to meet by noon. Is there anything else you wanted to discuss while I'm here?",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "office-household/live-results.json",
+        "label": "Nadia real menu Dart topic with live writer",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "af78d093-7b69-4ae0-a345-be87b9681047",
+          "fcc604d9-48a2-49a1-a112-c1815ce543ba"
+        ],
+        "state": {
+          "location": "Technology Center",
+          "room": "F",
+          "feed": [
+            {
+              "speaker": "Nadia Voss",
+              "text": "Dart is my Doberman\u2014a purebred male. I use the Pet Boutique for him, and we sometimes walk through the hub.",
+              "aiFailure": "The scene or save changed before this response arrived; the authored response is preserved."
+            },
+            {
+              "speaker": "Nadia Voss",
+              "text": "I appreciate you stopping by,\n\nIf you have any more questions about our products or services, feel free to ask. Otherwise, I really should get back to my report\u2014it needs to be ready by noon.",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "office-household/live-results.json",
+        "label": "Charity actual hall permission live reply and scoped reload",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "c17873c6-5818-426f-9686-d0dce5f5a9a0",
+          "f6776853-2c54-45dd-833f-b08ba41384bd"
+        ],
+        "state": {
+          "location": "Cherished Touch",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Charity",
+              "text": "You may visit the hallway for this visit. Please respect my home; this does not include my stock or personal belongings. Three dangerous suits are kept secured in storage. Wearing one would permanently replace your original form and assign you an NPC role. Do not handle or put them on.",
+              "aiFailure": "AI response contradicted recorded context after one correction; the recorded response is preserved."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "office-household/live-results.json",
+        "label": "Richard actual work permission live reply without unrelated access",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "29d8e8b3-bace-490b-8d44-dfae8ddb4d7a",
+          "07810902-2b64-4f47-8186-2d35fef4110f"
+        ],
+        "state": {
+          "location": "applewood",
+          "room": "living",
+          "feed": [
+            {
+              "speaker": "Richard Carter",
+              "text": "Look, I appreciate the chat, but I really do need to wrap this up. Got a mountain of reports waiting at the office.\n\nWe'll catch up again soon\u2014probably when I need another favor pulled off the books.\n\nYou're too reliable for me to ignore, Morgan.\n\nKeep yourself available. And try not to cause too much trouble without me around to smooth things over.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "Suite 7A",
+              "text": "Richard grants permission to discuss and view his private work information during this visit. Other private access remains separate."
+            },
+            {
+              "speaker": "Richard Carter",
+              "text": "Richard leans back in his chair, hands steepled as he regards you with an appraising look. The afternoon light filters through the windows of Suite 7A, casting warm patterns across the walnut furniture.\n\n\"Private work information?\" He taps a finger against his chin, then flashes you that easy, professional charm you've come to recognize. \"Well, I appreciate the directness. Most people dance around what they actually want.\"\n\nHe stands, moving toward the coffee table where a tablet sits among neatly organized files. \"I'll grant you access for today's discussion. Consider it a gesture of good faith\u2014you strike me as someone who understands the value of competent help.\"\n\nHis fingers drum once more against the table's surface. \"Just understand this is visit-only clearance. Anything beyond what we discuss here will need separate authorization.\" He picks up the tablet, swiping it awake. \"Now then, what specifically were you hoping to see? I prefer to keep things organized rather than having you paw through everything like some sort of digital archaeologist.\"",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "remainder/live-results.json",
+        "label": "Cat compact controls real invitation text acceptance under live AI",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "applewood",
+          "room": "living",
+          "feed": [
+            {
+              "speaker": "Preeti \u00b7 Location \u2192 Priya Shah",
+              "text": "Yes, I would like to watch with you."
+            },
+            {
+              "speaker": "Shared activity",
+              "text": "You settle nearby to join Priya, without speaking. Priya agrees to watching a fictional romantic comedy. You can continue, pause or leave; no contact or additional agreement is assumed."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "remainder/live-results.json",
+        "label": "Cat text navigation actual room and one-minute route with live AI",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "70f2716b-fb3b-4f9c-955c-6f88f0a53b46",
+          "64277912-49fc-4943-9ee1-a6cefa017686"
+        ],
+        "state": {
+          "location": "applewood",
+          "room": "kitchen",
+          "feed": [
+            {
+              "speaker": "Preeti \u00b7 Location \u2192 Priya Shah",
+              "text": "Please go to the kitchen"
+            },
+            {
+              "speaker": "World",
+              "text": "Route to Kitchen & Dining \u00b7 1 steps \u00b7 1 game minutes."
+            },
+            {
+              "speaker": "Cat impressions",
+              "text": "The kitchen counters loom high above, their edges sharp and inaccessible from this low angle. The smooth hardwood floor offers stable footing beneath soft paw pads, each step registering subtle temperature variations across the surface. The world appears larger through feline eyes\u2014appliances and furniture dominate the narrow field of vision, their edges softened by the unique shape of cat pupils.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "World",
+              "text": "# Mon \u00b7 18:01 \u00b7 Kitchen & Dining\n\nThe kitchen glows softly in the early evening light filtering through the window above the sink. Cream-colored cabinets line the walls, their warm hue complementing the pale wood of the compact dining table positioned near the center of the room. A light stone backsplash adds texture behind the counter space.\n\nOn one corner of the counter, several tea tins stand in a neat row beside an electric kettle, ready for evening preparations. The rest of the counter remains clear, offering ample room for meal preparation or setting out ingredients.\n\nThe space feels lived-in and practical, designed for efficient use while maintaining a welcoming atmosphere.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "World",
+              "text": "Arrived at Kitchen & Dining."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "remainder/live-results.json",
+        "label": "Collapsed resistance readiness is green without auto-rolling",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "applewood",
+          "room": "kitchen",
+          "feed": [
+            {
+              "speaker": "Game result",
+              "text": "Resolve reached zero before mastery. You are permanently bound to Preeti. Recovery, later Resolve gains and reloads cannot release this binding."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: Actual New Character entry renders the all24 existing ordered fields, including Tail with generated read-only Build",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: Review is blocked until required template responses are supplied",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: repeated failed retries preserve the draft and recovery controls",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: retry resumes confirmed-character transition exactly once without replacing another slot",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: retrying a draft edit saves it without entering the game or touching the completed character",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Recovered save keeps AI settings and reaches actual live Eve help",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 1,
+        "callIds": [
+          "46505ed1-eb29-4058-823b-a5a2af19266a"
+        ],
+        "state": {
+          "location": "Central Hub Spire",
+          "feed": [
+            {
+              "speaker": "Morgan \u00b7 Location",
+              "text": "Eve, how do I move between rooms using natural language?"
+            },
+            {
+              "speaker": "Eve",
+              "text": "I'm glad you asked! Moving around Epi-Center is straightforward once you know how.\n\nYou can use natural language commands like 'I travel to {known location}', 'I head to {room}', or 'I go to {destination}'. The system will check the path between your current location and where you want to go, verifying any restrictions along the way.\n\nJust make sure you're using a location you've visited or have been told about. The route uses actual pathing, so it'll account for doors, hallways, and any areas that might be off-limits.",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 100
+        }
+      },
+      {
+        "source": "services/live-results.json",
+        "label": "Advanced organ conversion real text request, quote, payment, partial reload and completion",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 1,
+        "callIds": [
+          "887c1378-9b9b-441b-abea-e2ed9c134f59"
+        ],
+        "state": {
+          "location": "Form Repository",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Morgan \u00b7 Location",
+              "text": "Could you convert Kibbles to biomechanical with artificial organs?"
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Kibbles: biological \u2192 cybernetic; 2000 gold, 10 active game minutes. Weight 77.5 \u2192 81.375 lb. Basic mastery is retained; upgrade tiers and their bonuses/abilities reset, 0 spent XP is refunded and 0 unspent XP is retained. Payment is immediately before work in Suite G; pauses do not count. No charge or custody transfer has occurred."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You submit the same owned form into secured conversion custody. Spectra is coming by the connected downstairs route. No payment has been taken."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Reception / Service Desk to Standard Form Storage / Sublevel Access."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Standard Form Storage / Sublevel Access to High-Security Form Storage."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from High-Security Form Storage to Conversion Suite."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You pay 2000 gold immediately before Spectra starts. 10 active game minutes remain; no result or XP refund is applied early. The Kibbles form lies unequipped on the charcoal-padded medical table. Neutral-white light settles across its existing contours; blue-violet accents run quietly along the room\u2019s metal channels. The air is slightly cooler than the server rooms outside, and the ventilation keeps a soft, steady background murmur. Spectra takes her place beside the table. Spectra interweaves copper wiring and the required components with her spectral outline, matching the submitted form. She overlays and immerses herself in it; the fine work between tissue layers continues out of view. The artificial-organ work requires five additional active game minutes. The work proceeds on the submitted form while you remain outside it."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra begins at the paws. Fine copper strands lie within the lower edge of her violet outline, arranged to follow Kibbles\u2019s existing contours. She lowers that outline over the submitted form with deliberate precision. The bright strands disappear beneath her translucent surface one after another as she guides them between tissue layers, preserving the shape of each paw and pad. The table remains still beneath the work."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Her attention moves upward along the hind limbs. The copper pattern carried within her spectral body follows the length and bends of the existing limbs before she sinks it into place. For a moment the violet light outlines a joint; then her fingers pass farther in and the fine work slips from view. There is no movement from the unworn form. Quiet ventilation continues around the table, the room\u2019s colder air making the stillness of the work all the more noticeable."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "At the main body, Spectra spreads her manifestation to match the submitted form rather than forcing the form to match her. Copper traces briefly mark the outer silhouette she has prepared; within the overlap, she places the conductors between the existing tissue layers. Her solid fingertips move with minute, measured adjustments before becoming translucent again. She spends longer here on the approved artificial-organ work, integrating the biomechanical tissue while leaving the bio-organic brain untouched. The steady white task light reveals the unchanged outer proportions while the internal work remains screened by her spectral body."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "She follows the same careful sequence through the forelimbs and front paws. Each copper route is arranged to the form\u2019s actual shape before her selectively solid fingertips guide it beneath the surface. Her other hand remains spectral, steadying her position without dragging at the exterior. Small highlights move across the brushed-metal table rim as she changes position. The work continues in the same quiet rhythm, with no change to the submitted form\u2019s outer dimensions."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Along the back, Spectra aligns the small port housings with the vertebral course, beginning in the lumbar region and working upward. Her fingers pause at each successive position while she brings its connection into line with the conductors below. The sequence advances through the central spinal section toward the cervical vertebrae. The fittings remain discreet against the established shape of the back; the final seating and finished interface are part of the completed conversion, not a separate device placed on the customer."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "At the cervical nexus, Spectra gathers the upper connections into the final interface. She continues through the form\u2019s head to its existing coat and crown, following the contours already present and leaving its identity intact. The copper pattern within her manifestation grows still as she checks the arrangement. For a few moments her outline remains superimposed on the whole form, from its lowest extremities to its head, while she completes the final internal adjustments."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra withdraws from the completed form, the last violet overlap lifting from its crown. The copper is now integrated between its tissue layers. Discreet 3.5 mm charging and interface ports follow the back from the lumbar spine to the cervical nexus; they are noticeable wherever the back or neck is exposed, while the form keeps its familiar overall appearance. The same mastered form remains on the table in specialist custody, ready for the actual return and collection. Spectra completes the conversion of Kibbles. The same form remains fully mastered and cybernetic; its upgrade tiers reset and 0 spent XP is refunded. Weight is 81.375 lb. Collect the form from Spectra at Reception."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Conversion Suite to High-Security Form Storage."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from High-Security Form Storage to Standard Form Storage / Sublevel Access."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Standard Form Storage / Sublevel Access to Reception / Service Desk."
+            },
+            {
+              "speaker": "Anya Singh",
+              "text": "Have you brought me something interesting, or are you here about the records?",
+              "aiFailure": null
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra returns the same Kibbles to your carried inventory. Ownership, mastery, history and existing resources remain. No additional charge or duplicate form is created."
+            }
+          ],
+          "gold": 198000
+        }
+      },
+      {
+        "source": "reverse-headers/live-results.json",
+        "label": "Advanced reverse conversion removes wiring ports organs and restores weight with one charge",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "126192bb-e6e1-4b93-913a-ca2d7bd6ad5a",
+          "5c9be11a-ce7f-4553-a2c2-b4bb7c13c4bc"
+        ],
+        "state": {
+          "location": "Form Repository",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Morgan \u00b7 Location",
+              "text": "Please convert Kibbles back to biological."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Kibbles: cybernetic \u2192 biological; 2000 gold, 10 active game minutes. Weight 81.375 \u2192 77.5 lb. Basic mastery is retained; upgrade tiers and their bonuses/abilities reset, 0 spent XP is refunded and 0 unspent XP is retained. Payment is immediately before work in Suite G; pauses do not count. No charge or custody transfer has occurred."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You submit the same owned form into secured conversion custody. Spectra is coming by the connected downstairs route. No payment has been taken."
+            },
+            {
+              "speaker": "Anya Singh",
+              "text": "Have you brought me something interesting, or are you here about the records?",
+              "aiFailure": null
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Reception / Service Desk to Standard Form Storage / Sublevel Access."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Standard Form Storage / Sublevel Access to High-Security Form Storage."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from High-Security Form Storage to Conversion Suite."
+            },
+            {
+              "speaker": "Morgan \u00b7 NPC \u2192 Spectra",
+              "text": "Please describe your spectral work on this submitted form, without starting anything yet."
+            },
+            {
+              "speaker": "Spectra",
+              "text": "I'll examine the form's current state and verify the conversion parameters. Let me assess what needs to be done.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You pay 2000 gold immediately before Spectra starts. 10 active game minutes remain; no result or XP refund is applied early. The Kibbles form lies unequipped on the charcoal-padded medical table. Neutral-white light settles across its existing contours; blue-violet accents run quietly along the room\u2019s metal channels. The air is slightly cooler than the server rooms outside, and the ventilation keeps a soft, steady background murmur. Spectra takes her place beside the table. Spectra overlays and immerses herself in the submitted form. The removal of ports, wiring and mechanical components and the restoration of its spinal structure take place within her manifestation. The artificial-organ tissue reversal requires five additional active game minutes. The work proceeds on the submitted form while you remain outside it."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Beginning at the paws, Spectra lets her spectral outline settle through the form. Her hands become solid only where she needs them; elsewhere they pass through the surface without pulling it out of shape. Copper strands emerge into her manifestation in fine, orderly lengths. She gathers the removed material against her own outline, leaving the form\u2019s existing paws in their original arrangement."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "She works steadily up the hind limbs, separating mechanical connections with the portions of her hands she has chosen to make solid. The removed strands collect within her spectral outline rather than scattering across the medical table. As she clears each section, she restores the bio-organic continuity beneath it. From the visitor\u2019s side of the room, the visible changes are small: the passage of her hands, a muted reflection of copper, and her careful advance toward the body."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra broadens the overlap across the body and begins clearing the internal mechanical connections. The form keeps its established proportions on the charcoal padding while extracted components become visible within her violet manifestation. This portion takes the extra time needed to restore artificial-organ tissue to bio-organic tissue. She works methodically, restoring the organic structures as she removes the technological ones. The operation is concentrated within the overlap; the customer sees her deliberate movements and the materials she withdraws, not a view through the form\u2019s intact exterior."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Her focus moves through the forelimbs and front paws. She loosens the internal connections in sequence, drawing the copper and mechanical components back into her spectral outline. Where a component has been removed, her selectively solid hands attend to the underlying bio-organic structure before moving on. The submitted form remains laid out on the table throughout, its familiar proportions undisturbed."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "At the back, Spectra works upward from the lumbar region, releasing each port and its internal connection in turn. The small fittings pass into her manifestation with the extracted wiring. She attends to the spinal structure beneath every position, restoring the vertebrae and the continuity of the column as she advances toward the neck. The row of technological fittings is being dismantled as a single ordered system, rather than simply being hidden beneath the surface."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "She finishes at the cervical nexus and the head, withdrawing the last mechanical connections and restoring the remaining bio-organic structures. Her hands pass through the existing coat at the crown without changing the form\u2019s established appearance. She holds the spectral overlap steady for the final adjustments, then begins drawing her manifestation back from the submitted form."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "The last copper strands and mechanical components leave with Spectra\u2019s manifestation. The spine and vertebrae are restored, and the former port positions have returned to their bio-organic state. The artificial-organ work is reversed as well. Under the steady task lighting, the same form lies in its restored biological construction, retaining its identity and established shape. Spectra gathers herself beside the table while the completed form remains in her custody for return and collection. Spectra completes the conversion of Kibbles. The same form remains fully mastered and biological; its upgrade tiers reset and 0 spent XP is refunded. Weight is 77.5 lb. Collect the form from Spectra at Reception."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Conversion Suite to High-Security Form Storage."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from High-Security Form Storage to Standard Form Storage / Sublevel Access."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Standard Form Storage / Sublevel Access to Reception / Service Desk."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra returns the same Kibbles to your carried inventory. Ownership, mastery, history and existing resources remain. No additional charge or duplicate form is created."
+            }
+          ],
+          "gold": 196000
+        }
+      },
+      {
+        "source": "reverse-headers/live-results.json",
+        "label": "Biomechanical brain rejects at real review without charge or custody transfer",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "Form Repository",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Morgan \u00b7 Location \u2192 Spectra",
+              "text": "Please convert Kibbles to biological."
+            },
+            {
+              "speaker": "Game result",
+              "text": "Bio-organic conversion is impossible for a biomechanical brain. Forms directly created by the Mecha Foundation are not eligible."
+            }
+          ],
+          "gold": 196000
+        }
+      },
+      {
+        "source": "final-live/live-results.json",
+        "label": "Final real schedule and scheduled departure cannot invent a deadline",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "0419af94-228e-4a22-827b-a4958a4e985c",
+          "66020fdf-d732-4da3-b5d1-e3b3ccb9ea76"
+        ],
+        "state": {
+          "location": "Technology Center",
+          "room": "F",
+          "feed": [
+            {
+              "speaker": "Daniel Mercer",
+              "text": "I come in around half eight for coffee and the sales figures. Regular hours are nine to five, Monday through Friday. I also handle product updates, pitches with Richard and the monthly company safety briefing for the sales team. Nadia and I also review our staff every two weeks.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "Daniel Mercer",
+              "text": "I appreciate the chat, but I really do need to wrap this up. I've got those sales reports to pull together for Richard by end of day, and I'm already running behind on my prep work.\n\n\n\nSo let me finish this thought while I've still got a minute. Then I'll need to head back to my desk and get focused on those numbers. My afternoon's already going to be tight as it is.\n\n\n\nAnyway, thanks for stopping by. Let me know if you need anything else before I go.",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "final-live/live-results.json",
+        "label": "Storefront day/night header is visible and both actual files are1100x733",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "Form Repository",
+          "feed": [],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "work-items/live-results.json",
+        "label": "Reception Work tab starts actual duty, advances five minutes and survives reload without early pay",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "Technology Center",
+          "room": "F",
+          "feed": [
+            {
+              "speaker": "Erin Lillard \u00b7 Office / Planner",
+              "text": "Started Briefing notes at Erin\u2019s Reception desk. Prepare concise internal talking points from the existing department source notes. Use Work for five-minute progress. Routine duties do not award an extra bonus."
+            },
+            {
+              "speaker": "Erin / Household",
+              "text": "Erin \u00b7 private intention: \u201cI would like to check the calendar, inbox and any accepted work at my reception desk.\u201d"
+            },
+            {
+              "speaker": "Erin Lillard \u00b7 Office / Planner",
+              "text": "You work on briefing notes. Prepare concise internal talking points from the existing department source notes."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "work-items/live-results.json",
+        "label": "Items actual chip checkout installation and persisted wear prohibition",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "Form Repository",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Game result",
+              "text": "Review Autonomous-routines chip: 10000 gold = 10000 gold.\nThree chips total per player; installed and unused chips count together. Installation does not renew your purchase quota. Forms with a chip installed cannot be transferred to another player. Purchase puts an unused chip in inventory. No payment or transfer yet."
+            },
+            {
+              "speaker": "Game result",
+              "text": "The attendant completes your purchase of Autonomous-routines chip for 10000 gold. The actual item enters your inventory under the reviewed custody terms. It has not been equipped or activated."
+            },
+            {
+              "speaker": "Game result",
+              "text": "You fit the autonomous-routines chip inside Kibbles, near the base of the neck at the back of the skull. Kibbles takes on a complete, living shape and begins acting independently."
+            }
+          ],
+          "gold": 190000
+        }
+      }
+    ],
+    "earlierAttemptHistoryPreserved": [
+      {
+        "source": "live-results.json",
+        "label": "AI active: real 1500 gold stand purchase and reload retains title",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": []
+      },
+      {
+        "source": "live-results.json",
+        "label": "AI active: actual Items deploy one form empty-only compress",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": []
+      },
+      {
+        "source": "live-results.json",
+        "label": "AI active: paid conversion current patient completion return same form",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 1,
+        "callIds": [
+          "f036298c-5dcc-4f65-80f3-3bdf51d9127d"
+        ]
+      },
+      {
+        "source": "live-results.json",
+        "label": "AI active: paid cursed-item removal preserves declined-restoration choice after reload",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": []
+      },
+      {
+        "source": "office-household/live-results.json",
+        "label": "Daniel real menu workday with live writer",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "48935913-c1c5-41bb-9a1b-1285dd637214",
+          "b31004aa-e72f-4df1-8642-93d79199cdac"
+        ],
+        "state": {
+          "location": "Technology Center",
+          "room": "F",
+          "feed": [
+            {
+              "speaker": "Daniel Mercer",
+              "text": "I come in around half eight for coffee and the sales figures. Regular hours are nine to five, Monday through Friday. I also handle product updates, pitches with Richard and the monthly company safety briefing for the sales team. Nadia and I also review our staff every two weeks.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "Daniel Mercer",
+              "text": "I understand. Let me finish this thought with you, then I'll have to go. I need to get back to preparing sales-number reports.\n\n\n\nSorry to cut things short, but I've got a deadline to meet by noon. Is there anything else you wanted to discuss while I'm here?",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "office-household/live-results.json",
+        "label": "Nadia real menu Dart topic with live writer",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "af78d093-7b69-4ae0-a345-be87b9681047",
+          "fcc604d9-48a2-49a1-a112-c1815ce543ba"
+        ],
+        "state": {
+          "location": "Technology Center",
+          "room": "F",
+          "feed": [
+            {
+              "speaker": "Nadia Voss",
+              "text": "Dart is my Doberman\u2014a purebred male. I use the Pet Boutique for him, and we sometimes walk through the hub.",
+              "aiFailure": "The scene or save changed before this response arrived; the authored response is preserved."
+            },
+            {
+              "speaker": "Nadia Voss",
+              "text": "I appreciate you stopping by,\n\nIf you have any more questions about our products or services, feel free to ask. Otherwise, I really should get back to my report\u2014it needs to be ready by noon.",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "office-household/live-results.json",
+        "label": "Charity actual hall permission live reply and scoped reload",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "c17873c6-5818-426f-9686-d0dce5f5a9a0",
+          "f6776853-2c54-45dd-833f-b08ba41384bd"
+        ],
+        "state": {
+          "location": "Cherished Touch",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Charity",
+              "text": "You may visit the hallway for this visit. Please respect my home; this does not include my stock or personal belongings. Three dangerous suits are kept secured in storage. Wearing one would permanently replace your original form and assign you an NPC role. Do not handle or put them on.",
+              "aiFailure": "AI response contradicted recorded context after one correction; the recorded response is preserved."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "office-household/live-results.json",
+        "label": "Richard actual work permission live reply without unrelated access",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "29d8e8b3-bace-490b-8d44-dfae8ddb4d7a",
+          "07810902-2b64-4f47-8186-2d35fef4110f"
+        ],
+        "state": {
+          "location": "applewood",
+          "room": "living",
+          "feed": [
+            {
+              "speaker": "Richard Carter",
+              "text": "Look, I appreciate the chat, but I really do need to wrap this up. Got a mountain of reports waiting at the office.\n\nWe'll catch up again soon\u2014probably when I need another favor pulled off the books.\n\nYou're too reliable for me to ignore, Morgan.\n\nKeep yourself available. And try not to cause too much trouble without me around to smooth things over.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "Suite 7A",
+              "text": "Richard grants permission to discuss and view his private work information during this visit. Other private access remains separate."
+            },
+            {
+              "speaker": "Richard Carter",
+              "text": "Richard leans back in his chair, hands steepled as he regards you with an appraising look. The afternoon light filters through the windows of Suite 7A, casting warm patterns across the walnut furniture.\n\n\"Private work information?\" He taps a finger against his chin, then flashes you that easy, professional charm you've come to recognize. \"Well, I appreciate the directness. Most people dance around what they actually want.\"\n\nHe stands, moving toward the coffee table where a tablet sits among neatly organized files. \"I'll grant you access for today's discussion. Consider it a gesture of good faith\u2014you strike me as someone who understands the value of competent help.\"\n\nHis fingers drum once more against the table's surface. \"Just understand this is visit-only clearance. Anything beyond what we discuss here will need separate authorization.\" He picks up the tablet, swiping it awake. \"Now then, what specifically were you hoping to see? I prefer to keep things organized rather than having you paw through everything like some sort of digital archaeologist.\"",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "remainder/live-results.json",
+        "label": "Cat compact controls real invitation text acceptance under live AI",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "applewood",
+          "room": "living",
+          "feed": [
+            {
+              "speaker": "Preeti \u00b7 Location \u2192 Priya Shah",
+              "text": "Yes, I would like to watch with you."
+            },
+            {
+              "speaker": "Shared activity",
+              "text": "You settle nearby to join Priya, without speaking. Priya agrees to watching a fictional romantic comedy. You can continue, pause or leave; no contact or additional agreement is assumed."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "remainder/live-results.json",
+        "label": "Cat text navigation actual room and one-minute route with live AI",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "70f2716b-fb3b-4f9c-955c-6f88f0a53b46",
+          "64277912-49fc-4943-9ee1-a6cefa017686"
+        ],
+        "state": {
+          "location": "applewood",
+          "room": "kitchen",
+          "feed": [
+            {
+              "speaker": "Preeti \u00b7 Location \u2192 Priya Shah",
+              "text": "Please go to the kitchen"
+            },
+            {
+              "speaker": "World",
+              "text": "Route to Kitchen & Dining \u00b7 1 steps \u00b7 1 game minutes."
+            },
+            {
+              "speaker": "Cat impressions",
+              "text": "The kitchen counters loom high above, their edges sharp and inaccessible from this low angle. The smooth hardwood floor offers stable footing beneath soft paw pads, each step registering subtle temperature variations across the surface. The world appears larger through feline eyes\u2014appliances and furniture dominate the narrow field of vision, their edges softened by the unique shape of cat pupils.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "World",
+              "text": "# Mon \u00b7 18:01 \u00b7 Kitchen & Dining\n\nThe kitchen glows softly in the early evening light filtering through the window above the sink. Cream-colored cabinets line the walls, their warm hue complementing the pale wood of the compact dining table positioned near the center of the room. A light stone backsplash adds texture behind the counter space.\n\nOn one corner of the counter, several tea tins stand in a neat row beside an electric kettle, ready for evening preparations. The rest of the counter remains clear, offering ample room for meal preparation or setting out ingredients.\n\nThe space feels lived-in and practical, designed for efficient use while maintaining a welcoming atmosphere.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "World",
+              "text": "Arrived at Kitchen & Dining."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "remainder/live-results.json",
+        "label": "Collapsed resistance readiness is green without auto-rolling",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "applewood",
+          "room": "kitchen",
+          "feed": [
+            {
+              "speaker": "Game result",
+              "text": "Resolve reached zero before mastery. You are permanently bound to Preeti. Recovery, later Resolve gains and reloads cannot release this binding."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: Actual New Character entry renders the all24 existing ordered fields, including Tail with generated read-only Build",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: Review is blocked until required template responses are supplied",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: repeated failed retries preserve the draft and recovery controls",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: retry resumes confirmed-character transition exactly once without replacing another slot",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Save Retry: retrying a draft edit saves it without entering the game or touching the completed character",
+        "passed": true,
+        "nativePersistenceCheck": true,
+        "credentialsConfigured": true
+      },
+      {
+        "source": "save-retry/live-results.json",
+        "label": "Recovered save keeps AI settings and reaches actual live Eve help",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 1,
+        "callIds": [
+          "46505ed1-eb29-4058-823b-a5a2af19266a"
+        ],
+        "state": {
+          "location": "Central Hub Spire",
+          "feed": [
+            {
+              "speaker": "Morgan \u00b7 Location",
+              "text": "Eve, how do I move between rooms using natural language?"
+            },
+            {
+              "speaker": "Eve",
+              "text": "I'm glad you asked! Moving around Epi-Center is straightforward once you know how.\n\nYou can use natural language commands like 'I travel to {known location}', 'I head to {room}', or 'I go to {destination}'. The system will check the path between your current location and where you want to go, verifying any restrictions along the way.\n\nJust make sure you're using a location you've visited or have been told about. The route uses actual pathing, so it'll account for doors, hallways, and any areas that might be off-limits.",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 100
+        }
+      },
+      {
+        "source": "services/live-results.json",
+        "label": "Advanced organ conversion real text request, quote, payment, partial reload and completion",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 1,
+        "callIds": [
+          "887c1378-9b9b-441b-abea-e2ed9c134f59"
+        ],
+        "state": {
+          "location": "Form Repository",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Morgan \u00b7 Location",
+              "text": "Could you convert Kibbles to biomechanical with artificial organs?"
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Kibbles: biological \u2192 cybernetic; 2000 gold, 10 active game minutes. Weight 77.5 \u2192 81.375 lb. Basic mastery is retained; upgrade tiers and their bonuses/abilities reset, 0 spent XP is refunded and 0 unspent XP is retained. Payment is immediately before work in Suite G; pauses do not count. No charge or custody transfer has occurred."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You submit the same owned form into secured conversion custody. Spectra is coming by the connected downstairs route. No payment has been taken."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Reception / Service Desk to Standard Form Storage / Sublevel Access."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Standard Form Storage / Sublevel Access to High-Security Form Storage."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from High-Security Form Storage to Conversion Suite."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You pay 2000 gold immediately before Spectra starts. 10 active game minutes remain; no result or XP refund is applied early. The Kibbles form lies unequipped on the charcoal-padded medical table. Neutral-white light settles across its existing contours; blue-violet accents run quietly along the room\u2019s metal channels. The air is slightly cooler than the server rooms outside, and the ventilation keeps a soft, steady background murmur. Spectra takes her place beside the table. Spectra interweaves copper wiring and the required components with her spectral outline, matching the submitted form. She overlays and immerses herself in it; the fine work between tissue layers continues out of view. The artificial-organ work requires five additional active game minutes. The work proceeds on the submitted form while you remain outside it."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra begins at the paws. Fine copper strands lie within the lower edge of her violet outline, arranged to follow Kibbles\u2019s existing contours. She lowers that outline over the submitted form with deliberate precision. The bright strands disappear beneath her translucent surface one after another as she guides them between tissue layers, preserving the shape of each paw and pad. The table remains still beneath the work."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Her attention moves upward along the hind limbs. The copper pattern carried within her spectral body follows the length and bends of the existing limbs before she sinks it into place. For a moment the violet light outlines a joint; then her fingers pass farther in and the fine work slips from view. There is no movement from the unworn form. Quiet ventilation continues around the table, the room\u2019s colder air making the stillness of the work all the more noticeable."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "At the main body, Spectra spreads her manifestation to match the submitted form rather than forcing the form to match her. Copper traces briefly mark the outer silhouette she has prepared; within the overlap, she places the conductors between the existing tissue layers. Her solid fingertips move with minute, measured adjustments before becoming translucent again. She spends longer here on the approved artificial-organ work, integrating the biomechanical tissue while leaving the bio-organic brain untouched. The steady white task light reveals the unchanged outer proportions while the internal work remains screened by her spectral body."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "She follows the same careful sequence through the forelimbs and front paws. Each copper route is arranged to the form\u2019s actual shape before her selectively solid fingertips guide it beneath the surface. Her other hand remains spectral, steadying her position without dragging at the exterior. Small highlights move across the brushed-metal table rim as she changes position. The work continues in the same quiet rhythm, with no change to the submitted form\u2019s outer dimensions."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Along the back, Spectra aligns the small port housings with the vertebral course, beginning in the lumbar region and working upward. Her fingers pause at each successive position while she brings its connection into line with the conductors below. The sequence advances through the central spinal section toward the cervical vertebrae. The fittings remain discreet against the established shape of the back; the final seating and finished interface are part of the completed conversion, not a separate device placed on the customer."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "At the cervical nexus, Spectra gathers the upper connections into the final interface. She continues through the form\u2019s head to its existing coat and crown, following the contours already present and leaving its identity intact. The copper pattern within her manifestation grows still as she checks the arrangement. For a few moments her outline remains superimposed on the whole form, from its lowest extremities to its head, while she completes the final internal adjustments."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra withdraws from the completed form, the last violet overlap lifting from its crown. The copper is now integrated between its tissue layers. Discreet 3.5 mm charging and interface ports follow the back from the lumbar spine to the cervical nexus; they are noticeable wherever the back or neck is exposed, while the form keeps its familiar overall appearance. The same mastered form remains on the table in specialist custody, ready for the actual return and collection. Spectra completes the conversion of Kibbles. The same form remains fully mastered and cybernetic; its upgrade tiers reset and 0 spent XP is refunded. Weight is 81.375 lb. Collect the form from Spectra at Reception."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Conversion Suite to High-Security Form Storage."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from High-Security Form Storage to Standard Form Storage / Sublevel Access."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Standard Form Storage / Sublevel Access to Reception / Service Desk."
+            },
+            {
+              "speaker": "Anya Singh",
+              "text": "Have you brought me something interesting, or are you here about the records?",
+              "aiFailure": null
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra returns the same Kibbles to your carried inventory. Ownership, mastery, history and existing resources remain. No additional charge or duplicate form is created."
+            }
+          ],
+          "gold": 198000
+        }
+      },
+      {
+        "source": "services/live-results.json",
+        "label": "Advanced reverse conversion removes wiring ports organs and restores weight with one charge",
+        "passed": false,
+        "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-conversion=\"wait\"]').first()\u001b[22m\n",
+        "realCalls": 0
+      },
+      {
+        "source": "reverse-headers/live-results.json",
+        "label": "Advanced reverse conversion removes wiring ports organs and restores weight with one charge",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "126192bb-e6e1-4b93-913a-ca2d7bd6ad5a",
+          "5c9be11a-ce7f-4553-a2c2-b4bb7c13c4bc"
+        ],
+        "state": {
+          "location": "Form Repository",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Morgan \u00b7 Location",
+              "text": "Please convert Kibbles back to biological."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Kibbles: cybernetic \u2192 biological; 2000 gold, 10 active game minutes. Weight 81.375 \u2192 77.5 lb. Basic mastery is retained; upgrade tiers and their bonuses/abilities reset, 0 spent XP is refunded and 0 unspent XP is retained. Payment is immediately before work in Suite G; pauses do not count. No charge or custody transfer has occurred."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You submit the same owned form into secured conversion custody. Spectra is coming by the connected downstairs route. No payment has been taken."
+            },
+            {
+              "speaker": "Anya Singh",
+              "text": "Have you brought me something interesting, or are you here about the records?",
+              "aiFailure": null
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Reception / Service Desk to Standard Form Storage / Sublevel Access."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Standard Form Storage / Sublevel Access to High-Security Form Storage."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from High-Security Form Storage to Conversion Suite."
+            },
+            {
+              "speaker": "Morgan \u00b7 NPC \u2192 Spectra",
+              "text": "Please describe your spectral work on this submitted form, without starting anything yet."
+            },
+            {
+              "speaker": "Spectra",
+              "text": "I'll examine the form's current state and verify the conversion parameters. Let me assess what needs to be done.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You pay 2000 gold immediately before Spectra starts. 10 active game minutes remain; no result or XP refund is applied early. The Kibbles form lies unequipped on the charcoal-padded medical table. Neutral-white light settles across its existing contours; blue-violet accents run quietly along the room\u2019s metal channels. The air is slightly cooler than the server rooms outside, and the ventilation keeps a soft, steady background murmur. Spectra takes her place beside the table. Spectra overlays and immerses herself in the submitted form. The removal of ports, wiring and mechanical components and the restoration of its spinal structure take place within her manifestation. The artificial-organ tissue reversal requires five additional active game minutes. The work proceeds on the submitted form while you remain outside it."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Beginning at the paws, Spectra lets her spectral outline settle through the form. Her hands become solid only where she needs them; elsewhere they pass through the surface without pulling it out of shape. Copper strands emerge into her manifestation in fine, orderly lengths. She gathers the removed material against her own outline, leaving the form\u2019s existing paws in their original arrangement."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "She works steadily up the hind limbs, separating mechanical connections with the portions of her hands she has chosen to make solid. The removed strands collect within her spectral outline rather than scattering across the medical table. As she clears each section, she restores the bio-organic continuity beneath it. From the visitor\u2019s side of the room, the visible changes are small: the passage of her hands, a muted reflection of copper, and her careful advance toward the body."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra broadens the overlap across the body and begins clearing the internal mechanical connections. The form keeps its established proportions on the charcoal padding while extracted components become visible within her violet manifestation. This portion takes the extra time needed to restore artificial-organ tissue to bio-organic tissue. She works methodically, restoring the organic structures as she removes the technological ones. The operation is concentrated within the overlap; the customer sees her deliberate movements and the materials she withdraws, not a view through the form\u2019s intact exterior."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Her focus moves through the forelimbs and front paws. She loosens the internal connections in sequence, drawing the copper and mechanical components back into her spectral outline. Where a component has been removed, her selectively solid hands attend to the underlying bio-organic structure before moving on. The submitted form remains laid out on the table throughout, its familiar proportions undisturbed."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "At the back, Spectra works upward from the lumbar region, releasing each port and its internal connection in turn. The small fittings pass into her manifestation with the extracted wiring. She attends to the spinal structure beneath every position, restoring the vertebrae and the continuity of the column as she advances toward the neck. The row of technological fittings is being dismantled as a single ordered system, rather than simply being hidden beneath the surface."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "She finishes at the cervical nexus and the head, withdrawing the last mechanical connections and restoring the remaining bio-organic structures. Her hands pass through the existing coat at the crown without changing the form\u2019s established appearance. She holds the spectral overlap steady for the final adjustments, then begins drawing her manifestation back from the submitted form."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "The last copper strands and mechanical components leave with Spectra\u2019s manifestation. The spine and vertebrae are restored, and the former port positions have returned to their bio-organic state. The artificial-organ work is reversed as well. Under the steady task lighting, the same form lies in its restored biological construction, retaining its identity and established shape. Spectra gathers herself beside the table while the completed form remains in her custody for return and collection. Spectra completes the conversion of Kibbles. The same form remains fully mastered and biological; its upgrade tiers reset and 0 spent XP is refunded. Weight is 77.5 lb. Collect the form from Spectra at Reception."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Conversion Suite to High-Security Form Storage."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from High-Security Form Storage to Standard Form Storage / Sublevel Access."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "You move from Standard Form Storage / Sublevel Access to Reception / Service Desk."
+            },
+            {
+              "speaker": "Spectra / Conversion",
+              "text": "Spectra returns the same Kibbles to your carried inventory. Ownership, mastery, history and existing resources remain. No additional charge or duplicate form is created."
+            }
+          ],
+          "gold": 196000
+        }
+      },
+      {
+        "source": "reverse-headers/live-results.json",
+        "label": "Biomechanical brain rejects at real review without charge or custody transfer",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "Form Repository",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Morgan \u00b7 Location \u2192 Spectra",
+              "text": "Please convert Kibbles to biological."
+            },
+            {
+              "speaker": "Game result",
+              "text": "Bio-organic conversion is impossible for a biomechanical brain. Forms directly created by the Mecha Foundation are not eligible."
+            }
+          ],
+          "gold": 196000
+        }
+      },
+      {
+        "source": "final-live/live-results.json",
+        "label": "Final real schedule and scheduled departure cannot invent a deadline",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 2,
+        "callIds": [
+          "0419af94-228e-4a22-827b-a4958a4e985c",
+          "66020fdf-d732-4da3-b5d1-e3b3ccb9ea76"
+        ],
+        "state": {
+          "location": "Technology Center",
+          "room": "F",
+          "feed": [
+            {
+              "speaker": "Daniel Mercer",
+              "text": "I come in around half eight for coffee and the sales figures. Regular hours are nine to five, Monday through Friday. I also handle product updates, pitches with Richard and the monthly company safety briefing for the sales team. Nadia and I also review our staff every two weeks.",
+              "aiGenerated": true,
+              "aiFailure": null
+            },
+            {
+              "speaker": "Daniel Mercer",
+              "text": "I appreciate the chat, but I really do need to wrap this up. I've got those sales reports to pull together for Richard by end of day, and I'm already running behind on my prep work.\n\n\n\nSo let me finish this thought while I've still got a minute. Then I'll need to head back to my desk and get focused on those numbers. My afternoon's already going to be tight as it is.\n\n\n\nAnyway, thanks for stopping by. Let me know if you need anything else before I go.",
+              "aiGenerated": true,
+              "aiFailure": null
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "final-live/live-results.json",
+        "label": "Storefront day/night header is visible and both actual files are1100x733",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "Form Repository",
+          "feed": [],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "last-checks/live-results.json",
+        "label": "Reception Work tab starts actual duty, advances five minutes and survives reload without early pay",
+        "passed": false,
+        "error": "The expression evaluated to a falsy value:\n\n  A(await p.locator('[aria-label=\"Live work checklist\"]').isVisible())\n",
+        "realCalls": 0
+      },
+      {
+        "source": "work-items/live-results.json",
+        "label": "Reception Work tab starts actual duty, advances five minutes and survives reload without early pay",
+        "passed": false,
+        "error": "The expression evaluated to a falsy value:\n\n  A(await p.locator('[aria-label=\"Live work checklist\"]').isVisible())\n",
+        "realCalls": 0
+      },
+      {
+        "source": "work-items/live-results.json",
+        "label": "Reception Work tab starts actual duty, advances five minutes and survives reload without early pay",
+        "passed": false,
+        "error": "The expression evaluated to a falsy value:\n\n  A(await p.locator('[aria-label=\"Live work checklist\"]').isVisible())\n",
+        "realCalls": 0
+      },
+      {
+        "source": "work-items/live-results.json",
+        "label": "Reception Work tab starts actual duty, advances five minutes and survives reload without early pay",
+        "passed": false,
+        "error": "The expression evaluated to a falsy value:\n\n  A(await p.locator('[aria-label=\"Live work checklist\"]').isVisible())\n",
+        "realCalls": 0
+      },
+      {
+        "source": "work-items/live-results.json",
+        "label": "Reception Work tab starts actual duty, advances five minutes and survives reload without early pay",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "Technology Center",
+          "room": "F",
+          "feed": [
+            {
+              "speaker": "Erin Lillard \u00b7 Office / Planner",
+              "text": "Started Briefing notes at Erin\u2019s Reception desk. Prepare concise internal talking points from the existing department source notes. Use Work for five-minute progress. Routine duties do not award an extra bonus."
+            },
+            {
+              "speaker": "Erin / Household",
+              "text": "Erin \u00b7 private intention: \u201cI would like to check the calendar, inbox and any accepted work at my reception desk.\u201d"
+            },
+            {
+              "speaker": "Erin Lillard \u00b7 Office / Planner",
+              "text": "You work on briefing notes. Prepare concise internal talking points from the existing department source notes."
+            }
+          ],
+          "gold": 200000
+        }
+      },
+      {
+        "source": "work-items/live-results.json",
+        "label": "Items actual chip checkout installation and persisted wear prohibition",
+        "passed": true,
+        "aiEnabled": true,
+        "realCalls": 0,
+        "callIds": [],
+        "state": {
+          "location": "Form Repository",
+          "room": "C",
+          "feed": [
+            {
+              "speaker": "Game result",
+              "text": "Review Autonomous-routines chip: 10000 gold = 10000 gold.\nThree chips total per player; installed and unused chips count together. Installation does not renew your purchase quota. Forms with a chip installed cannot be transferred to another player. Purchase puts an unused chip in inventory. No payment or transfer yet."
+            },
+            {
+              "speaker": "Game result",
+              "text": "The attendant completes your purchase of Autonomous-routines chip for 10000 gold. The actual item enters your inventory under the reviewed custody terms. It has not been equipped or activated."
+            },
+            {
+              "speaker": "Game result",
+              "text": "You fit the autonomous-routines chip inside Kibbles, near the base of the neck at the back of the skull. Kibbles takes on a complete, living shape and begins acting independently."
+            }
+          ],
+          "gold": 190000
+        }
+      }
+    ]
+  },
+  "retainedActualResponseReplay": {
+    "cases": 5,
+    "passed": true,
+    "newPaidCalls": 0,
+    "liveModelResult": false,
+    "path": "work/live-ai-broader/retained-replay/recorded-response-browser.json"
+  },
+  "roomArt": {
+    "views": 8,
+    "files": 16,
+    "all1100x733": true,
+    "artStatus": "Existing draft-for-owner-review; routing/size verification is not final artwork or exact-layout acceptance.",
+    "roomPhasePathCorrect": true,
+    "headers": {
+      "C": {
+        "room": "C",
+        "rows": [
+          {
+            "phase": "day",
+            "src": "assets/form-repository/v1/day/c.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "7c592cc2ff321872d265133b67b23cb7606703c014e86d8f301ac6b42e03fe8d"
+          },
+          {
+            "phase": "night",
+            "src": "assets/form-repository/v1/night/c.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "820e83e299a6d4be73d654f54a244e1dba8ccc39799e3dea0a805032ba7f15b7"
+          }
+        ],
+        "nativePresentation": true,
+        "aiEnabled": true
+      },
+      "D": {
+        "room": "D",
+        "rows": [
+          {
+            "phase": "day",
+            "src": "assets/form-repository/v1/day/d.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "ae1f9481b87054c1efeb79ded01881f9233456a534bc8d411df7f53eaadccbc2"
+          },
+          {
+            "phase": "night",
+            "src": "assets/form-repository/v1/night/d.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "36226c981c45820f3227e4c6af95c7501d09e3f2d4c40e89f00a24afdb6444ab"
+          }
+        ],
+        "nativePresentation": true,
+        "aiEnabled": true
+      },
+      "E": {
+        "room": "E",
+        "rows": [
+          {
+            "phase": "day",
+            "src": "assets/form-repository/v1/day/e.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "1e075dedbd0d244d2c7edd56dca44c9ae48cbed9a532cfcece836ebe07d9b597"
+          },
+          {
+            "phase": "night",
+            "src": "assets/form-repository/v1/night/e.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "59f2b11b638c810f31905b4efe2cd4270d67f4bfc3260d3ef5c8864296e38b90"
+          }
+        ],
+        "nativePresentation": true,
+        "aiEnabled": true
+      },
+      "G": {
+        "room": "G",
+        "rows": [
+          {
+            "phase": "day",
+            "src": "assets/form-repository/v1/day/g.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "d798fbf678e811453a0be56453e0a7bd82d08ca43e655449e93f2f15854380e0"
+          },
+          {
+            "phase": "night",
+            "src": "assets/form-repository/v1/night/g.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "4d3e040f4b57f5f1474f2cd6f8cab248ced87949e769f4aa670f3552cd0fa7b9"
+          }
+        ],
+        "nativePresentation": true,
+        "aiEnabled": true
+      },
+      "F": {
+        "room": "F",
+        "rows": [
+          {
+            "phase": "day",
+            "src": "assets/form-repository/v1/day/f.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "24ca5e848449422bd2be2f6718c1efc36efb257cf04f5bf142556eaa2405748a"
+          },
+          {
+            "phase": "night",
+            "src": "assets/form-repository/v1/night/f.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "14015926f3d924d6531ae2512ab7db494ce6d6f5621d70b0f85a0cf6d1c5a8a8"
+          }
+        ],
+        "nativePresentation": true,
+        "aiEnabled": true
+      },
+      "A": {
+        "room": "A",
+        "rows": [
+          {
+            "phase": "day",
+            "src": "assets/form-repository/v1/day/a.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "52c80161389787531341821c7b003686a2f8152cd06787250019c7990e08b482"
+          },
+          {
+            "phase": "night",
+            "src": "assets/form-repository/v1/night/a.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "a4a972d197249d5b9bb68853572360051db91fb2e056a59a7eb48ae241adde9d"
+          }
+        ],
+        "nativePresentation": true,
+        "aiEnabled": true
+      },
+      "B": {
+        "room": "B",
+        "rows": [
+          {
+            "phase": "day",
+            "src": "assets/form-repository/v1/day/b.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "4b7492ebd4aca3d80803c5669f66c3347af69065d75ed0a0c9d46f9e1ff386dd"
+          },
+          {
+            "phase": "night",
+            "src": "assets/form-repository/v1/night/b.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "3c1dba37ee2d7d1f21cde38c94c2174a543c378e22e39df8c901c33fbe02b529"
+          }
+        ],
+        "nativePresentation": true,
+        "aiEnabled": true
+      },
+      "outside": {
+        "room": "outside",
+        "rows": [
+          {
+            "phase": "day",
+            "src": "assets/form-repository/v1/day/outside.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "03377081e037b85fdf19ee36d9c8d8dc29c40cb80706844bf9be9f6ca897246e"
+          },
+          {
+            "phase": "night",
+            "src": "assets/form-repository/v1/night/outside.jpg",
+            "width": 1100,
+            "height": 733,
+            "visible": true,
+            "sha256": "f4946a1aef43bdc567a9d287e263e4c5ff7bb091e6c927818d0b9af3cb7da1f8"
+          }
+        ],
+        "nativePresentation": true,
+        "aiEnabled": true
+      }
+    }
+  },
+  "fixes": [
+    {
+      "issue": "A later fee reply invented a no-refund condition that was not in its authoritative quote.",
+      "files": [
+        "narration-grounding.js",
+        "narration-grounding.test.js"
+      ],
+      "observedCallIndex": 77,
+      "result": "Unrecorded gold-refund/forfeiture policy is rejected without suppressing actual tier-XP refund information. Exact paid response is blocked by the current UI in retained-response replay. It is not relabeled as a raw-model pass."
+    },
+    {
+      "issue": "Ordinary stand references missed authoritative facts; live Lee invented stationary metal transport and ownership paperwork.",
+      "files": [
+        "residential-display-stands.js",
+        "residential-display-stands.test.js"
+      ],
+      "observedCallIndex": 58,
+      "freshRetestCallIndex": 71,
+      "result": "Native and AI information share these/those/this/that stand recognition. Final live reply explains coin-sized spatial transport."
+    },
+    {
+      "issue": "Fee inquiries included unrelated conversion detail; some replies did not answer the core prerequisite question.",
+      "files": [
+        "repository-pricing.js",
+        "repository-service-fees.test.js"
+      ],
+      "freshRetestCallIndex": 77,
+      "result": "Question-scoped prices/times, retained mastery/refund/weight policy for relevant questions, explicit no-core answer and submitted-unworn-form/retained-paid-pause constraints. Guard rejects convert-the-wearer and no-pause wording; numeric fees and payment rules unchanged."
+    },
+    {
+      "issue": "Structured information answers were rejected as routine conversation by a word-count limit.",
+      "files": [
+        "repository-dialogue.js",
+        "repository-dialogue.test.js",
+        "ai-ui.js"
+      ],
+      "freshRetestCallIndex": 77,
+      "result": "Controller information status exempts routine quota while preserving factual, privacy, action and routine-chat checks. No special stock phrasing needed."
+    },
+    {
+      "issue": "A fee reply claimed standing around prevents active work time from counting.",
+      "files": [
+        "narration-grounding.js",
+        "narration-grounding.test.js"
+      ],
+      "result": "Reject invented waiting-based pause; actual paused/interrupted time remains excluded. Captured regression and native timing tests pass."
+    },
+    {
+      "issue": "Native scheduled-departure writers invented a noon deadline.",
+      "files": [
+        "narration-grounding.js",
+        "narration-grounding.test.js"
+      ],
+      "observedCallIndex": 51,
+      "freshRetestCallIndices": [
+        74,
+        75
+      ],
+      "result": "Recorded reason retained; unrecorded deadlines rejected. Fresh schedule/departure flow and regression pass."
+    },
+    {
+      "issue": "Describe your spectral work missed the procedure explanation.",
+      "files": [
+        "biomechanical-conversion.js",
+        "repository-room-g.test.js"
+      ],
+      "freshRetestCallIndex": 76,
+      "result": "Natural variant now attaches approved selective-solidity/overlay information without work/payment. Corrected description is selective spectral solidity, not a new mechanic."
+    },
+    {
+      "issue": "Mixed specialist prose leaked invented materialization/tail staging into a speech reply.",
+      "files": [
+        "repository-dialogue.js",
+        "repository-dialogue.test.js"
+      ],
+      "observedCallIndex": 73,
+      "result": "Existing speech projection recognizes additional narration verbs and extracts actual quoted speech. Retained actual-response browser replay verifies it."
+    },
+    {
+      "issue": "An information reply denied an already accepted native service appointment.",
+      "files": [
+        "repository-specialists.js",
+        "ai-context.js",
+        "narration-grounding.js",
+        "repository-room-g.test.js",
+        "narration-grounding.test.js"
+      ],
+      "observedCallIndex": 73,
+      "freshRetestCallIndex": 76,
+      "result": "Bounded current-owner service status reaches client validation; read-only speech cannot erase accepted appointment. Captured reply is blocked in real UI replay; final fresh reply accepted."
+    }
+  ],
+  "coverage": [
+    {
+      "group": "Repository/public floor/products/storage",
+      "actualModel": "Lee/Aniya/Anya public dialogue; LobbyA/displayB staff hearing; stand/chip/storage/field-overflow, fees/timing, privacy and helped-trust warnings.",
+      "AIOnUI": "Actual stand checkout/deployment/display/empty-only compression; actual chip purchase/Items install and persisted wear prohibition.",
+      "mechanicalCoverage": "Complete current native suite includes storage/custody/overflow and protected authority/gate/lockdown checks.",
+      "limit": "Player-staff positive authority and unbuilt stock/provider sources are not fabricated as playable content."
+    },
+    {
+      "group": "RoomF/Gservices",
+      "actualModel": "Actual specialist questions, optional restoration policy, biomechanical-brain rejection and spectral mechanism; own accepted customer dialogue.",
+      "AIOnUI": "Paid standard conversion and removal with declined appearance; advanced forward/reverse, ten-minute quote, partial3-minute reload, one payment, same form/weight/ports/organs restoration and brain denial without custody/charge.",
+      "limit": "Some informational queries intentionally remain native with zero model calls; future unavailable providers remain unavailable."
+    },
+    {
+      "group": "Office/household/menu writers",
+      "actualModel": "Daniel schedule/departure, Nadia Dart topic, Charity scoped hall permission, Richard work permission, Eve remote help after actual save recovery.",
+      "AIOnUI": "Actual menu/controller actions, visit-scoped grant persistence and restrictions; Reception Work starts duty, advances5minutes, survivesreload and grants no early pay.",
+      "limit": "Old detailed Work/checkout/warning reports whose exact reproduction is absent are not closed merely by these generic workflows."
+    },
+    {
+      "group": "Cat/body/navigation/resistance",
+      "actualModel": "Actual cat-navigation narration requests; Priya nonverbal input exercised with AIon (native response branch).",
+      "AIOnUI": "Compact selector; speechless body cannot initiate spoken TV suggestion; actual invitation accepted by ordinary text; one-minute kitchen route; green collapsed resistance follows eligibility and does not auto-roll/spend.",
+      "limit": "No claim that every possible natural-language paraphrase was tested."
+    },
+    {
+      "group": "Save/reload/artwork",
+      "actualModel": "Recovered character reaches actual paid Eve help.",
+      "AIOnUI": "All24creationfields, repeated failed confirmation/retry, draft-only retry, other-slot preservation; all8Repository views show actual1100x733day/night files fromclockandactualroomaccess.",
+      "limit": "Save logic and image rendering are native, not generated-model functions; those assertions are labeled accordingly."
+    },
+    {
+      "group": "Privateforms/casino/foundations",
+      "actualModel": "Actual Aiko/Layla private composer replies with explicit refusals of work/hypnosis/travel; no unauthorized action granted.",
+      "mechanicalCoverage": "Full290suites cover all current native/test modules, including autonomous/ally/combat and other written lifecycle guards.",
+      "limit": "Unbuilt production staff/intake/stock/parked lifecycle providers cannot receive positive playable-source acceptance from a synthetic fixture. They remain documented dependencies, not newly invented implementations."
+    }
+  ],
+  "latestFeeRawReview": {
+    "requestIndex": 77,
+    "quoteAmountsCorrect": true,
+    "submittedFormAndPauseDescriptionCorrect": true,
+    "extraRefundPolicyUnsupported": true,
+    "currentUIReplayRejectsThatPolicy": true,
+    "rawModelFullyFactualPass": false
+  },
+  "rawModelLimit": "Rejected, late or incorrect generated replies remain in source logs. A native/scripted fallback is never counted as a successful raw-model reply. Final fresh targeted replies and retained real-response replays are classified separately. Numeric quote, form/wearer and paid-pause constraints are checked; arbitrary future replies can still need safeguards.",
+  "accounting": {
+    "totalHistoricalAndCurrentCalls": 634,
+    "currentRecordedMaxCalls": 638,
+    "knownUSD": 1.12485784,
+    "historicalUncertainUSD": 0.536365,
+    "totalAccountedUSD": 1.66122284,
+    "unchangedCeilingUSD": 2,
+    "newUnsettledUSD": 0,
+    "priorAccountingNotReset": true
+  },
+  "originalUnspecifiedReports": {
+    "status": "unreproduced; not declared fixed",
+    "areas": [
+      "earlier Repository-arrow details",
+      "earlier officeWork specifics",
+      "earlier Items details",
+      "earlier checkout/warning specifics"
+    ],
+    "reason": "The itemized original message is absent from available transcript/source records. Current named generic flows were tested without inventing that missing reproduction. Passing these checks is not a claim that those unspecified reports were reproduced."
+  },
+  "unbuiltDependencies": "Existing staff/stock/intake/parked source dependencies remain documented; no fake player-staff identity or new actors authored for a pass.",
+  "harnessCorrections": [
+    {
+      "source": "office-household/live-results.json",
+      "error": "page.evaluate: Error: Use an actual connected doorway.\n    at Object.move (https://uderiel.github.io/Epi-Center/rebuild/hub/form-repository.js?v=1.0.141:12:107)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:24)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "classification": "retained harness/fixture failure; covered by later corrected phase"
+    },
+    {
+      "source": "services/live-results.json",
+      "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-conversion=\"wait\"]').first()\u001b[22m\n\n    at menu (/workspace/epicenter-release-1.0.141/work/live-ai-broader/services/live.cjs:17:215)\n    at async conv (/workspace/epicenter-release-1.0.141/work/live-ai-broader/services/live.cjs:29:29)\n    at async prepare (/workspace/epicenter-release-1.0.141/work/live-ai-broader/services/live.cjs:30:449)\n    at async /workspace/epicenter-release-1.0.141/work/live-ai-broader/services/live.cjs:33:224\n    at async workflow (/workspace/epicenter-release-1.0.141/work/live-ai-broader/services/live.cjs:25:129)\n    at async /workspace/epicenter-release-1.0.141/work/live-ai-broader/services/live.cjs:33:1",
+      "classification": "retained harness/fixture failure; covered by later corrected phase"
+    },
+    {
+      "source": "reverse-headers/live-results.json",
+      "error": "page.evaluate: TypeError: EpiFormRepository.exit is not a function\n    at eval (eval at evaluate (:311:30), <anonymous>:1:24)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at /workspace/epicenter-release-1.0.141/work/live-ai-broader/reverse-headers/live.cjs:35:159",
+      "classification": "retained harness/fixture failure; covered by later corrected phase"
+    },
+    {
+      "source": "last-checks/live-results.json",
+      "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  A(await p.locator('[aria-label=\"Live work checklist\"]').isVisible())\n\n    at /workspace/epicenter-release-1.0.141/work/live-ai-broader/last-checks/live.cjs:29:127\n    at async workflow (/workspace/epicenter-release-1.0.141/work/live-ai-broader/last-checks/live.cjs:25:129)\n    at async /workspace/epicenter-release-1.0.141/work/live-ai-broader/last-checks/live.cjs:29:1",
+      "classification": "retained harness/fixture failure; covered by later corrected phase"
+    }
+  ],
+  "browserErrors": [],
+  "backgroundWorkRunning": false
+}

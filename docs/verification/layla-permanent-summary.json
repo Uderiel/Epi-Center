@@ -1,0 +1,27 @@
+{
+  "scope": "Approved permanent Layla player-agency correction, form/work/leisure-reading restrictions and native ego/presentation rules",
+  "focusedChecks": 126,
+  "suites": {
+    "controller": 12,
+    "persona": 9,
+    "expression": 13,
+    "final": 11,
+    "quiet": 19,
+    "capabilities": 7,
+    "shared": 7,
+    "lobby": 12,
+    "office": 17,
+    "richard": 19
+  },
+  "browserChecks": 8,
+  "browserEvidence": "layla-final-browser.json",
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "published": false,
+  "limits": [
+    "Production purse/supplies/outfits remain drafts; care browser uses carried QA supplies",
+    "Named venue jobs and individual adventure-authorization adapters remain unbuilt",
+    "Entire player housing and offline furnishing/debt systems are explicitly deferred as D27/D28",
+    "Proposed offline furnishing stage counts and prices are unapproved; no gold/debt mutations activated"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "passed": 6,
+  "checks": [
+    "actual Items screen offers retained mastered Aiko after source release fixture",
+    "actual wear button applies approved Aiko body without refilling spent resources",
+    "retained current body and custody survive reload",
+    "actual remove button restores underlying body and keeps the same headband",
+    "actual composer uses the same mastered re-wear and removal controllers",
+    "learned help, memories, debt and gold remain accurate without wages or a job grant"
+  ],
+  "pageErrors": [],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "limits": [
+    "Synthetic existing mastered form and actual-release receipt fixture",
+    "No first acquisition, transformation, casino removal or debt repayment procedure",
+    "No employment/promotion system or paid model call; no publication"
+  ]
+}

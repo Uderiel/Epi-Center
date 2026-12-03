@@ -3,6 +3,7 @@
 'use strict';
 const get=(path,key)=>req?req(path):root[key],LOCATION='Form Repository';
 const keys={'anya-singh':'anya',spectra:'spectra'},now=s=>s.worldClock?.minutes||0;
+const RESTORATION_POLICY='Removal stops the anchor’s hold; I always offer appearance restoration, and you may decline it. No mastery is awarded.';
 const profiles=()=>get('./location-details','EpiLocationDetails').locations[LOCATION].staffProfiles;
 const Scene=()=>get('./scene-presence','EpiScene'),R=()=>get('./relationships','EpiRelationships');
 const cleanId=id=>R().entity(String(id||'')).replace(/^npc:/,'');
@@ -23,12 +24,12 @@ const voice={
 function actor(s,id){
  id=cleanId(id);if(!member(id))return null;
  s.world||={};const q=s.world.formRepository||={};q.staff||={};const key=keys[id],p=profiles()[key],E=get('../combat/engine','EpiCombat');
- if(!q.staff[key]){const u=E.combatant({id,name:p.name,rarity:p.rarity,attributes:p.attributes});q.staff[key]={...u,id,name:p.name,location:LOCATION,room:id==='spectra'?'G':'C',present:true,working:false,role:p.role,activity:id==='spectra'?'Working downstairs; conversion service awaits facility integration':'Available to assist with security and storage records',history:[],inventory:{}};}
+ if(!q.staff[key]){const u=E.combatant({id,name:p.name,rarity:p.rarity,attributes:p.attributes});q.staff[key]={...u,id,name:p.name,location:LOCATION,room:id==='spectra'?'G':'C',present:true,working:false,role:p.role,activity:id==='spectra'?'Working downstairs in the conversion suite':'Available to assist with security and storage records',history:[],inventory:{}};}
  const a=q.staff[key];E.reconcileResourceProfile(a,id);get('./repository-physiology','EpiRepositoryPhysiology').bind(a,id);return a;
 }
-function available(s,id,{contact=false}={}){
+function available(s,id,{contact=false,conversation=false}={}){
  id=cleanId(id);if(!member(id)||s.encounter?.active||!s.world?.formRepository?.inside||s.hub?.location!==LOCATION)return false;
- const a=actor(s,id);return !!(a.present&&!a.absence&&!a.busy&&!a.sleeping&&a.location===LOCATION&&(!a.recoveryUntil||a.recoveryUntil<=now(s))&&(contact?Scene().present(s,id):Scene().canHear(s,id)));
+ const a=actor(s,id),serviceId=id==='spectra'?a.conversionServiceId:a.removalServiceId,receipt=s.world.formRepository.serviceReceipts?.[serviceId],ownConsultation=conversation&&!contact&&receipt?.status==='accepted'&&receipt.playerId===R().player(s)&&receipt.specialistId==='npc:'+id&&Scene().present(s,id);return !!(a.present&&!a.absence&&(!a.busy||ownConsultation)&&!a.sleeping&&a.location===LOCATION&&(!a.recoveryUntil||a.recoveryUntil<=now(s))&&(contact?Scene().present(s,id):Scene().canHear(s,id)));
 }
 function social(s,id){
  const row=R().record(s,'npc:'+cleanId(id));row.memory.specialist||={presentations:{},ordinaryAwards:[],giftAt:null};const m=row.memory.specialist,k=presentation(s);
@@ -37,7 +38,7 @@ function social(s,id){
 }
 function heardName(s,id){const c=social(s,id);return cleanId(id)!=='anya-singh'||(R().peek(s,'npc:'+cleanId(id))??0)>=50?c.face.name||null:null;}
 function hear(s,id,text){
- if(!available(s,id)||!get('../combat/kibbles-form','EpiKibblesForm').capabilities(s).speech)return;
+ if(!available(s,id,{conversation:true})||!get('../combat/kibbles-form','EpiKibblesForm').capabilities(s).speech)return;
  const p=get('./roleplay-input','EpiRoleplayInput').parse(String(text||''));if(!p.expressed||p.privateNarration)return;
  const match=p.expressed.match(/^(?:(?:hello|hi)[,!]?\s*)?(?:my name is|you can call me|call me)\s+([\p{L}\p{M}][\p{L}\p{M} '\-]{0,58})(?:[.!?,]|$)/iu);
  if(match&&!/^not\b/i.test(match[1]))social(s,id).face.name=match[1].trim();
@@ -45,7 +46,7 @@ function hear(s,id,text){
 function scar(s){const score=R().peek(s,'npc:spectra')??0;return score>=100?'I gave my life so Lee and Aniya could escape. Aniya was carrying Anya. It was my choice; please do not blame them or place me above them.':score>=75?'A sacrifice that had to be made to preserve new life.':score>=50?'It was a gift I was happy to give.':'An unfortuitous gift to a friend.';}
 function context(s,id,message=''){
  id=cleanId(id);const score=R().peek(s,'npc:'+id)??0,q=String(message),name=heardName(s,id),facts=[identity[id],appearance[id]];
- facts.push('Use actual co-presence. No numerical age, private history, new items, tools, appointments, completed services, contact, gifts or effects may be invented. Narration never changes game state. Paid curse removal and form conversion are not operational; do not invent a quote or start one. No hidden Countess history or mark meaning is public knowledge.');
+ facts.push('Use actual co-presence. No numerical age, private history, new items, tools, appointments, completed services, contact, gifts or effects may be invented. Narration never changes game state. Anya’s Erin-heel removal uses the actual native Reception assessment/escort/Suite F payment/timer controller. Supported fully mastered form conversion uses the native Reception handover, actual Spectra travel/escort, Suite G payment/clock, result and collection controller. Other removal providers remain unavailable; dialogue cannot invent acceptance, payment or completed service. No hidden Countess history or mark meaning is public knowledge.');
  if(id==='spectra'){
   facts.push('She works on removed, submitted, unequipped forms, never on a wearing player. Selective solidity permits careful work. She normally stays downstairs and is not freely available for casual talk. Preferred gifts are kinetic sculptures; interests include motion, balance, craftsmanship and cybernetic integration. Her journal is private. Touch is eligible at ninety relationship with agreement, not automatic; family comforting contact has its own established familiarity.');
   if(/\b(?:scar|wound|injury|past|sacrifice|died|death)\b/i.test(q))facts.push('Only this disclosure is currently authorized: '+scar(s));
@@ -53,7 +54,14 @@ function context(s,id,message=''){
  }else{
   facts.push('She enjoys romance novels and studying cursed items. She helps her parents with real security and storage work. Customer names are used from fifty relationship only when actually heard in this appearance. Ordinary compliments do not authorize advances. Her actual age, powers and restraints have private particulars. Feeding and other special quest/arrangement controllers are not available; dialogue cannot begin or complete them.');
  }
- return {dossier:facts.join(' '),communication:voice[id],publicIdentity:name||(id==='anya-singh'?'the visitor':'the nearby visitor'),relationshipScore:score};
+ if(id==='anya-singh'){const removal=get('./repository-consultation','EpiRepositoryConsultation').context(s);facts.push('Appearance restoration is always offered and optional; refusal never blocks anchor removal. No mastery is awarded. Do not compare with an unseen original appearance. Natural requests use the actual consultation controller, not narrative consent.');if(removal)facts.push('Actual bounded consultation context: '+JSON.stringify(removal));}
+ const art=id==='anya-singh'?get('./repository-room-f-art','EpiRepositoryRoomFArt').context(s,id,message):null;if(art)facts.push('Approved actual Room F wall-art answer: '+JSON.stringify(art));
+ const procedure=id==='spectra'?get('./biomechanical-conversion','EpiBiomechanicalConversion').explanation(message):null;if(procedure)facts.push('Approved conversion procedure answer: '+procedure+' Only actual exposed back/neck reveal ports;do not invent visible internal work or a biomechanical-brain cure.');
+ const conversion=get('./repository-conversion','EpiRepositoryConversion').summary(s);if(conversion)facts.push('Actual owner-specific native conversion record (do not invent a transaction): '+JSON.stringify(conversion));
+ const standAnswer=id==='anya-singh'?get('./residential-display-stands','EpiResidentialDisplayStands').sellerReply(q,'npc:anya-singh',s):null;if(standAnswer)facts.push('Approved display-stand answer: '+standAnswer+' The hint is understated foreshadowing, not knowledge of a named threat, secret, quest, penalty or resolved action.');
+ const storageAnswer=id==='anya-singh'?get('./form-storage','EpiFormStorage').policyReply(q):null;if(storageAnswer)facts.push('Public staff-managed storage information only: '+storageAnswer);
+ const feeAnswer=get('./repository-pricing','EpiRepositoryPricing').serviceFeeReply(s,q,{service:id==='spectra'?'conversion':'removal'});if(feeAnswer)facts.push('Approved public base-fee information only: '+feeAnswer);
+ return {procedureAnswer:procedure,storageAnswer,standAnswer,feeAnswer,serviceRecord:id==='spectra'?conversion:null,dossier:facts.join(' '),communication:voice[id],publicIdentity:name||(id==='anya-singh'?'the visitor':'the nearby visitor'),relationshipScore:score};
 }
 function dialogueContract(id){id=cleanId(id);return {protocol:'npc-response-v1',source:'repository-specialist-dialogue-v1',actorId:'npc:'+id,choices:[{id:'conversation',meaning:'Answer the actual latest message in '+profiles()[keys[id]].name+'’s own words.',constraints:['Spoken dialogue only, without scene actions or analysis.','Use only supplied personal facts. A visitor’s story is not your own biography.','No prices, stock, new services, transactions, contact, powers, effects, appointments or private history beyond the selected disclosure.','No action or relationship change is authorized by this reply. Preserve the supplied character voice. A job or interest does not establish any previous personal work, cataloguing, customer case or anecdote.']}]};}
 function generated(raw,{id,dossier='',message='',history=[]}={}){
@@ -67,7 +75,7 @@ function generated(raw,{id,dossier='',message='',history=[]}={}){
   if(/\b(?:thinks?|thought|silently|private thought)\b/i.test(outside))throw Error('Private thoughts are not audible dialogue.');
   if(fragments.length&&(!outside.trim()||/\b(?:Anya(?: Singh)?|Spectra)\s+(?:leans?|smiles?|reaches?|turns?|moves?|steps?|nods?|touches?|extends?|floats?)\b/i.test(outside)))rawSpeech=fragments.map(x=>x[1]).join(' ');
  }
- const D=get('./repository-dialogue','EpiRepositoryDialogue'),speech=D.openSpeech(rawSpeech),checked=D.validate(speech,{speechOnly:true,evidence:[message,...history.filter(x=>x.role==='user').map(x=>x.content)]});
+ const D=get('./repository-dialogue','EpiRepositoryDialogue'),speech=D.openSpeech(rawSpeech),checked=D.validate(speech,{speechOnly:true,request:message,procedureExplanation:id==='spectra'&&/\b(?:explain|describe|how|process|method)\b/i.test(message)&&!!get('./biomechanical-conversion','EpiBiomechanicalConversion').explanation(message),evidence:[message,...history.filter(x=>x.role==='user').map(x=>x.content)]});
  if(/\b(?:I|we)(?:['’]ve| have| had)?\s+(?:once\s+)?(?:catalogu?ed|processed|removed|converted|handled|encountered|worked on|met|visited)\b|\b(?:items?|forms?|customers?|curses?)\s+(?:that\s+)?(?:I|we)(?:['’]ve| have| had)?\s+(?:catalogu?ed|processed|removed|converted|handled|encountered|worked on|met)\b/i.test(speech))checked.errors.push('An interest or job does not establish an unrecorded past work case.');
  if(/\b(?:Spectra|Anya(?: Singh)?)\s+(?:smiles?|leans?|reaches?|turns?|moves?|steps?|nods?|touches?|extends?|floats?)\b/i.test(speech))checked.errors.push('Specialist narration is not speech.');
  if(/\b(?:I(?:['’]ll| will)|let me)\s+(?:convert|remove|sell|fetch|give|equip|drain|summon|escort)\b|\b(?:costs?|price|charge|pay)\s+(?:is\s+)?\d|\b(?:your|the) (?:form|conversion|order)\s+is\s+(?:ready|finished|complete)\b/i.test(speech))checked.errors.push('An unavailable service or new action cannot be supplied by dialogue.');
@@ -78,15 +86,21 @@ function generated(raw,{id,dossier='',message='',history=[]}={}){
  if(checked.errors.length)throw Error(checked.errors.join(' '));return checked.text;
 }
 function reply(s,id,raw=''){
- id=cleanId(id);if(!available(s,id))throw Error('That specialist is not available in your physical room.');
+ const art=get('./repository-room-f-art','EpiRepositoryRoomFArt').reply(s,id,raw);if(art)return art;
+ id=cleanId(id);if(!available(s,id,{conversation:true}))throw Error('That specialist is not available in your physical room.');
  const p=get('./roleplay-input','EpiRoleplayInput').parse(String(raw));if(!p.expressed||p.privateNarration)return {minutes:0,text:'Your unspoken thoughts remain private.',private:true};
  if(!get('../combat/kibbles-form','EpiKibblesForm').capabilities(s).speech)throw Error('This body cannot speak aloud.');
- const q=p.expressed,seen=get('./repository-social-boundaries','EpiRepositorySocialBoundaries').context(s,'npc:'+id,q);hear(s,id,q);let text;
+ const q=p.expressed,feeReply=get('./repository-pricing','EpiRepositoryPricing').serviceFeeReply(s,q,{service:id==='spectra'?'conversion':'removal'}),seen=get('./repository-social-boundaries','EpiRepositorySocialBoundaries').context(s,'npc:'+id,q);hear(s,id,q);let text;
  if(seen)text=seen.reply;
+ else if(id==='anya-singh'&&get('./residential-display-stands','EpiResidentialDisplayStands').sellerReply(q,'npc:anya-singh',s))text=get('./residential-display-stands','EpiResidentialDisplayStands').sellerReply(q,'npc:anya-singh',s);
+ else if(id==='anya-singh'&&get('./form-storage','EpiFormStorage').policyReply(q))text=get('./form-storage','EpiFormStorage').policyReply(q);
+ else if(feeReply){const procedure=id==='spectra'?get('./biomechanical-conversion','EpiBiomechanicalConversion').explanation(q):null;text=(procedure?procedure+' ':'')+feeReply;}
+ else if(id==='spectra'&&get('./biomechanical-conversion','EpiBiomechanicalConversion').explanation(q))text=get('./biomechanical-conversion','EpiBiomechanicalConversion').explanation(q);
  else if(id==='spectra'&&/\b(?:scar|wound|injury|past|sacrifice|died|death)\b/i.test(q))text=scar(s);
  else if(/\b(?:date|dating|romance|romantic relationship)\b/i.test(q)&&id==='spectra')text='I am pleased you thought to ask. As a spirit, I am content with good friends; I do not date.';
  else if(/\b(?:how old|your age|birth|years old)\b/i.test(q))text=id==='spectra'?'I prefer to keep my age private.':'That is one detail I shall keep to myself.';
- else if(/\b(?:convert|conversion|cybernetic|remove|removal|curse)\b/i.test(q))text=id==='spectra'?'I work on a form after it has been removed and submitted. Conversion bookings are not available yet.':'Cursed items are fascinating. The removal service is not available yet, so I cannot quote or perform it.';
+ else if(id==='spectra'&&/\b(?:conversion|form)\b/i.test(q)&&/\b(?:status|progress|finished|complete|done|where)\b/i.test(q)&&get('./repository-conversion','EpiRepositoryConversion').summary(s))text=get('./repository-conversion','EpiRepositoryConversion').statusText(s);
+ else if(/\b(?:convert|conversion|cybernetic|remove|removal|curse)\b/i.test(q))text=id==='spectra'?'I work on your fully mastered form after it has been removed and submitted at Reception. Review the actual conversion assessment there; payment is immediately before work in my suite. A conversation does not submit, pay for or complete the conversion.':'I can assess Erin’s cursed heels at Reception. I ask who is speaking and give the original player a choice. Removal stops the anchor’s hold; I always offer appearance restoration, and you may decline it. No mastery is awarded. Other item removal services are not available yet; existing restrictions still apply. A conversation does not pay for or complete a removal.';
  else if(/\b(?:interests?|hobbies|gifts?|enjoy|sculpture|novels?)\b/i.test(q))text=id==='spectra'?'Motion, balance and careful craftsmanship interest me. A well-made kinetic sculpture is a thoughtful gift.':'Romance novels and cursed items hold my attention, for rather different reasons.';
  else text=id==='spectra'?'I am listening. What would you like to ask?':(heardName(s,id)?heardName(s,id)+'. ':'')+'What have you brought to my attention?';
  if(id==='spectra'&&/\b(?:scar|wound|injury|past|sacrifice|died|death|date|dating|your age|how old)\b/i.test(q))social(s,id).face.privacyDeclined=true;
@@ -148,14 +162,14 @@ function tick(s,at=now(s)){
  const q=s.world?.formRepository;if(!q?.staff)return [];const a=actor(s,'anya-singh'),sp=actor(s,'spectra');
  if(s.encounter?.active)return [];
  const incidents=Object.values(q.specialistConduct?.players||{});for(const p of incidents)if(p.strikes&&at>=p.calmAt){p.strikes=0;p.cooledAt=p.calmAt;}if(incidents.length)a.emotionalState={strikes:Math.max(0,...incidents.map(p=>p.strikes||0)),visiblyHeated:incidents.some(p=>p.strikes>=2)};
- if(sp.recoveryUntil&&at>=sp.recoveryUntil){delete sp.recoveryUntil;sp.dissipated=false;}
+ if(sp.recoveryUntil&&at>=sp.recoveryUntil){sp.recoveredAt=sp.recoveryUntil;delete sp.recoveryUntil;sp.dissipated=false;}
  const pending=sp.busy||sp.conversionActive===true||sp.recoveryUntil>at||sp.absence||!sp.present||sp.location!==LOCATION;
  const waiting=s.hub?.location===LOCATION&&q.inside&&['A','B','C'].includes(q.room);
  const occupied=n=>n&&n.location===LOCATION&&n.present&&!n.absence&&(n.busy||n.engagedUntil>at);
  if(!pending&&waiting&&[q.staff.lee,q.staff.aniya,a].every(occupied)){
   sp.room='C';sp.backup=true;sp.activity='Helping a waiting customer while all three family members are occupied';
  }else if(sp.backup&&!sp.busy&&!(sp.engagedUntil>at)){
-  sp.room='G';sp.backup=false;sp.activity='Working downstairs; conversion service awaits facility integration';
+  sp.room='G';sp.backup=false;sp.activity='Working downstairs in the conversion suite';
  }
  return [];
 }
@@ -174,5 +188,5 @@ function contact(s,kind){
  const a=actor(s,'spectra');a.history.push({at:now(s),playerId:R().player(s),contact:kind,agreed:true});return {minutes:1,text:'Spectra agrees to a brief '+(kind==='hug'?'hug':'handclasp')+' and selectively becomes solid for the contact.',accepted:true,tone:'standard'};
 }
 for(const [id,key]of Object.entries(keys))Scene().registerActor(id,{name:profiles()[key].name,actor:s=>actor(s,id),space:s=>{const a=actor(s,id);return a.present&&!a.absence&&!a.dissipated&&a.location===LOCATION?LOCATION+':'+a.room:null;},relationshipPolicy:{datingEnabled:false,positive:id==='spectra'?['Specific appreciation +1; thoughtful relevant conversation or completed useful help +2; combined rolling daily limit +2','Preferred kinetic-sculpture gift +5 once per seven game days']:['Preferred gift +5','Thoughtful conversation about curses or interests +2'],negative:id==='spectra'?['Pressing after a privacy boundary or persisting in hero worship: -3','Blaming Lee or Aniya for her sacrifice: -3','Belittling her work or deliberately breaking an accepted commitment: -2']:['Repeated private questioning after refusal, family disrespect or unwelcome advances: -3 and warning'],weights:id==='spectra'?{'specific-compliment':1,'thoughtful-interest':2,'personal-sharing':0,'considerate-kindness':0,'shared-media':0}:undefined,interactionProfile:{interests:id==='spectra'?{craft:['craftsmanship','balance','kinetic','sculpture','cybernetics']}: {curses:['curse','curses','cursed item'],romance:['romance','novel','novels']},gifts:id==='spectra'?['kinetic sculpture']:['romance novel','BDSM toy','chastity device']}},ai:{dossier:identity[id],communication:voice[id]}});
-return Object.freeze({member,actor,available,context,reply,tick,initiative,contact,scar,hear,heardName,awardDelta,recordAward,giftReady,processSpeech,dialogueContract,generated,observeAnya,guardEntry,appearance});
+return Object.freeze({RESTORATION_POLICY,member,actor,available,context,reply,tick,initiative,contact,scar,hear,heardName,awardDelta,recordAward,giftReady,processSpeech,dialogueContract,generated,observeAnya,guardEntry,appearance});
 });

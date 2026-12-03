@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "totalPassed": 335,
+  "suites": [
+    {
+      "suite": "ai-context",
+      "passed": 65,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/ai-context-enforcement.log"
+    },
+    {
+      "suite": "aiko-capabilities",
+      "passed": 4,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-capabilities-enforcement.log"
+    },
+    {
+      "suite": "aiko-care",
+      "passed": 11,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-care-enforcement.log"
+    },
+    {
+      "suite": "aiko-casino-contract",
+      "passed": 8,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-casino-contract-enforcement.log"
+    },
+    {
+      "suite": "aiko-control",
+      "passed": 11,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-control-enforcement.log"
+    },
+    {
+      "suite": "aiko-persona",
+      "passed": 23,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-persona-enforcement.log"
+    },
+    {
+      "suite": "appearance-alignment",
+      "passed": 18,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/appearance-alignment-enforcement.log"
+    },
+    {
+      "suite": "current-appearance",
+      "passed": 18,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/current-appearance-enforcement.log"
+    },
+    {
+      "suite": "equipment-storage",
+      "passed": 30,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/equipment-storage-enforcement.log"
+    },
+    {
+      "suite": "form-minds",
+      "passed": 43,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-minds-enforcement.log"
+    },
+    {
+      "suite": "form-origins",
+      "passed": 17,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-origins-enforcement.log"
+    },
+    {
+      "suite": "form-presence",
+      "passed": 28,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-presence-enforcement.log"
+    },
+    {
+      "suite": "layla-capabilities",
+      "passed": 7,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/layla-capabilities-enforcement.log"
+    },
+    {
+      "suite": "layla-persona",
+      "passed": 9,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/layla-persona-enforcement.log"
+    },
+    {
+      "suite": "repository-retail",
+      "passed": 9,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/repository-retail-enforcement.log"
+    },
+    {
+      "suite": "resistance-availability",
+      "passed": 8,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/resistance-availability-enforcement.log"
+    },
+    {
+      "suite": "aiko-enforcement",
+      "passed": 26,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-enforcement-enforcement.log"
+    }
+  ],
+  "limits": [
+    "Synthetic completed-body and confirmed source-event fixtures",
+    "Actual casino event producers, shifts, wages, repayment and removal remain unbuilt",
+    "No owner save, paid model call or publication"
+  ]
+}

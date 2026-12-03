@@ -1,0 +1,16 @@
+/* Owner-directed Room F decorative tattoo flash and Anya's bounded provenance. */
+(function(r,f){const a=f((p,k)=>typeof module==='object'&&module.exports?require(p):r[k]);if(typeof module==='object'&&module.exports)module.exports=a;else r.EpiRepositoryRoomFArt=a;})(globalThis,function(get){
+'use strict';
+const PARLOR='Craft Ink and Piercings',ART=Object.freeze([
+ Object.freeze({id:'heart-wings',src:'assets/room-f-art/heart-wings.webp',title:'Heart and Wings',alt:'Framed black tribal lower-back tattoo flash with a central heart, sweeping wings and ornamental curls.'}),
+ Object.freeze({id:'celestial-fertility',src:'assets/room-f-art/celestial-fertility.png',title:'Celestial Fertility',alt:'Framed ornate fertility tattoo flash with a central womb motif, crescent moon, flowers and geometric ornament.'})
+]);
+const Q=()=>get('./form-repository','EpiFormRepository'),N=()=>get('./repository-specialists','EpiRepositorySpecialists');
+function inRoom(s){return Q().inside(s)&&Q().state(s).room==='F';}
+function subject(s,raw){const p=get('./roleplay-input','EpiRoleplayInput').parse(raw);if(!p.expressed)return false;const t=p.expressed;if(/\b(?:tattoo\w*|tramp stamps?|breeding (?:art|designs?|pictures?)|womb (?:art|designs?)|wall (?:art|pictures?|prints?)|artwork|framed (?:pictures?|prints?|art)|Craft (?:Ink|Tattoo))\b/i.test(t))return true;if(/\b(?:pictures?|prints?|drawings?|designs?)\b/i.test(t)&&/\b(?:those|these|wall|drew|made|from|where|who)\b/i.test(t))return true;const last=N().actor(s,'anya-singh').history?.at(-1);return last?.topic==='room-f-wall-art'&&last.playerId===get('./relationships','EpiRelationships').player(s)&&/\b(?:friend|artist|messages?|who|where|parlor|parlour)\b/i.test(t);}
+function available(s,id){if(!inRoom(s)||!['anya-singh','npc:anya-singh'].includes(id)||s.encounter?.active)return false;const a=N().actor(s,'anya-singh'),j=get('./repository-removal','EpiRepositoryRemoval').job(s);return !!(a.present&&!a.absence&&!a.sleeping&&a.location===Q().id&&a.room==='F'&&(!a.busy||j&&j.playerId===get('./relationships','EpiRelationships').player(s)&&a.removalServiceId===j.id)&&get('./scene-presence','EpiScene').present(s,'anya-singh'));}
+function answer(s,id,raw){if(!available(s,id)||!subject(s,raw))return null;return 'Those are tattoo designs from a friend of mine at '+PARLOR+'. We exchange messages occasionally. I liked the artwork enough to put a couple of pieces on the wall.';}
+function context(s,id,raw){const text=answer(s,id,raw);return text?{answer:text,officialMapName:PARLOR,friend:'An unnamed friend at the parlor;Anya occasionally exchanges messages with them.',limits:'Wall artwork only. No friend name,gender,romance,quest,appointment,tattoo effect,ink transfer or service is established.'}:null;}
+function reply(s,id,raw){const text=answer(s,id,raw);if(!text)return null;if(!get('../combat/kibbles-form','EpiKibblesForm').capabilities(s).speech)return null;const p=get('./roleplay-input','EpiRoleplayInput').parse(raw),a=N().actor(s,'anya-singh'),at=s.worldClock?.minutes||0;a.history.push({at,playerId:get('./relationships','EpiRelationships').player(s),heard:p.expressed,reply:text,topic:'room-f-wall-art'});a.history=a.history.slice(-60);a.engagedUntil=at+2;return {minutes:2,text};}
+return Object.freeze({PARLOR,ART,inRoom,subject,available,answer,context,reply});
+});

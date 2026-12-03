@@ -1,0 +1,41 @@
+{
+  "owner_reference": "latest complete chip design/template/case review request",
+  "owner_request": "Present actual design checklist,status,source conflicts and first risk proposal before affected implementation.",
+  "steps": [
+    {
+      "id": "chip-design-review",
+      "title": "Present comprehensive chip design checklist and first risk trigger proposal",
+      "kind": "review",
+      "authorization": "complete-chip-design-first",
+      "context": {
+        "locations": [
+          "Form Repository"
+        ],
+        "entities": [
+          "Erin",
+          "Kibbles"
+        ],
+        "systems": [
+          "repository-services"
+        ]
+      },
+      "requirements": [
+        {
+          "id": "checklist",
+          "label": "Complete shared and separate character case checklist distinguishes settled/open/runtime/test status"
+        },
+        {
+          "id": "templates",
+          "label": "Chip consideration added to existing templates without renumbering them"
+        },
+        {
+          "id": "review",
+          "label": "Present actual first risk proposal;no payout-first detour or claimed gameplay testing"
+        }
+      ],
+      "required_checks": [
+        "source"
+      ]
+    }
+  ]
+}

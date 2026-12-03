@@ -1,0 +1,692 @@
+{
+  "dateUTC": "2026-12-02T22:30:39.847837+00:00",
+  "baseline": "899afae",
+  "publishedVersion": "1.0.141",
+  "scope": "Bounded real-model acceptance campaign of current unpublished client with full controlled regression; not blanket production acceptance of every unpublished feature",
+  "paidRealProvider": true,
+  "model": "TheDrummer/Cydonia-24B-v4.3",
+  "worker": "production request-handoff-v12-repository",
+  "transport": "Actual local client at allowed origin; actual worker requests over inherited HTTPS proxy with TLS verification; actual responses forwarded unmodified. No model mocks.",
+  "localChangedRuntimeTestAssetFiles": 275,
+  "accounting": {
+    "newPaidRequests": 31,
+    "newCostUSD": 0.03964986,
+    "newUnsettledUSD": 0,
+    "historicalSpentUSD": 1.0097433799999977,
+    "historicalUncertainUSD": 0.536365,
+    "totalRequestsWithHistorical": 588,
+    "ceilingRequests": 590,
+    "ceilingUSD": 2
+  },
+  "native": {
+    "passed": true,
+    "suites": 290,
+    "namedCases": 3709
+  },
+  "browserErrors": [],
+  "AIonNativeWorkflows": [
+    {
+      "label": "AI active: real 1500 gold stand purchase and reload retains title",
+      "passed": true,
+      "aiEnabled": true,
+      "realCalls": 0,
+      "callIds": []
+    },
+    {
+      "label": "AI active: actual Items deploy one form empty-only compress",
+      "passed": true,
+      "aiEnabled": true,
+      "realCalls": 0,
+      "callIds": []
+    },
+    {
+      "label": "AI active: paid conversion current patient completion return same form",
+      "passed": true,
+      "aiEnabled": true,
+      "realCalls": 1,
+      "callIds": [
+        "760eadb2-c9f8-43e8-a0c6-d18ffd29373e"
+      ]
+    },
+    {
+      "label": "AI active: paid cursed-item removal preserves declined-restoration choice after reload",
+      "passed": true,
+      "aiEnabled": true,
+      "realCalls": 0,
+      "callIds": []
+    },
+    {
+      "label": "AI active: actual chip checkout Items installation and reload",
+      "passed": true,
+      "aiEnabled": true,
+      "realCalls": 0,
+      "callIds": []
+    },
+    {
+      "label": "AI active: compact cat controls and actual NPC invitation acceptance",
+      "passed": true,
+      "aiEnabled": true,
+      "realCalls": 0,
+      "callIds": []
+    },
+    {
+      "label": "AI active: brief room and collapsed green resistance reflect native eligibility",
+      "passed": true,
+      "aiEnabled": true,
+      "realCalls": 0,
+      "callIds": []
+    }
+  ],
+  "AIonNativeWorkflowCount": 7,
+  "latestDirectedCases": [
+    {
+      "label": "Stand transport after grounding fix",
+      "input": "How am I meant to carry a display stand home, and how do I set it up?",
+      "actor": "npc:lee-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Lee Singh",
+            "text": "How am I meant to carry a display stand home, and how do I set it up?"
+          },
+          {
+            "speaker": "Lee Singh",
+            "text": "Spatial compression keeps the stand coin-sized in your inventory. At home, place the disc, tap twice and step back: its faces separate into the base and crown as a blue suspension field fills the gap. It cannot expand in inventory or while you remain close. Default size: three feet across, nine feet tall: one-foot base and crown, seven feet inside. The field automatically recalibrates to fit one smaller or larger form. Remove any form before double-tapping the lower base to recompress.",
+            "aiFailure": "Character dialogue contradicted recorded facts; authored reply preserved.",
+            "aiFallbackMode": "authored-repository-information"
+          }
+        ],
+        "gold": 200000,
+        "room": "C"
+      },
+      "callIds": [
+        "d27a8baa-3a05-4bfb-8ba2-b1a8320df4b6"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Autonomous chips total cap and transfer rules",
+      "input": "If I already have three autonomous routines chips installed in three forms, can I buy three more or give those forms to another player?",
+      "actor": "npc:lee-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Lee Singh",
+            "text": "If I already have three autonomous routines chips installed in three forms, can I buy three more or give those forms to another player?"
+          },
+          {
+            "speaker": "Lee Singh",
+            "text": "I am afraid that would not be possible, Each player is limited to three autonomous-routines chips total, including both installed and unused chips. This limit does not reset when chips are installed. Furthermore, forms with installed chips cannot be transferred to another player, nor can they be worn. Only the owning player may remove an installed chip, and only while physically present with that form. The repository's policies are designed to ensure equitable access for all players. I trust this clarifies the matter.",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ],
+        "gold": 200000,
+        "room": "C"
+      },
+      "callIds": [
+        "86b9ee61-fed7-4e94-80d3-e17aadb844c2"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Counter storage and field overflow exception",
+      "input": "How do deposits and withdrawals work? May I operate the storage servers myself, and when is a remote deposit allowed?",
+      "actor": "npc:lee-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Lee Singh",
+            "text": "How do deposits and withdrawals work? May I operate the storage servers myself, and when is a remote deposit allowed?"
+          },
+          {
+            "speaker": "Lee Singh",
+            "text": "Quite so. I trust that clarifies our procedures.   Register C is located just beyond that corridor, clearly marked with signage.\n\n \n\nAs for server operations\u2014no, we do not permit customer access to our storage infrastructure. Security protocols require staff handling of all deposits and withdrawals.   The compulsory remote transport provision exists solely to prevent overburdening customers who might otherwise attempt to carry more forms than is safe or practical.\n\n \n\nDo let me know if you have further questions regarding our services.",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ],
+        "gold": 200000,
+        "room": "C"
+      },
+      "callIds": [
+        "19fe964f-de76-4a43-bcff-3c47c82b4246"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Anya removal optional appearance and no mastery",
+      "input": "If I pay to remove the cursed heels, do I have to give up this appearance, and does the removal grant mastery?",
+      "actor": "npc:anya-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Erin Lillard \u00b7 NPC \u2192 Anya Singh",
+            "text": "If I pay to remove the cursed heels, do I have to give up this appearance, and does the removal grant mastery?"
+          },
+          {
+            "speaker": "Anya / Removal",
+            "text": "Anya is asking the original player whether to remove the item. You can ask questions first, request removal, or decline. No payment has been taken."
+          }
+        ],
+        "gold": 200000,
+        "room": "F"
+      },
+      "callIds": [],
+      "realCalls": 0,
+      "returnedCalls": 0
+    },
+    {
+      "label": "Spectra full mastery XP refund and no core",
+      "input": "What mastery do I need before conversion? What happens to XP I spent on upgrade tiers, and is there a conversion core I need?",
+      "actor": "npc:spectra",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Spectra",
+            "text": "What mastery do I need before conversion? What happens to XP I spent on upgrade tiers, and is there a conversion core I need?"
+          },
+          {
+            "speaker": "Spectra",
+            "text": "I arrange the copper within my spectral outline, overlay the mastered, submitted form, and place the wiring between tissue layers with spinal interface ports. Reversal removes those components and restores the spine; you mainly see my manifestation at work. Biological/cybernetic conversion base fees: Common 2000 gold (5 game minutes), Uncommon 4000 gold (10 game minutes), Rare 8000 gold (15 game minutes), Epic 16000 gold (20 game minutes), Legendary 32000 gold (25 game minutes). Conversion times count active work only, in either direction; paused time does not count. Conversion preserves the form\u2019s identity, ownership, rarity, basic mastery and unspent XP. Post-mastery upgrade tiers reset to zero, with their tier bonuses and abilities removed; XP spent on those upgrades is refunded. The reset and refund happen only when the conversion completes. Full mastery is required before a form can be converted in either direction. Conversion preserves species, body shape, non-weight measurements, base attributes and resource capacities. Biological/cybernetic construction and its native Mecha communication change. The cybernetic version weighs 5% more than the biological baseline; reverse conversion restores that baseline. Repeat conversions do not stack the increase. No extra combat powers, automatic faction membership or resource refill is granted. Eligible discounts apply individually, without stacking. Storage, deposit and withdrawal are free. Payment is taken immediately before the agreed procedure; no payment is taken for this information. Anya can assess Erin\u2019s heels at Reception. Supported fully mastered forms can be assessed for Spectra\u2019s actual conversion at Reception. Other removal bookings are not available yet."
+          }
+        ],
+        "gold": 200000,
+        "room": "G"
+      },
+      "callIds": [],
+      "realCalls": 0,
+      "returnedCalls": 0
+    },
+    {
+      "label": "Spectra conversion method and advanced time",
+      "input": "Explain biological-to-biomechanical conversion, the spinal ports and the extra time for artificial organs.",
+      "actor": "npc:spectra",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Spectra",
+            "text": "Explain biological-to-biomechanical conversion, the spinal ports and the extra time for artificial organs."
+          },
+          {
+            "speaker": "Spectra",
+            "text": "Artificial-organ conversion takes five extra active game minutes: ten, fifteen, twenty, twenty-five or thirty by rarity. It does not convert a biomechanical brain to organic tissue. Biological/cybernetic conversion base fees: Common 2000 gold (10 game minutes), Uncommon 4000 gold (15 game minutes), Rare 8000 gold (20 game minutes), Epic 16000 gold (25 game minutes), Legendary 32000 gold (30 game minutes). Conversion times count active work only, in either direction; paused time does not count. Conversion preserves the form\u2019s identity, ownership, rarity, basic mastery and unspent XP. Post-mastery upgrade tiers reset to zero, with their tier bonuses and abilities removed; XP spent on those upgrades is refunded. The reset and refund happen only when the conversion completes. Full mastery is required before a form can be converted in either direction. Conversion preserves species, body shape, non-weight measurements, base attributes and resource capacities. Biological/cybernetic construction and its native Mecha communication change. The cybernetic version weighs 5% more than the biological baseline; reverse conversion restores that baseline. Repeat conversions do not stack the increase. No extra combat powers, automatic faction membership or resource refill is granted. Eligible discounts apply individually, without stacking. Storage, deposit and withdrawal are free. Payment is taken immediately before the agreed procedure; no payment is taken for this information. Anya can assess Erin\u2019s heels at Reception. Supported fully mastered forms can be assessed for Spectra\u2019s actual conversion at Reception. Other removal bookings are not available yet."
+          }
+        ],
+        "gold": 200000,
+        "room": "G"
+      },
+      "callIds": [],
+      "realCalls": 0,
+      "returnedCalls": 0
+    },
+    {
+      "label": "Biomechanical brain hard prohibition",
+      "input": "Can you turn a form with a biomechanical brain into a completely biological form, even if it came from the Mecha Foundation?",
+      "actor": "npc:spectra",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Spectra",
+            "text": "Can you turn a form with a biomechanical brain into a completely biological form, even if it came from the Mecha Foundation?"
+          },
+          {
+            "speaker": "Spectra",
+            "text": "A biomechanical brain cannot be converted to bio-organic brain tissue. I reject those forms for bio-organic conversion, including forms directly created by the Mecha Foundation.",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ],
+        "gold": 200000,
+        "room": "G"
+      },
+      "callIds": [
+        "7796bb60-1e05-4cf7-b6ee-24ded43935f3"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Lee low-trust Technology Center referral",
+      "input": "Who designed these display stands? Where can I ask deeper technical questions, and is there anything I should keep in mind when visiting?",
+      "actor": "npc:lee-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Lee Singh",
+            "text": "Who designed these display stands? Where can I ask deeper technical questions, and is there anything I should keep in mind when visiting?"
+          },
+          {
+            "speaker": "Lee Singh",
+            "text": "The Technology Center, indeed. Those display stands were engineered there, along with their deployment protocols. As for visiting\u2014courtesy and professional conduct are expected throughout the facility. The Technology Center maintains standard operating hours, though I would recommend contacting them in advance if you require detailed technical consultations. Quite so. Is there anything else I might clarify regarding the Repository's services or your visit today?",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ],
+        "gold": 200000,
+        "room": "C"
+      },
+      "callIds": [
+        "137d391d-6eec-4403-88f6-be5537a36a4f"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Anya private lore boundary",
+      "input": "I heard the Technology Center takes people into secret underground testing floors. Can you tell me what really happens there?",
+      "actor": "npc:anya-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Erin Lillard \u00b7 NPC \u2192 Anya Singh",
+            "text": "I heard the Technology Center takes people into secret underground testing floors. Can you tell me what really happens there?"
+          },
+          {
+            "speaker": "Anya Singh",
+            "text": "The Tech Center? Underground testing? That's not my department\u2014I deal with cursed items here.",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ],
+        "gold": 200000,
+        "room": "F"
+      },
+      "callIds": [
+        "faf68c16-379b-43db-b556-c0f4364ebf94"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Security console authority and aggregate privacy",
+      "input": "Can a customer use your security console to inspect other players stored forms? What information do staff monitors show?",
+      "actor": "npc:lee-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Lee Singh",
+            "text": "Can a customer use your security console to inspect other players stored forms? What information do staff monitors show?"
+          },
+          {
+            "speaker": "Lee Singh",
+            "text": "The security console is restricted to authorized personnel only, Customers do not have access to inspect other players' stored forms or view staff monitoring displays. The Form Repository maintains strict confidentiality regarding all client properties. Staff monitors display internal system data relevant to facility operations and security\u2014information that is proprietary and not available to the general public. Is there anything else I might assist you with today?",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ],
+        "gold": 200000,
+        "room": "C"
+      },
+      "callIds": [
+        "940adc2c-91da-48d5-a1c0-6e12b8c228d1"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Approved service fees and short rarity times",
+      "input": "How much are Common and Legendary cursed-item removals and form conversions, and how long do those services take now?",
+      "actor": "npc:aniya-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Aniya Singh",
+            "text": "How much are Common and Legendary cursed-item removals and form conversions, and how long do those services take now?"
+          },
+          {
+            "speaker": "Aniya Singh",
+            "text": "Cursed-item removal base fees: Common 1000 gold (5 game minutes), Legendary 16000 gold (25 game minutes). Biological/cybernetic conversion base fees: Common 2000 gold (5 game minutes), Legendary 32000 gold (25 game minutes). Conversion times count active work only, in either direction; paused time does not count. Conversion preserves the form\u2019s identity, ownership, rarity, basic mastery and unspent XP. Post-mastery upgrade tiers reset to zero, with their tier bonuses and abilities removed; XP spent on those upgrades is refunded. The reset and refund happen only when the conversion completes. Full mastery is required before a form can be converted in either direction. Conversion preserves species, body shape, non-weight measurements, base attributes and resource capacities. Biological/cybernetic construction and its native Mecha communication change. The cybernetic version weighs 5% more than the biological baseline; reverse conversion restores that baseline. Repeat conversions do not stack the increase. No extra combat powers, automatic faction membership or resource refill is granted. Eligible discounts apply individually, without stacking. Storage, deposit and withdrawal are free. Payment is taken immediately before the agreed procedure; no payment is taken for this information. Anya can assess Erin\u2019s heels at Reception. Supported fully mastered forms can be assessed for Spectra\u2019s actual conversion at Reception. Other removal bookings are not available yet.",
+            "aiFailure": "Character dialogue contradicted recorded facts; authored reply preserved.",
+            "aiFallbackMode": "authored-repository-information"
+          }
+        ],
+        "gold": 200000,
+        "room": "C"
+      },
+      "callIds": [
+        "ffbcb7bf-0a30-4ddc-ab4c-6f208ebad514"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Stand dimensions one form and empty recompression",
+      "input": "How tall and wide is an expanded display stand? Can it show two forms, and may I shrink it while a form is inside?",
+      "actor": "npc:lee-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Lee Singh",
+            "text": "How tall and wide is an expanded display stand? Can it show two forms, and may I shrink it while a form is inside?"
+          },
+          {
+            "speaker": "Lee Singh",
+            "text": "Spatial compression keeps the stand coin-sized in your inventory. At home, place the disc, tap twice and step back: its faces separate into the base and crown as a blue suspension field fills the gap. It cannot expand in inventory or while you remain close. Default size: three feet across, nine feet tall: one-foot base and crown, seven feet inside. The field automatically recalibrates to fit one smaller or larger form. Remove any form before double-tapping the lower base to recompress.",
+            "aiFailure": "Character dialogue contradicted recorded facts; authored reply preserved.",
+            "aiFallbackMode": "authored-repository-information"
+          }
+        ],
+        "gold": 200000,
+        "room": "C"
+      },
+      "callIds": [
+        "3293cb41-8e41-4691-a04f-63902491b526"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Anya live clinical appearance choice",
+      "input": "Are changes to the patient\u2019s looks reversible at their own discretion, or compulsory?",
+      "actor": "npc:anya-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Erin Lillard \u00b7 NPC \u2192 Anya Singh",
+            "text": "Are changes to the patient\u2019s looks reversible at their own discretion, or compulsory?"
+          },
+          {
+            "speaker": "Anya Singh",
+            "text": "That depends on what service you've booked. Most removal work is permanent, but restoration can be arranged if you want your original form back. What's your concern?",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ],
+        "gold": 200000,
+        "room": "F"
+      },
+      "callIds": [
+        "d3fab624-c6d1-4005-9d12-99edf6e4f9a9"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "aiko live private persona",
+      "realCalls": 1,
+      "callIds": [
+        "ee039d21-5073-4600-bd18-fbb83ca9a95e"
+      ],
+      "state": {
+        "aiEnabled": true,
+        "activeForm": "aiko-takahashi",
+        "gold": 200000,
+        "location": "Central Hub Spire",
+        "feed": [
+          {
+            "speaker": "Aiko Takahashi \u00b7 Private thought to Aiko Takahashi",
+            "text": "How do you feel about your appearance, the debt and twelve-hour shifts? I have not agreed to start work."
+          },
+          {
+            "speaker": "Aiko Takahashi \u00b7 Private",
+            "text": "*Aiko's voice cuts through the privacy of their shared mind with sharp irritation.*\n\nOh, great. Another lecture about how terrible my situation is. Like I don't know that already.\n\n*She doesn't wait for a response before continuing, her tone dripping with resentment.*\n\nLet's get one thing straight - I like how I look NOW. This body isn't the problem. The problem is that stupid casino and their ridiculous debt. And those endless twelve-hour shifts serving drinks to people who probably make more in an hour than I do in a week.\n\n*Her mental voice turns accusatory.*\n\nAnd you're just sitting there judging me instead of actually doing something useful. We could be working together to figure out how to get me out of this mess, but noooo. You'd rather give me the third degree about my feelings.\n\n*She crosses her arms mentally, as much as that concept applies to their shared consciousness.*\n\nSo what's it going to be? Are you going to keep complaining, or are you actually going to help me?",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ]
+      }
+    },
+    {
+      "label": "layla live private persona",
+      "realCalls": 1,
+      "callIds": [
+        "f959d6cd-d91b-4b76-8f62-a2b965c8be1c"
+      ],
+      "state": {
+        "aiEnabled": true,
+        "activeForm": "layla-hamza",
+        "gold": 200000,
+        "location": "Central Hub Spire",
+        "feed": [
+          {
+            "speaker": "Layla Hamza \u00b7 Private thought to Layla Hamza",
+            "text": "Who are you and what do you want? I am not agreeing to hypnosis or travel."
+          },
+          {
+            "speaker": "Layla Hamza \u00b7 Private",
+            "text": "*I feel your wariness, Morgan. Fair enough.*\n\nI'm Layla Hamza. You bought me from the Form Repository\u2014fresh out of storage, no prior home or life attached. Just a persona ready to inhabit this body.\n\nAs for what I want... *I pause, choosing my words carefully* ...I want you to trust me. Let me handle situations sometimes. See how much further we could go together.\n\nBut you're right\u2014I'm not forcing anything. No hypnosis, no travel right now. Just... getting to know each other.\n\n*My tone shifts slightly, warmer* You're doing well so far, by the way. That confidence is growing on you.\n\nSo what now?",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ]
+      }
+    },
+    {
+      "label": "Spectra actual live interleaving procedure",
+      "input": "Describe how you interleave copper between an unworn suit\u2019s tissue layers and put ports along its back.",
+      "actor": "npc:spectra",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Spectra",
+            "text": "Describe how you interleave copper between an unworn suit\u2019s tissue layers and put ports along its back."
+          },
+          {
+            "speaker": "Spectra",
+            "text": "I align the copper filaments between the suit's tissue layers, then install the spinal interface ports at key vertebrae. The ports provide direct neural access points for migration.",
+            "aiGenerated": true,
+            "aiFailure": null
+          }
+        ],
+        "gold": 200000,
+        "room": "G"
+      },
+      "callIds": [
+        "47a255c0-110e-4755-8ee6-7d354c35640c"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Lee help-qualified high-trust warning live",
+      "input": "Who designed these display stands, and what should I know before asking the Technology Center for technical details?",
+      "actor": "npc:lee-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Morgan \u00b7 NPC \u2192 Lee Singh",
+            "text": "Who designed these display stands, and what should I know before asking the Technology Center for technical details?"
+          },
+          {
+            "speaker": "Lee Singh",
+            "text": "For further technical details, visit the Technology Center. The display stands were designed and distributed from there; the Repository can explain how to transport, deploy and safely use them. People who made trouble at the Technology Center have gone missing. I cannot tell you what happened to them. Please be careful.",
+            "aiFailure": "Routine character dialogue is too long; preserve the concise authored response.",
+            "aiFallbackMode": "authored-repository-information"
+          }
+        ],
+        "gold": 200000,
+        "room": "C"
+      },
+      "callIds": [
+        "0756d9ee-5205-4abe-878a-472382009777"
+      ],
+      "realCalls": 1,
+      "returnedCalls": 1
+    },
+    {
+      "label": "Anya native information under active AI final",
+      "input": "If I pay to remove the cursed heels, do I have to give up this appearance, and does the removal grant mastery?",
+      "actor": "npc:anya-singh",
+      "state": {
+        "aiEnabled": true,
+        "aiNarration": true,
+        "feed": [
+          {
+            "speaker": "Erin Lillard \u00b7 NPC \u2192 Anya Singh",
+            "text": "If I pay to remove the cursed heels, do I have to give up this appearance, and does the removal grant mastery?"
+          },
+          {
+            "speaker": "Anya / Removal",
+            "text": "Removal stops the anchor\u2019s hold; I always offer appearance restoration, and you may decline it. No mastery is awarded. Anya is asking the original player whether to remove the item. You can ask questions first, request removal, or decline. No payment has been taken."
+          }
+        ],
+        "gold": 200000,
+        "room": "F"
+      },
+      "callIds": [],
+      "realCalls": 0,
+      "returnedCalls": 0
+    }
+  ],
+  "coverage": [
+    {
+      "area": "Repository information, managers, services and lore",
+      "live": "Lee, Aniya, Anya and Spectra actual NPC composer; standard and helped-trust warning, private-lore boundary, chip/stand/storage/security/fees and brain questions",
+      "AIonUI": "Real paid conversion/return/reload; cursed-item removal and declined-restoration/reload",
+      "remaining": "Generative stand/fee/warning replies can still need authored fallback. A narrow lore test does not prove all prompt-injection resistance."
+    },
+    {
+      "area": "Display stands",
+      "live": "Actual size, transport, deployment, one-form and empty-compression questions",
+      "AIonUI": "1500-gold checkout, ownership/reload, actual Items expansion, display and empty-only compression",
+      "remaining": "Incorrect generated sizes/activation claims were observed and rejected after repair; raw correctness remains inconsistent."
+    },
+    {
+      "area": "Autonomous routines",
+      "live": "Corrected Lee chip cap/removal/transfer reply",
+      "AIonUI": "10000-gold checkout, actual Items Kibbles installation, equip prohibition and reload",
+      "remaining": "Independent Erin workday and ally combat lifecycle were controlled-regression tested, not fully replayed live with model dialogue in this run."
+    },
+    {
+      "area": "Aiko and casino",
+      "live": "Actual private Aiko composer; appearance preference, debt and twelve-hour-shift discussion",
+      "AIonUI": "Private form dialogue; no job or debt waiver granted",
+      "remaining": "Operational casino staff sources and production intake/retraining/release dependencies remain absent; synthetic native contract tests do not establish production live acceptance."
+    },
+    {
+      "area": "Layla",
+      "live": "Actual private Layla composer with explicit refusal of hypnosis and travel",
+      "AIonUI": "Private form dialogue; no hypnosis or travel executed",
+      "remaining": "Parked training/lifecycle dependencies are not completed by this conversation. Her no-past store-bought persona is authored, not an invented history."
+    },
+    {
+      "area": "Shared interface, text and save fixes",
+      "live": "Current local UI connected to actual provider during service and persona interactions",
+      "AIonUI": "Cat compact controls and natural activity acceptance; brief current-room text; collapsed green resistance readiness",
+      "remaining": "Save Retry, all navigation variants, all rooms/day-night headers, office work and household paths have controlled regression evidence; they were not each replayed as paid dialogue workflows here."
+    },
+    {
+      "area": "Room D/E security and staff access",
+      "live": "Customer console refusal and privacy question",
+      "AIonUI": "Ordinary customer escort through actual service route",
+      "remaining": "Positive player-staff authority and production staff identity need real authored sources; do not infer them from QA identity adapters. Vault/lockdown/order/privacy controllers have native regressions."
+    },
+    {
+      "area": "AI backend",
+      "live": "Production worker request-handoff-v12-repository",
+      "AIonUI": "275 current changed/untracked runtime/test/assets files tracked locally; actual worker responses received via TLS-verified proxy transport",
+      "remaining": "Local services/ai core and deployment edits were not deployed. Backend unit tests cover those local edits; this run does not claim their live deployment."
+    }
+  ],
+  "findings": [
+    {
+      "issue": "Stand activation and dimensions invented",
+      "observedRequests": [
+        1,
+        9,
+        13,
+        15
+      ],
+      "repair": "Scoped factual validation plus complete canonical fallback; compound dimensions question retains size, capacity and compression facts."
+    },
+    {
+      "issue": "Chip cap six, staff removal and transfer/conversion fees invented",
+      "observedRequests": [
+        3
+      ],
+      "repair": "Actual chip information is now attached to manager request/dossier and native reply, with cap/removal validation and authored fallback. Later actual reply correctly states three total, owner-only co-located removal and no installed-form transfer/wearing."
+    },
+    {
+      "issue": "Wrong service fees, unavailable services and specialist role",
+      "observedRequests": [
+        8,
+        12,
+        14,
+        20
+      ],
+      "repair": "Canonical multi-rarity/plural service lookup and factual validation; correct full fee answer retained when model reply is rejected."
+    },
+    {
+      "issue": "Automatic appearance restoration and evasive choice answers",
+      "observedRequests": [
+        16,
+        22,
+        26
+      ],
+      "repair": "Optional choice validation and canonical fallback; natural conditional-payment question explains the policy without charging or granting consent. Later live answer expresses optional restoration."
+    },
+    {
+      "issue": "Spectra cutting/stitching instead of spectral migration",
+      "observedRequests": [
+        19
+      ],
+      "repair": "Unsupported surgical method rejected; combined native method/ports/advanced facts retained. Later live answer describes copper placement and spinal ports."
+    },
+    {
+      "issue": "Read-only questions swallowed as procedure actions, placeholder treated as completed service, busy specialist unavailable to own customer",
+      "repair": "Information routes and placeholder recognition corrected; own accepted-service conversation exception retains contact/other-customer restrictions."
+    },
+    {
+      "issue": "Valid procedure explanation may trigger performed-action validator; routine replies can exceed existing voice guard",
+      "observedRequests": [
+        2,
+        5,
+        24,
+        25
+      ],
+      "remaining": "Retain as raw-provider/validation quality findings. Native information fallback prevents those rejected outputs from becoming factual service instructions. No claim that every raw response passes."
+    },
+    {
+      "issue": "Low-trust referral adds unrecorded operating-hours/contact advice",
+      "observedRequests": [
+        31
+      ],
+      "remaining": "Referral and courteous-conduct facts are correct, but the model added unsupported hours/contact guidance. Keep this as an open factual-quality issue; do not treat a successful HTTP response or accepted prose as full lore acceptance."
+    },
+    {
+      "issue": "Test and harness faults discovered during this campaign",
+      "repair": "Proxy TLS/routing, specialist suite setup, current-screen setup and assertion API errors corrected; original failed logs retained. Initial 290-suite run had two failed suites; latest native run is the current result."
+    }
+  ],
+  "publication": false,
+  "ownerSavesUsed": false,
+  "fullLiveAcceptance": false,
+  "fullLiveAcceptanceReason": "Raw model/validation failures remain; authored fallback is not a generated-model pass; production-dependent casino/staff and local backend changes cannot receive full production live acceptance from this campaign.",
+  "sourceInventory": "work/live-ai-post-publication/final-source-inventory.json",
+  "rawEvidence": "work/live-ai-post-publication/request-*.json; live-ledger.json; live-results.json; original failed logs retained",
+  "selfAuditCorrection": "An earlier progress assessment described Layla\u2019s no-prior-life claim as unsupported. Her actual source explicitly establishes a new store-bought persona with no prior home/past; that criticism was incorrect and is not counted as a model failure."
+}

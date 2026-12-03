@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": 3,
+  "checks": [
+    "actual private composer describes off-duty cropped tank and shorts",
+    "actual private composer describes satin camisole and matching briefs",
+    "reload preserves wardrobe preferences without garment grants or changing worn heels"
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Wardrobe taste/presets only; actual supplied outfits and changing remain source-dependent",
+    "Synthetic completed-body fixture; no owner save, paid call or publication"
+  ]
+}

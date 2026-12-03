@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "passed": 4,
+  "checks": [
+    "actual private composer gives the approved18to06shift hours",
+    "actual private composer gives07to15preferred sleep without starting sleep",
+    "reload retains registered overnight timetable and midnight meal break",
+    "schedule questions grant no attendance, wages, venue state or resource recovery"
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Source timetable and native replies; actual venue activity executor remains deferred",
+    "Synthetic completed-body fixture, no owner save/paid model call/publication"
+  ]
+}

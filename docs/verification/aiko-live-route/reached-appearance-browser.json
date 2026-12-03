@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "actual Wear button rejects missing live physical-return source without equipping",
+    "Appearance tab updates reached hair while original height and feet remain",
+    "live feed preserves existing black colour and private voice has not started at hair",
+    "typed continue applies face only and starts the private voice at that reached stage",
+    "reload preserves current appearance and stage without advancing or replaying it",
+    "native buttons update each remaining stage in Appearance and finish the full body before arrival",
+    "feed height direction uses real prior height and original body/possessions remain recorded"
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Fresh isolated slot3 only",
+    "QA merchandise and physical-return adapters;production stock,actual route source and intake remain absent",
+    "No paid AI or publication"
+  ]
+}

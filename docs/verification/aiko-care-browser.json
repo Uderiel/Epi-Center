@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "passed": 8,
+  "checks": [
+    "actual Aiko care menu offers three limited body regions without a false green resistance state",
+    "pending explicit care offer survives reload without time or control changes",
+    "accept button performs one ordinary two-minute care action with Aiko reaction and preserved meters",
+    "repeat acceptance cannot repeat the action or time cost",
+    "typed request and menu decline share the controller with zero time and no relationship punishment",
+    "typed explicit acceptance follows the same physical action and normal cost",
+    "worn stilettos block foot massage with no undressing or consumed action",
+    "actual composer submission reaches the same request and acceptance controllers"
+  ],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "pageErrors": [],
+  "limits": [
+    "Synthetic save only",
+    "Existing neutral body-care controller; no new recovery benefit or full routine",
+    "No new acquisition, casino, debt, general authority or resistance lifecycle",
+    "No paid model calls"
+  ]
+}

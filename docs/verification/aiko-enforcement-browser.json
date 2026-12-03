@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "passed": 9,
+  "checks": [
+    "normal fixture creates no casino account, violation or charge",
+    "real drawer switches blue, disables resistance and displays30minute override/debt",
+    "actual typed resistance uses the same override gate without spending Resolve",
+    "care menu and actual typed care requests share the physical-control gate",
+    "reload preserves fixed expiry and exactly one500gold daily ordinary-uniform charge",
+    "actual world clock expiry restores ordinary resistance and care controls",
+    "replaying a completed source event cannot restart override or debit personal gold",
+    "actual loaded controller counts first three service failures without a fine and charges500on the fourth",
+    "daily service failure count survives reload and fifth failure cannot duplicate the daily charge"
+  ],
+  "pageErrors": [],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "limits": [
+    "Synthetic completed-body/source-ledger fixture; no actual casino event producer or service dispatcher",
+    "No actual customer, order, shift, wage, repayment or removal procedure",
+    "No owner save, paid model call or deployment"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "base": "http://127.0.0.1:8792",
+  "scope": "Native checkout/storage/clock/body-input/origin/request projection with a synthetic generic form; fixture activates its body directly because its transformation route is not authored.",
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "generationRequests": 0,
+  "checks": [
+    "actual hub loads the origin module and both authored form branches",
+    "normal quote and payment acquire only actual synthetic stock with fresh-world-history metadata",
+    "clock and shared context do not create a former home workplace or fixed schedule for the active fixture",
+    "typed self-observation uses the real body controller and records an actual experience",
+    "private-form facts reach the existing backend projection without inherited history or automatic access",
+    "reload preserves acquired ownership source experiences and spent resources",
+    "Repository custody and retrieval retain the actual form origin and earned state",
+    "known quest-form profile retains its native identity and bedtime schedule",
+    "approved Layla image resolves from the actual catalogue reference"
+  ],
+  "errors": [],
+  "passed": true
+}

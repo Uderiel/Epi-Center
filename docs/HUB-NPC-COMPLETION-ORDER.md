@@ -1,3 +1,7 @@
+## Latest owner sequence — finish Repository; Layla parked
+
+Finish Repository merchandise, service descriptions/contracts, room layouts/images and combined integration under FORM-REPOSITORY-COMPLETION-PLAN.md (D25/D26/D23). Preserve parked Layla components; remaining work isD29–D45 and residence/debtD27/D28. The owner asks about the minimum sale-to-equip/ordinary-play connection; that precise integration checklist is in the facility plan, without reopening the whole appearance/personality design. Then Going Out of Business/phoneD46. Other paper designs/building expansions areD47–D51; preserve existing Applewood homes and Technology Center third-floor implementations. This supersedes earlier work-order headings where they differ.
+
 ## Current owner direction — Markus deferred; two testable opening forms
 
 Markus, the entire male werewolf form, is explicitly deferred until the northern forest, prey/pack systems and a real environment for integrated testing are built. Preserve his approved template, existing prototype code and verification history. Do not include him in opening sale stock, continue his design, or present his component tests as completed forest integration. Revisit and finish him with the forest build. See unfinished-work entriesD21/D22 in DEFERRED-SYSTEMS-TRACKER.md.

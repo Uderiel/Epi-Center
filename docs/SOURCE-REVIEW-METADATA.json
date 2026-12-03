@@ -92,6 +92,60 @@
       "file": "rebuild/hub/club-appearance.js",
       "symbol": "EpiClubAppearance",
       "marker": "(explicit adult)"
+    },
+    {
+      "id": "aiko-casino-enforcement",
+      "file": "rebuild/hub/aiko-enforcement.js",
+      "symbol": "consumeEvent / status",
+      "marker": "(explicit adult)"
+    },
+    {
+      "id": "aiko-legacy-retention",
+      "file": "rebuild/hub/aiko-retention.js",
+      "symbol": "wear / release",
+      "marker": "(explicit adult)"
+    },
+    {
+      "id": "aiko-first-wear-stages",
+      "file": "rebuild/hub/aiko-first-wear.js",
+      "symbol": "stages and reached",
+      "marker": "(explicit adult)"
+    },
+    {
+      "id": "aiko-first-wear-description",
+      "file": "rebuild/hub/aiko-transition-description.js",
+      "symbol": "frame and describe",
+      "marker": "(explicit adult)"
+    },
+    {
+      "id": "aiko-first-wear-feed",
+      "file": "rebuild/hub/aiko-first-wear-ui.js",
+      "symbol": "aikoFirstWearAction",
+      "marker": "(explicit adult)"
+    },
+    {
+      "id": "aiko-authorized-release-refit",
+      "file": "rebuild/hub/aiko-casino-release.js",
+      "symbol": "release / legacyRefit",
+      "marker": "(explicit adult)"
+    },
+    {
+      "id": "aiko-authorized-release-feed",
+      "file": "rebuild/hub/aiko-casino-release-ui.js",
+      "symbol": "aikoCasinoReleaseAction",
+      "marker": "(explicit adult)"
+    },
+    {
+      "id": "erin-paid-service-reversion",
+      "file": "rebuild/hub/erin-restoration.js",
+      "symbol": "completeServiceRemoval",
+      "marker": "(explicit adult)"
+    },
+    {
+      "id": "spectra-paid-form-conversion",
+      "file": "rebuild/hub/repository-conversion.js",
+      "symbol": "complete",
+      "marker": "(explicit adult)"
     }
   ],
   "futureTransformationConvention": "Add the plain source comment // (explicit adult) beside future transformation sequence code."

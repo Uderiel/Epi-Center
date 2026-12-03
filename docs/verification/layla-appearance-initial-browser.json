@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "checks": [
+    "actual hub loads partial Layla appearance through shared catalogue",
+    "approved bangs retained and unapproved weight remains unspecified",
+    "loading catalogue neither grants nor equips Layla"
+  ],
+  "errors": []
+}

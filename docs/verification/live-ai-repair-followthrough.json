@@ -1,0 +1,87 @@
+{
+  "dateUTC": "2026-12-03T00:32:57.275246+00:00",
+  "ownerInstruction": "Continue fixing the issues; the earlier test report was not a cancellation.",
+  "localFixesVerified": true,
+  "rawModelAcceptance": false,
+  "published": false,
+  "ownerSavesUsed": false,
+  "knownRepairs": [
+    "Reject invented Technology Center operating hours, advance-contact or booking rules; show approved referral.",
+    "Allow descriptive I fold the copper explanation for an actual procedure question while retaining stage-direction rejection.",
+    "Honor explicitly requested detail instead of applying routine length rejection.",
+    "Attach authoritative read-only conversion information to the actual NPC packet; no service action or payment.",
+    "Reject invented thermal bonding, adhesives and surgery; require the approved spectral overlay/migration mechanism in a method explanation.",
+    "Accept valid prose or compatible specialist JSON without displaying its schema.",
+    "Frame backend information as information rather than a completed procedure; deployment bundle rebuilt."
+  ],
+  "controlledRegression": {
+    "passed": true,
+    "suites": 290,
+    "namedCases": 3715
+  },
+  "phoneReplay": {
+    "passed": true,
+    "cases": 5,
+    "newPaidRequests": 0,
+    "casesWithCapturedRealResponses": 2,
+    "syntheticPositiveControls": 3,
+    "browserErrors": [],
+    "report": "work/live-ai-repair-followthrough/recorded-response-browser.json"
+  },
+  "actualNewLiveRequests": {
+    "count": 2,
+    "costUSD": 0.00342846,
+    "results": [
+      {
+        "case": "Technology Center referral after fix",
+        "requestId": "0e309d40-21f4-4c9a-b14f-9ffd86d390d0",
+        "rawFactualPass": false
+      },
+      {
+        "case": "Spectra descriptive explanation after fix",
+        "requestId": "99afc92b-3ee5-4278-bd8b-92c61a3233b2",
+        "rawFactualPass": false
+      }
+    ],
+    "note": "Referral invention was rejected in the real live UI. The new thermal/adhesive invention was initially accepted, then repaired and verified by replaying that exact paid response through the current UI. It was not a third fresh model request."
+  },
+  "campaignAccounting": {
+    "newPaidRequests": 33,
+    "newCostUSD": 0.04307832,
+    "historicalSpentUSD": 1.0097433799999977,
+    "historicalUncertainUSD": 0.536365,
+    "newUnsettledUSD": 0,
+    "totalRequests": 590,
+    "requestCeiling": 590,
+    "dollarCeiling": 2,
+    "accountedIncludingUncertainty": 1.5891866999999977
+  },
+  "backendBundle": {
+    "path": "services/ai/deploy-worker.mjs",
+    "sha256": "2b4add993fa64969434f4e8cb3a07e5f7ed49335a7eaf3753a64e1e8a0733961",
+    "nativeBackendChecks": 88,
+    "deployed": false,
+    "remaining": "Specific approval to update shared main and allow Pages to rebuild unchanged game. Automatic approval review rejected this exact action as broader than Worker-only authorization.",
+    "deploymentAuthorized": true,
+    "approvalReference": "Owner selected Connect access and authorize the Worker update in the current conversation.",
+    "dryRun": {
+      "version": "4.170.0",
+      "exitCode": 0,
+      "published": false,
+      "outdir": "/workspace/epicenter-release-1.0.141/work/live-ai-repair-followthrough/worker-dry-run"
+    },
+    "connection": "Existing Cloudflare Git integration on main; no new credential required.",
+    "preparedCommit": "09112ceebb1b961a69950fc0b150bd32c6e8df01",
+    "mainUpdated": false,
+    "mainExpectedHead": "899afaeb5748076cf7b0cff9389d9b154baa2daa",
+    "automaticApprovalRejection": "Moving shared main triggers production integrations including Cloudflare Worker and potentially Pages; beyond explicitly authorized Worker-only update. Do not bypass."
+  },
+  "sourceInventory": "work/live-ai-repair-followthrough/sources.json",
+  "sourceFiles": 277,
+  "limits": [
+    "Replay/positive-control checks are not fresh provider responses.",
+    "Raw live replies still failed facts; correct fallback handling is not raw model factual acceptance.",
+    "Production Worker prompt changes are prepared and native-tested but not deployed.",
+    "All prior unrelated dirty work and deferred author decisions preserved."
+  ]
+}

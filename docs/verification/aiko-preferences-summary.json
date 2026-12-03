@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "scope": "NPC section6drink/snack preferences and native private replies; no other character or gameplay rules changed",
+  "focusedPassed": 358,
+  "focusedSuites": 19,
+  "browserPassed": 3,
+  "evidence": [
+    "aiko-preferences-tests.json",
+    "aiko-preferences-browser.json"
+  ],
+  "preferences": {
+    "drinks": [
+      "properly made iced coffee",
+      "sparkling water"
+    ],
+    "snacks": [
+      "fresh fruit",
+      "good dark chocolate"
+    ]
+  },
+  "limits": [
+    "Preferences do not create food, stock, money, access, consumption or relationship rewards",
+    "No owner save, paid model call or publication"
+  ]
+}

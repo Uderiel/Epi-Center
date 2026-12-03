@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-25T22:12:26.480864+00:00",
+  "status": "passed",
+  "suites": [
+    {
+      "suite": "casino-games",
+      "passed": true,
+      "checks": 14
+    },
+    {
+      "suite": "casino-ledger",
+      "passed": true,
+      "checks": 12
+    },
+    {
+      "suite": "casino-services",
+      "passed": true,
+      "checks": 20
+    },
+    {
+      "suite": "casino-orders",
+      "passed": true,
+      "checks": 9
+    },
+    {
+      "suite": "casino-workday",
+      "passed": true,
+      "checks": 5
+    },
+    {
+      "suite": "navigation",
+      "passed": true,
+      "checks": 29
+    },
+    {
+      "suite": "hub-world",
+      "passed": true,
+      "checks": 19
+    },
+    {
+      "suite": "location-details",
+      "passed": true,
+      "checks": 11
+    },
+    {
+      "suite": "aiko-control",
+      "passed": true,
+      "checks": 11
+    },
+    {
+      "suite": "aiko-enforcement",
+      "passed": true,
+      "checks": 26
+    },
+    {
+      "suite": "aiko-retention",
+      "passed": true,
+      "checks": 10
+    },
+    {
+      "suite": "aiko-care",
+      "passed": true,
+      "checks": 11
+    },
+    {
+      "suite": "aiko-casino-contract",
+      "passed": true,
+      "checks": 8
+    }
+  ],
+  "casinoChecks": 60,
+  "regressionChecks": 125,
+  "frozenBibleHashes": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "browser": {
+    "status": "passed",
+    "checks": [
+      "unmanned production entrances remain closed",
+      "typed entrance uses actual age and security controller",
+      "typed route and chip purchase use saved ledger",
+      "50 local slots are grouped as five banks and one machine input",
+      "private and negated statements never place casino wagers",
+      "typed slots use the same physical machine and wager controller",
+      "typed blackjack creates one saved dealer-backed hand",
+      "typed buffet issues one actual meal from delivered stock",
+      "membership scanner and Silver entitlement use earned qualification",
+      "thirdfloor redemption uses a private staffed booth",
+      "optional player stage booking completes through actual performance actions",
+      "typed service order,pickup,delivery and real customer tip feed shift performance",
+      "necessary drinkservice travel and actions count as duty time",
+      "phone layout has no horizontal overflow and keeps a visible live feed",
+      "reload preserves position while proposed production economics remain unapproved",
+      "desktop layout also retains a visible unobstructed live feed"
+    ],
+    "pageErrors": [],
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "limits": [
+      "Fresh synthetic slot3; temporary approved QA terms and test staff adapters only",
+      "No production staff NPCs created or economic proposal approved",
+      "No paid model calls or publication"
+    ]
+  },
+  "limits": [
+    "Local integration only; no publication or paid model calls",
+    "No staff NPCs created; fresh isolated slot3 and temporary synthetic presence/request adapters only",
+    "All new exact economic and ordinary-career terms remain unapproved proposals,with no production contract",
+    "D52first device lifecycle and D53remaining actual staff/supply/property/needs sources are separately tracked"
+  ]
+}

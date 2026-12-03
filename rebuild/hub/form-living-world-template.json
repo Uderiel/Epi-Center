@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "new-form",
+  "name": "New form",
+  "bodyType": "other",
+  "conscious": false,
+  "communication": "Authored sensory impressions only.",
+  "senses": [],
+  "interests": [],
+  "body": {},
+  "responses": {},
+  "schedule": null,
+  "adapterId": null,
+  "clothingComfort": {
+    "public": "clothed",
+    "private": "clothed",
+    "sleep": "sleepwear-or-covered",
+    "occupationExceptions": []
+  },
+  "formOrigin": {
+    "schema": 1,
+    "kind": "world-established",
+    "source": null,
+    "biography": null,
+    "worldAnchors": [],
+    "priorConnections": [],
+    "priorWelcome": []
+  },
+  "routineMode": "unconfigured"
+}

@@ -1,3 +1,33 @@
+## Room F — all approved decor and furniture interactions wired and verified2026-12-02
+
+The owner explicitly confirmed that all appearance/furniture proposals are approved. Earlier statements that those proposals remained unapproved are superseded. All listed decor is in the actual shared room description. Examination,current-appearance mirror,actual owner-specific live service terminal,two customer seats and stand/departure handling are wired through native/menu/natural-language controls. Saved posture survives reload and accepted humanoid restoration;leaving F releases the seat. A single examination selector/button and contextual sit/stand button preserve the compact service panel.
+
+Current verification:**763 checks across41 suites and25 phone workflows**,zero browser errors,current source stable;receipt `repository-room-f-approved-furnishings-final`,work/room-f-approved-furnishings/summary.json. Existing consultation/payment/optional-restoration,wall-art/friend provenance,Room E storage/gates and corridor regressions pass. Frozen release Bible hashes are unchanged. This completes the approved local Room F room/service/furnishing increment;no commit or publication. New cursed-item providers remain separate future content,not unfinished approved furniture work. Next established room:Room G,Spectra’s conversion suite.
+
+## Owner-approved Room F wall art —2026-12-02
+
+Anya keeps two framed tattoo-flash pictures in F,from an unnamed friend at map building213 **Craft Ink and Piercings**. She occasionally exchanges messages with that friend. Current requested picture selection,dialogue and source record:FORM-REPOSITORY-ROOM-F-WALL-ART.md. This establishes no new named NPC,romance,quest or tattoo effect.
+
+## Room F consultation and optional restoration — current local increment2026-12-02
+
+The approved flow is wired through actual Reception assessment,Anya’s physical C–D–E–F escort,control assessment,existing Erin persuasion,original-player response,direct-contact paid timing and a separate optional appearance choice. Same heels,earned mastery/progress/resources and receipts are preserved. No numeric influence reset is introduced:an inactive detached anchor cannot control the player while the retained appearance remains. Restoration is always offered and only accepted restoration reverses it.
+
+One compact current-step service panel and contextual natural-language input share the native controller. AI-off dialogue varies by actual stage/knowledge;original appearance is known only after observed restoration. Actual unworn Erin heels and held unbound Priya flats support free item inquiry;the paid removal outcome remains Erin-specific. No universal cure,new gothic item,multiplayer server or publication is claimed.
+
+Authoritative implementation/limits:FORM-REPOSITORY-ROOM-F-IMPLEMENTATION.md. Current machine verification and phone results:work/repository-room-f-runtime/summary.json and browser.json. Final completion requires a successful current workflow receipt;candidate results are not reused for changed source.
+
+## Latest owner knowledge boundary and appearance cases —2026-12-02
+
+Anya must actually see the restored original appearance before comparing it with the cursed appearance. Prior to that,she can only judge the currently visible look. Actual post-restoration observations support specific comparisons,including an original appearance that is also gothic. No original-appearance knowledge is granted when restoration is declined. Gothic service intensity depends on an actual curse-caused gothic transformation;Erin’s heels use their own beautiful-heels line and do not become a gothic curse through wardrobe alone. Anya’s reluctance never overrides requested restoration. Dialogue draft:FORM-REPOSITORY-ANYA-SERVICE-DIALOGUE-DRAFT.md;no runtime wiring claimed.
+
+## Latest owner service-personality addition —2026-12-02
+
+Anya may tease about an actual attractive adult appearance and comment specifically on the current transformation. She especially likes gothic adult women and black latex/leather with gothic styling;she may encourage keeping that appearance and be more tactile/flirtatious while handling the actual cursed item. Keep existing physical-contact boundaries and player choice:restoration is always offered,only performed if accepted,and refusal causes no invented penalty. If she dislikes a curse appearance,she may briefly wince and ask about restoring the original. Current dialogue draft:FORM-REPOSITORY-ANYA-SERVICE-DIALOGUE-DRAFT.md. These are owner character/service directions and unimplemented line proposals,not a new completed F service/controller.
+
+## Current facility fee integration — 2026-12-01
+
+Owner approved revised rarity base fees:removal1,000/2,000/4,000/8,000/16,000gold;conversion2,000/4,000/8,000/16,000/32,000gold.Shared pricing,read-only eligible discounts and public staff/Reception information are connected. Earlier price-undefined statements below are historical;the owner subsequently approved actual Erin-heel original-body reversion without mastery.That one assessment/escort/payment/15-minute procedure/return contract is now connected;other removal providers and cancellation/refund expansions remain unfinished.No service is performed by this fee information. Current contract:FORM-REPOSITORY-SERVICE-PRICING-PROPOSAL.md.
+
 # Anya Singh — current NPC completion record
 
 The owner completed Anya’s spoken character-template review and approved her portrait. The historical design brief is not the current runtime completion checklist. This integration pass connects the persistent actor and approved non-service social behavior; it does not create paid services, sale stock or playable special quests.

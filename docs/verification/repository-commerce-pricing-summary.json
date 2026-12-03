@@ -1,0 +1,16 @@
+{
+  "scope": "Approved common rarity ladder for forms and cursed merchandise plus50% buyout/trade and10% listing arithmetic",
+  "checks": {
+    "newCommerce": 7,
+    "existingPricing": 10
+  },
+  "total": 17,
+  "published": false,
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "limits": [
+    "Calculation/quote helpers only; no actual cursed-item stock consignment custody sale payout or trade executed",
+    "No service fee inferred from merchandise rarity",
+    "No Very Rare tier or alternate50-based ladder"
+  ]
+}

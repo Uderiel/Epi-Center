@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "scope": "Aiko nonsexual enforcement controller, current authority, resistance/care/body gates and approved daily fine rules",
+  "focusedPassed": 335,
+  "focusedSuites": 17,
+  "browserPassed": 9,
+  "evidence": [
+    "aiko-enforcement-tests.json",
+    "aiko-enforcement-browser.json"
+  ],
+  "currentRules": {
+    "overrideMinutes": 30,
+    "fineGoldPerDay": 500,
+    "fineTriggers": [
+      "ordinary required uniform noncompliance",
+      "fourth confirmed service failure in the game day"
+    ],
+    "dailyChargeSharedBetweenTriggers": true,
+    "supervisorReportsExempt": true,
+    "incidentsDuringOverrideExcluded": true,
+    "sexualAccessoryRefusalExcluded": true,
+    "decorativeLeotardTailAlternative": true,
+    "costumeBonusApproved": false,
+    "ordinaryConquestMasteryRestored": true,
+    "automaticRemoval": false
+  },
+  "sourceMarker": {
+    "file": "rebuild/hub/aiko-enforcement.js",
+    "marker": "// (explicit adult)",
+    "index": "docs/SOURCE-REVIEW-METADATA.json",
+    "runtimeToneChanged": false
+  },
+  "limits": [
+    "Synthetic owned completed-body and source-ledger fixtures only; no actual headband acquisition/transformation/intake",
+    "Casino event producers, full physical action dispatcher and compulsory service task execution remain unbuilt",
+    "Actual shifts, wages, tips, debt repayment and casino removal procedure remain unbuilt",
+    "Removal body/history outcome is proposed, not approved or implemented",
+    "No owner saves, paid calls or publication; previous frozen Bible and release evidence preserved"
+  ],
+  "previewRecovery": "Initial latest browser run failed with local server empty response. Restarted the existing project preview on8792; final nine checks passed."
+}

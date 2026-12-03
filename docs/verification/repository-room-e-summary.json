@@ -1,0 +1,205 @@
+{
+  "scope": "Room E Epic one additional gate/Legendary two, rune-only Epic/Legendary gate1, live one-drop obsidian blood plus optic scan at Legendary gate2, and explicit Spectra bypass of both Legendary gates, same-form all-rarity compression/data-disc/re-expansion via staff counter and compulsory field transport, cool concrete sublevel and unchanged general service corridor. D64 stays private/deferred.",
+  "passed": true,
+  "checks": 590,
+  "suite_count": 34,
+  "suites": [
+    {
+      "suite": "repository-vault",
+      "exit_code": 0,
+      "checks": 23
+    },
+    {
+      "suite": "repository-security",
+      "exit_code": 0,
+      "checks": 21
+    },
+    {
+      "suite": "repository-security-services",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "form-repository",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "form-repository-access",
+      "exit_code": 0,
+      "checks": 3
+    },
+    {
+      "suite": "repository-counter-storage",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "repository-conversion",
+      "exit_code": 0,
+      "checks": 21
+    },
+    {
+      "suite": "repository-removal",
+      "exit_code": 0,
+      "checks": 28
+    },
+    {
+      "suite": "lee-routine",
+      "exit_code": 0,
+      "checks": 5
+    },
+    {
+      "suite": "lee-breaks",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "npc-social-routines",
+      "exit_code": 0,
+      "checks": 14
+    },
+    {
+      "suite": "repository-specialists",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "repository-attendant",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "repository-pricing",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "repository-commerce-pricing",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-public-floor",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "repository-dialogue",
+      "exit_code": 0,
+      "checks": 23
+    },
+    {
+      "suite": "repository-open-dialogue",
+      "exit_code": 0,
+      "checks": 22
+    },
+    {
+      "suite": "repository-stock-context",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "equipment-storage",
+      "exit_code": 0,
+      "checks": 30
+    },
+    {
+      "suite": "current-appearance",
+      "exit_code": 0,
+      "checks": 18
+    },
+    {
+      "suite": "form-origins",
+      "exit_code": 0,
+      "checks": 17
+    },
+    {
+      "suite": "autonomous-chips",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "autonomous-chip-equip",
+      "exit_code": 0,
+      "checks": 17
+    },
+    {
+      "suite": "erin-restoration",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "erin-autonomous",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "apartment-navigation",
+      "exit_code": 0,
+      "checks": 9
+    },
+    {
+      "suite": "text-actions",
+      "exit_code": 0,
+      "checks": 6
+    },
+    {
+      "suite": "location-details",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "narration-grounding",
+      "exit_code": 0,
+      "checks": 68
+    },
+    {
+      "suite": "canonical-lore",
+      "exit_code": 0,
+      "checks": 30
+    },
+    {
+      "suite": "ai-context",
+      "exit_code": 0,
+      "checks": 65
+    },
+    {
+      "suite": "lee-belongings",
+      "exit_code": 0,
+      "checks": 3
+    },
+    {
+      "suite": "aniya-appearance",
+      "exit_code": 0,
+      "checks": 4
+    }
+  ],
+  "browser_checks": 30,
+  "browsers": [
+    {
+      "path": "work/repository-room-e/browser.cjs",
+      "checks": 16,
+      "errors": []
+    },
+    {
+      "path": "work/repository-room-e/room-d-regression/browser.cjs",
+      "checks": 14,
+      "errors": []
+    }
+  ],
+  "browser_errors": [],
+  "paid_calls": 0,
+  "published": false,
+  "frozen_bibles": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "limits": [
+    "Existing NPC gate operators use native identity and original worn adornments; no playable Anya acquisition/form was authored. Player-source positive controls use a declared test fixture with a registered source validator.",
+    "Epic and Legendary gate1 require only original wearer-bound runes; Legendary gate2 requires actual live obsidian blood and optic scans from the same operator/visit. Spectra bypasses both Legendary gates. General E consultation access, counter storage and field transfer keep their existing rules.",
+    "Legacy missing rarity remains classification-pending, with no invented storage tier; existing classified stored records migrate without a new receipt or charge.",
+    "No tunnel traversal, public discovery, secret dialogue, exact cooling temperature, extra rune powers, new encryption minigame, new room/landing or publication.",
+    "Counts and gates operate on actual local saved state; no multiplayer server/security deployment or final illustrated room art is claimed."
+  ]
+}

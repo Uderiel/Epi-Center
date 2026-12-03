@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "date": "2026-11-25T22:03:29.774456+00:00",
+  "change": "Approved apartment,hobbies,outings and post-release routine character profile/native replies/context",
+  "personaVersion": "aiko-persona-v12",
+  "focusedChecks": 7,
+  "existingPersonaChecks": 28,
+  "retentionChecks": 10,
+  "browser": {
+    "status": "passed",
+    "checks": [
+      "actual private composer answers apartment,hobbies and outings from approved character data",
+      "asking about home and outings grants no furnishings,purchases or travel",
+      "real release fixture switches current routine and debt replies through the composer",
+      "reload preserves verified free-life state and approved routine replies"
+    ],
+    "pageErrors": [],
+    "limits": [
+      "Fresh isolated slot3;synthetic actual-release fixture",
+      "No physical home or acquisition/removal producer created",
+      "No paid model calls or publication"
+    ]
+  },
+  "limits": [
+    "Character/source preferences and verified lifecycle context only",
+    "No physical apartment,initial purchase/transformation/intake/removal or staff actors created",
+    "No new dating/gift mechanics,paid calls or publication"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "scope": "Approved Layla influence-driven expression and persistent final-result policy",
+  "local": true,
+  "published": false,
+  "focusedChecks": 167,
+  "suites": {
+    "expression-actions.log": 33,
+    "expression-ai.log": 65,
+    "expression-immersion.log": 15,
+    "expression-persona.log": 8,
+    "expression-presence.log": 28,
+    "expression-tests.log": 13,
+    "expression-virus.log": 5
+  },
+  "phoneWidthBrowserChecks": 5,
+  "browserEvidence": "layla-expression-live-browser.json",
+  "additionalPersonaBrowserChecks": 5,
+  "additionalBrowserEvidence": "layla-expression-browser.json",
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "limits": [
+    "Synthetic active owned form; actual stock and native Layla lifecycle remain unfinished",
+    "Synthetic resolved final receipt verifies persistence; final session/outcome writer not implemented",
+    "Conservative deterministic speech phrasing is not universal free-form paraphrase coverage",
+    "Permanent action portrayal does not implement autonomous selection of all actions",
+    "Session timing, silence timer and awareness stage bonuses remain pending review"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "scope": "NPC off-duty/sleepwear descriptions and native private replies; work uniform unchanged",
+  "focusedPassed": 360,
+  "focusedSuites": 19,
+  "browserPassed": 3,
+  "evidence": [
+    "aiko-wardrobe-tests.json",
+    "aiko-wardrobe-browser.json"
+  ],
+  "limits": [
+    "Preference/preset descriptions do not supply physical garments or change equipment",
+    "Actual garment provisioning/changing remains with existing inventory/venue permissions",
+    "No owner save, paid call or publication"
+  ]
+}

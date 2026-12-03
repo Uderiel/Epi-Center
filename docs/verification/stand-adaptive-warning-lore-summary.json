@@ -1,0 +1,198 @@
+{
+  "scope": "Defaultnotfixedstanddimensions,automaticoneformfit;approvedrelationship25/50/75/100characterwarningswithactualcompleted-helpqualification;publicNPCdisclosureprojection/worker/response/historyguards,privateBible/storyaddendum;actualItemsanddirectNPCcomposerpath.",
+  "passed": true,
+  "checks": 637,
+  "suite_count": 35,
+  "suites": [
+    {
+      "suite": "repository-public-floor",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "stand-warning-knowledge",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "display-stand-adaptive",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "display-stand-technical-referral",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "canonical-lore",
+      "exit_code": 0,
+      "checks": 30
+    },
+    {
+      "suite": "narration-grounding",
+      "exit_code": 0,
+      "checks": 68
+    },
+    {
+      "suite": "relationships",
+      "exit_code": 0,
+      "checks": 24
+    },
+    {
+      "suite": "relationship-interactions",
+      "exit_code": 0,
+      "checks": 23
+    },
+    {
+      "suite": "dialogue-history-authority",
+      "exit_code": 0,
+      "checks": 12
+    },
+    {
+      "suite": "repository-specialists",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "residential-display-stands",
+      "exit_code": 0,
+      "checks": 9
+    },
+    {
+      "suite": "residential-display-stand-deployment",
+      "exit_code": 0,
+      "checks": 18
+    },
+    {
+      "suite": "form-repository",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "form-repository-access",
+      "exit_code": 0,
+      "checks": 3
+    },
+    {
+      "suite": "erin-restoration",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "erin-autonomous",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "apartment-navigation",
+      "exit_code": 0,
+      "checks": 9
+    },
+    {
+      "suite": "text-actions",
+      "exit_code": 0,
+      "checks": 6
+    },
+    {
+      "suite": "lee-social",
+      "exit_code": 0,
+      "checks": 16
+    },
+    {
+      "suite": "repository-retail",
+      "exit_code": 0,
+      "checks": 9
+    },
+    {
+      "suite": "repository-merchandise",
+      "exit_code": 0,
+      "checks": 12
+    },
+    {
+      "suite": "repository-pricing",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "repository-commerce-pricing",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-attendant",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "repository-discount-scope",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-stock-context",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-dialogue",
+      "exit_code": 0,
+      "checks": 23
+    },
+    {
+      "suite": "repository-open-dialogue",
+      "exit_code": 0,
+      "checks": 22
+    },
+    {
+      "suite": "autonomous-chips",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "autonomous-chip-equip",
+      "exit_code": 0,
+      "checks": 17
+    },
+    {
+      "suite": "ai-context",
+      "exit_code": 0,
+      "checks": 65
+    },
+    {
+      "suite": "player-guide",
+      "exit_code": 0,
+      "checks": 12
+    },
+    {
+      "suite": "location-details",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "worker-projection",
+      "exit_code": 0,
+      "checks": 1
+    },
+    {
+      "suite": "ai-worker",
+      "exit_code": 0,
+      "checks": 87
+    }
+  ],
+  "browser_checks": 18,
+  "browser_errors": [],
+  "paid_calls": 0,
+  "published": false,
+  "frozen_bibles": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "limits": [
+    "Existing Unit3C personal home access supported;no newhousing/tenancy or furnishingrights in guest homes;additionalresidences require authored housing integration",
+    "Existing eligible goods discounts/vouchers unchanged",
+    "No autonomousNPC/duplicateform/freehealing,chipquota/ordinaryformstock/parkedcontent changes"
+  ],
+  "evidence_receipt": "stand-adaptive-warning-lore-final-r2",
+  "source_stable": true
+}

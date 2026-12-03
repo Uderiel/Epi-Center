@@ -1,0 +1,176 @@
+{
+  "scope": "Actual native paid Spectra conversion for masteredKibbles and authored supported form records:Receptionassessment/custody/realstafftravel/escort/SuiteGpayment/activeclock/pause/recovery/atomicoutcome/tierrevoke/exactXPrefund/return/carryslots;menu/text/appearance/provider facts.",
+  "passed": true,
+  "suites": [
+    {
+      "suite": "repository-conversion",
+      "exit_code": 0,
+      "checks": 17
+    },
+    {
+      "suite": "form-conversion-outcome",
+      "exit_code": 0,
+      "checks": 13
+    },
+    {
+      "suite": "form-conversion-refund",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "form-tiers",
+      "exit_code": 0,
+      "checks": 15
+    },
+    {
+      "suite": "form-repository",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "form-repository-access",
+      "exit_code": 0,
+      "checks": 3
+    },
+    {
+      "suite": "equipment-storage",
+      "exit_code": 0,
+      "checks": 30
+    },
+    {
+      "suite": "current-appearance",
+      "exit_code": 0,
+      "checks": 18
+    },
+    {
+      "suite": "appearance-alignment",
+      "exit_code": 0,
+      "checks": 18
+    },
+    {
+      "suite": "kibbles-appearance",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "kibbles-state-flow",
+      "exit_code": 0,
+      "checks": 12
+    },
+    {
+      "suite": "autonomous-chip-equip",
+      "exit_code": 0,
+      "checks": 17
+    },
+    {
+      "suite": "autonomous-chips",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "erin-autonomous",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "repository-removal",
+      "exit_code": 0,
+      "checks": 26
+    },
+    {
+      "suite": "erin-release",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "erin-restoration",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "repository-service-fees",
+      "exit_code": 0,
+      "checks": 18
+    },
+    {
+      "suite": "repository-stock-context",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-specialists",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "repository-pricing",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "repository-retail",
+      "exit_code": 0,
+      "checks": 9
+    },
+    {
+      "suite": "repository-discount-scope",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-attendant",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "repository-dialogue",
+      "exit_code": 0,
+      "checks": 23
+    },
+    {
+      "suite": "repository-open-dialogue",
+      "exit_code": 0,
+      "checks": 22
+    },
+    {
+      "suite": "ai-context",
+      "exit_code": 0,
+      "checks": 65
+    },
+    {
+      "suite": "text-actions",
+      "exit_code": 0,
+      "checks": 6
+    },
+    {
+      "suite": "player-guide",
+      "exit_code": 0,
+      "checks": 12
+    },
+    {
+      "suite": "location-details",
+      "exit_code": 0,
+      "checks": 11
+    }
+  ],
+  "suite_count": 30,
+  "checks": 487,
+  "native_conversion_checks": 17,
+  "browser_checks": 10,
+  "browser_errors": [],
+  "paid_calls": 0,
+  "published": false,
+  "frozen_bibles": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "remaining": [
+    "Unsupported item-specific conversion providers and profiles without actual construction/weight or expenditure/revocation evidence",
+    "Charm/summon combat activation remains separate;actual availability/recovery fields pause the service",
+    "No new form stock,home housing/stands,parkedcontent,staffwages,sharedserver guarantee or wholeRepository completion"
+  ],
+  "phase": "local implementation and verification complete",
+  "evidence_receipt": "native-paid-spectra-conversion-final-r3",
+  "source_stable": true,
+  "publication": "not published"
+}

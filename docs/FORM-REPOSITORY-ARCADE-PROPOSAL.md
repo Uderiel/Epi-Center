@@ -1,3 +1,7 @@
+## Latest owner redemption scope
+
+The existing additive5percentage-point voucher applies to eligible cursed-item/register-goods purchases. Forms are expressly excluded and always use the full rarity price. Form checkout exposes no voucher offer and rejected attempts retain it. Earlier generic item/form redemption examples are superseded only for forms; game odds, rewards, initials, clocks and one-reward-per-cabinet rules remain unchanged.
+
 # Form Repository arcade — approved rules and local implementation
 
 Owner approved the five-stage scoring system, corrected Lee’s record to900after exact fairness review, approved additive voucher stacking, and then restricted scoreboard entry to exactly three letters. This record supersedes the earlier1000/1050record, full-name field and nonstacking voucher proposals. The historical draft is retained at work/repository-arcade/proposal-before-final-approval.md. Nothing is published.

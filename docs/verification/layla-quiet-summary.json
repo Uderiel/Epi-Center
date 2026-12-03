@@ -1,0 +1,29 @@
+{
+  "scope": "Approved72-hour eligible worn-time mastery and private-input reset integration",
+  "focusedChecks": 185,
+  "suites": {
+    "controller": 19,
+    "immersion": 15,
+    "expression": 13,
+    "persona": 9,
+    "final": 11,
+    "presence": 28,
+    "origins": 17,
+    "live-time": 8,
+    "ai": 65
+  },
+  "nativeQuietBrowserChecks": 6,
+  "nativeFinalRegressionBrowserChecks": 6,
+  "browserEvidence": [
+    "layla-quiet-browser.json",
+    "layla-final-browser.json"
+  ],
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "published": false,
+  "limits": [
+    "Synthetic Layla body and accumulated near-threshold fixture; not a72-hour survival playthrough",
+    "No production form attributes stock or acquisition created",
+    "Ordinary lesson/delegation entry adapters remain unfinished; use shared engagement hook when authored"
+  ]
+}

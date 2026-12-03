@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks": [
+    "real Items training button advances only actual attended minutes",
+    "typed training uses the same course and reaches the next phase",
+    "missing issued supplies block progress without charging time",
+    "completed phase attendance and remaining work survive reload",
+    "absent actual instructor blocks attendance and training grants no gold,debt credit or paid shift"
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Isolated slot3 with QA intake/trainer/supply/bed sources",
+    "Actual live intake actors and provisioning not supplied by this test",
+    "No paid AI or publication"
+  ]
+}

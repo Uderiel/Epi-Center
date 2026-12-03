@@ -1,3 +1,7 @@
+## v1.0.142 verified local release candidate
+
+The current client batch is verified locally and prepared for publication;the public game remainsv1.0.141. Candidate verification passes3,746native checks/292suites and15browser suites, with actual generated Priya departure and retained-response delivery checks. Existing Worker70dcab9 is unchanged by this client candidate. Scope and evidence:[candidate synopsis](docs/releases/v1.0.142-synopsis.md) and [verification summary](docs/releases/v1.0.142-release-summary.json). Deferred systems and artwork-review status remain explicit.
+
 ## v1.0.140 published and publicly verified
 
 [Play v1.0.140](https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.140). Runtime commit `200df83ace5b892ad7f709f73d968d29edcce129` is published on main and rebuild/1.0-foundations; GitHub Pages run45375274451 succeeded. All276 compared public runtime, portrait, repair/canon and changelog files match the release. Current and frozen World Bible match SHA256`3913b78f91a0a5b347a2f61cc3810739ceaebc217b6f9e8587c89d9f3e137803`. Final verification passes2,493 cases/177 suites, plus19 local and19 public browser suites with136 checks each.

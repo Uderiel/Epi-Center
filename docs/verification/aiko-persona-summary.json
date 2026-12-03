@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "scope": "Aiko casino-owned device, exclusive activation/removal guards, historical absorption and staff debt/identity policy; prior persona/control/care regressions",
+  "totalPassed": 309,
+  "suites": [
+    {
+      "suite": "ai-context",
+      "passed": 65,
+      "evidence": "work/aiko-persona/ai-context.log"
+    },
+    {
+      "suite": "aiko-capabilities",
+      "passed": 4,
+      "evidence": "work/aiko-persona/aiko-capabilities.log"
+    },
+    {
+      "suite": "aiko-care",
+      "passed": 11,
+      "evidence": "work/aiko-persona/aiko-care.log"
+    },
+    {
+      "suite": "aiko-casino-contract",
+      "passed": 8,
+      "evidence": "work/aiko-persona/aiko-casino-contract.log"
+    },
+    {
+      "suite": "aiko-control",
+      "passed": 11,
+      "evidence": "work/aiko-persona/aiko-control.log"
+    },
+    {
+      "suite": "aiko-persona",
+      "passed": 23,
+      "evidence": "work/aiko-persona/aiko-persona.log"
+    },
+    {
+      "suite": "appearance-alignment",
+      "passed": 18,
+      "evidence": "work/aiko-persona/appearance-alignment.log"
+    },
+    {
+      "suite": "current-appearance",
+      "passed": 18,
+      "evidence": "work/aiko-persona/current-appearance.log"
+    },
+    {
+      "suite": "equipment-storage",
+      "passed": 30,
+      "evidence": "work/aiko-persona/equipment-storage.log"
+    },
+    {
+      "suite": "form-minds",
+      "passed": 43,
+      "evidence": "work/aiko-persona/form-minds.log"
+    },
+    {
+      "suite": "form-origins",
+      "passed": 17,
+      "evidence": "work/aiko-persona/form-origins.log"
+    },
+    {
+      "suite": "form-presence",
+      "passed": 28,
+      "evidence": "work/aiko-persona/form-presence.log"
+    },
+    {
+      "suite": "layla-capabilities",
+      "passed": 7,
+      "evidence": "work/aiko-persona/layla-capabilities.log"
+    },
+    {
+      "suite": "layla-persona",
+      "passed": 9,
+      "evidence": "work/aiko-persona/layla-persona.log"
+    },
+    {
+      "suite": "repository-retail",
+      "passed": 9,
+      "evidence": "work/aiko-persona/repository-retail.log"
+    },
+    {
+      "suite": "resistance-availability",
+      "passed": 8,
+      "evidence": "work/aiko-persona/resistance-availability.log"
+    }
+  ],
+  "browserEvidence": [
+    "verification/aiko-persona-browser.json",
+    "verification/aiko-care-browser.json",
+    "verification/aiko-control-browser.json",
+    "verification/aiko-casino-browser.json"
+  ],
+  "browserChecksPassed": 43,
+  "limits": [
+    "Synthetic state only; no owner saves or paid calls",
+    "No actual casino staff conversations or authorized activation/removal controller",
+    "Repository source/custody/merchandise arrangements remain unauthored; no stock or ownership grant",
+    "Historical perimeter absorption is lore, not a repeatable current runtime action",
+    "Physical acquisition/transformation/removal outcome and casino duties/debt/property remain unfinished"
+  ]
+}

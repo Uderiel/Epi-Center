@@ -1,0 +1,24 @@
+{
+  "commit": "70dcab9269605b339c6637ef4cbfbc784f163e38",
+  "files": [
+    {
+      "path": "services/ai/core.mjs",
+      "sha": "10835446b8ac0c604ac77b7ed3f8972a42370749",
+      "localSha": "10835446b8ac0c604ac77b7ed3f8972a42370749",
+      "matchesDeployed": true
+    },
+    {
+      "path": "services/ai/deploy-worker.mjs",
+      "sha": "e6b0142bf6029fcf3292852de4f74173de80b780",
+      "localSha": "e6b0142bf6029fcf3292852de4f74173de80b780",
+      "matchesDeployed": true
+    },
+    {
+      "path": "services/ai/test.mjs",
+      "sha": "8a5e7c6973dd559990f8d35b995aa75a8ee4d278",
+      "localSha": "8a5e7c6973dd559990f8d35b995aa75a8ee4d278",
+      "matchesDeployed": true
+    }
+  ],
+  "passed": true
+}

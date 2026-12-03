@@ -3,7 +3,7 @@
 (function(r,f){const a=f();if(typeof module==='object'&&module.exports)module.exports=a;else r.EpiActionLexicon=a;})(globalThis,function(){
 'use strict';
 const families=[
- ['travel','Movement','go', ['travel to','head to','head back to','head over to','walk to','walk back to','move to','go to','go back to','go over to','return to','make my way to'], 'destination', 'Use actual known paths; restrictions and interruptions apply.'],
+ ['travel','Movement','go', ['travel to','head to','head back to','head over to','walk to','walk into','walk back to','move to','move into','head into','go to','go back to','go over to','return to','make my way to'], 'destination', 'Use actual known paths; restrictions and interruptions apply.'],
  ['enter','Movement','enter',['enter','go inside','step into','step inside'],'place','The entrance must be reachable and entry permitted.'],
  ['exit','Movement','exit',['exit','leave','step out of'],'place','Use the actual exit and return path.'],
  ['interact','Observation and objects','interact',['interact with','check the options for','see what I can do with'],'target','Start a conversation or inspect available object actions; no destructive default.'],

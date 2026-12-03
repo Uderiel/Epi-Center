@@ -4,7 +4,7 @@ function analyze(raw){const p=I.parse(raw);if(p.privateNarration)return {mode:'p
  const desire=text.match(/^(?:I\s+(?:want|wish|hope|plan|intend|would like|would love|will|am going)\s+(?:to\s+)?|I['’]d\s+(?:like|love)\s+to\s+)(.+)$/i);if(desire)return {mode:'desire',statement:text,intent:L.parse(desire[1]),actionTaken:false};
  const speech=L.parse(text);if(speech?.id==='speech')return {mode:'speech',...speech};
  const purpose=text.match(/\s+(?:because\s+|in order to\s+|so that\s+|so I can\s+)(.+)$/i),main=purpose?text.slice(0,purpose.index).trim():text;
- const q=T.input(main);if(!q)return {mode:'private'};if(q.clarify)return {mode:'clarify',text:q.clarify};const intent=L.parse(q.text);return intent?{mode:/^(?:can|could|may|would)\s+(?:I|you)\b|^please\b/i.test(main)?'request':'action',...intent,purpose:purpose?{text:purpose[1].trim(),observable:false}:null,main}:{mode:'unrecognized'};
+ const q=T.input(main);if(!q)return {mode:'private'};if(q.clarify)return {mode:'clarify',text:q.clarify};const intent=L.parse(q.text);return intent?{mode:/^(?:can|could|may|would)\s+(?:I|you)\b/i.test(main)||intent.id!=='travel'&&/^please\b/i.test(main)?'request':'action',...intent,purpose:purpose?{text:purpose[1].trim(),observable:false}:null,main}:{mode:'unrecognized'};
 }
 function recognize(raw){const a=analyze(raw);return ['action','request','speech'].includes(a.mode)?a:null;}
 function name(value){return String(value||'').toLowerCase().replace(/[’']/g,'').replace(/\b(?:the|my)\b/g,'').replace(/[^a-z0-9]+/g,' ').trim();}

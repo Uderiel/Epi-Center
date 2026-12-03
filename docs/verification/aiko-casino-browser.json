@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "passed": 8,
+  "checks": [
+    "approved profile declares the casino device owner",
+    "mastery, zero influence and relationship100 cannot equip or switch around the headband",
+    "ordinary clothing equip cannot activate/remove the proprietary device",
+    "ordinary clothing unequip cannot activate/remove the proprietary device",
+    "rejected device operations preserve equipment, inventory, currency and control",
+    "private identity query reflects debt enforcement without a live staff interaction",
+    "neutral removal inquiry explains casino-only authority",
+    "historical absorption does not create a current perimeter action"
+  ],
+  "pageErrors": [],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "limits": [
+    "Synthetic state with actual loaded browser modules",
+    "No live casino staff, activation, removal, sale/custody or perimeter mechanism",
+    "No owner save or paid model calls"
+  ]
+}

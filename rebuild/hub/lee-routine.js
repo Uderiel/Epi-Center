@@ -14,7 +14,7 @@ for(let at=Math.floor(x.lastMinute)+1;at<=Math.floor(to);at++){
  if(update){update.status='installed';update.installedAt=at;sec.installed.push({id:update.id,version:update.version,at});task='Applying available security update';details={updateId:update.id};}
  else {const logs=sec.accessLogs.filter(e=>e.id>x.reviewedAccessThrough&&e.at<=at),footage=sec.footage.filter(e=>e.id>x.reviewedFootageThrough&&e.at<=at);
   if(logs.length){x.reviewedAccessThrough=logs.at(-1).id;task='Reviewing recorded access logs';details={reviewedIds:logs.map(e=>e.id)};}
-  else if(footage.length){x.reviewedFootageThrough=footage.at(-1).id;task='Reviewing recorded security footage';details={reviewedIds:footage.map(e=>e.id)};}
+  else if(footage.length){x.reviewedFootageThrough=footage.at(-1).id;task='Reviewing recorded security footage';details={reviewedIds:footage.map(e=>e.id),exteriorEventIds:footage.filter(e=>['entry','exit','denied-external-entry'].includes(e.action)).map(e=>e.id),lockdownActive:sec.roomD?.lockdown?.active===true};}
   else {const rotation=x.rotation++%6,h=B.state(s);if(rotation<3){task=rotation===0?'Checking security-system operation':rotation===1?'Reviewing access-control configuration':'Checking system maintenance status';sec.checks.push({at,task,issuesResolved:false,permissionsChanged:false});sec.checks=sec.checks.slice(-100);}
    else if(rotation===3&&h.items.puzzleBox?.quantity>0)task='Working on a mechanical puzzle box';
    else if(rotation===4&&h.items.lockPuzzle?.quantity>0)task='Examining a lock puzzle';

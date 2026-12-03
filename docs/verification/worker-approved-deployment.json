@@ -1,0 +1,148 @@
+{
+  "dateUTC": "2026-12-03T09:37:38.558070+00:00",
+  "ownerAuthorization": "owner-deploy-through-main-explicit-20261203",
+  "scope": "Backend-only AI information grounding and correction of observed conversion-method invention. This is not complete game publication or broad live-AI acceptance.",
+  "mainCommit": "18f3ca120816c2a3f9f9548434f6b216439ccc47",
+  "commitsDeployed": [
+    "09112ceebb1b961a69950fc0b150bd32c6e8df01",
+    "18f3ca120816c2a3f9f9548434f6b216439ccc47"
+  ],
+  "productionWorkerVersion": "e547b97b-7ada-4402-8ca4-799ed8eecf92",
+  "deployed": true,
+  "deploymentChecksPassed": true,
+  "automaticApprovalBlockResolvedByExplicitMainPermission": true,
+  "onlyFilesChanged": [
+    "services/ai/core.mjs",
+    "services/ai/deploy-worker.mjs",
+    "services/ai/test.mjs"
+  ],
+  "unpublishedFrontendAssetsVersionBiblePublished": false,
+  "publishedGameSampleMatches": {
+    "files": [
+      {
+        "file": "rebuild/hub/index.html",
+        "publishedSHA256": "d0cb0e08a6ddd6499659cd61e35ec503d5cf65274b46bc60918d561c07cd517e",
+        "expectedSHA256": "d0cb0e08a6ddd6499659cd61e35ec503d5cf65274b46bc60918d561c07cd517e",
+        "unchanged": true
+      },
+      {
+        "file": "rebuild/hub/ai-ui.js",
+        "publishedSHA256": "eb75306f856413d43cf6c35838bcfce03e909b1747b4208ff13d9e630cd59aca",
+        "expectedSHA256": "eb75306f856413d43cf6c35838bcfce03e909b1747b4208ff13d9e630cd59aca",
+        "unchanged": true
+      },
+      {
+        "file": "rebuild/hub/ai-context.js",
+        "publishedSHA256": "6791b1136f69bef9e6eb43b385665c1f5282a2ae8a0a774b38c53deaaf6ae872",
+        "expectedSHA256": "6791b1136f69bef9e6eb43b385665c1f5282a2ae8a0a774b38c53deaaf6ae872",
+        "unchanged": true
+      }
+    ],
+    "ownerSavesUsed": false,
+    "passed": true,
+    "atUTC": "2026-12-03T09:35:33.820Z"
+  },
+  "ownerSavesUsed": false,
+  "modelSamplingBillingTransportChanged": false,
+  "backendChecks": 89,
+  "backendChecksAgainstPublishedClient": 89,
+  "v11Preservation": {
+    "behaviorPassed": 86,
+    "oldLabelOnlyFailure": [
+      {
+        "name": "health identifies the request assembly independently from the old release label",
+        "passed": false,
+        "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'request-handoff-v12-repository'\n- 'request-handoff-v11'\n                     ^\n",
+        "expected": "request-handoff-v11",
+        "actual": "request-handoff-v12-repository"
+      }
+    ],
+    "newFailures": [],
+    "originalCasesUnchanged": true
+  },
+  "unchangedV11Functions": [
+    {
+      "name": "packet",
+      "unchangedSinceV11": true
+    },
+    {
+      "name": "messagesFor",
+      "unchangedSinceV11": true
+    },
+    {
+      "name": "cleanText",
+      "unchangedSinceV11": true
+    },
+    {
+      "name": "monthKey",
+      "unchangedSinceV11": true
+    },
+    {
+      "name": "pricing",
+      "unchangedSinceV11": true
+    },
+    {
+      "name": "inspectRequest",
+      "unchangedSinceV11": true
+    },
+    {
+      "name": "generate",
+      "unchangedSinceV11": true
+    },
+    {
+      "name": "providerTimeoutFor",
+      "unchangedSinceV11": true
+    }
+  ],
+  "freeLiveCandidateInspection": {
+    "informationPackets": 2,
+    "legacyPackets": 8,
+    "exactMatch": true,
+    "inspectionIsNotGeneratedAnswer": true
+  },
+  "actualLiveModelChecks": {
+    "calls": 3,
+    "costUSD": 0.00568198,
+    "cases": [
+      {
+        "case": "Technology Center referral",
+        "requestId": "6be23d5a-8115-4300-84ba-05b6a85f3645",
+        "targetedHoursBookingOriginFactsPass": true,
+        "displayedGeneratedReply": true,
+        "limits": "One sample; no global factual-correctness claim. In-place narrative gestures were removed by the client."
+      },
+      {
+        "case": "Spectra after first deployment",
+        "requestId": "97647f88-5a17-4980-b819-4005a16a8b0e",
+        "targetedMethodPass": false,
+        "displayedAuthoredFallback": true,
+        "failure": "Invented small incisions and cybernetic core. Preserved; prompted focused follow-up repair."
+      },
+      {
+        "case": "Spectra after targeted followup",
+        "requestId": "63ab8867-5689-4549-bb75-f4db8a3993c0",
+        "targetedMethodPass": true,
+        "displayedGeneratedReply": true,
+        "authoredFallback": false,
+        "evidence": "Explicitly no cutting/stitching; selective spectral overlap and wiring/port migration."
+      }
+    ],
+    "browserErrors": [],
+    "client": "Current unpublished local client driven through isolated phone UI with actual paid production Worker responses."
+  },
+  "campaignAccounting": {
+    "totalCalls": 593,
+    "maxCalls": 593,
+    "knownUSD": 1.05850368,
+    "uncertainUSD": 0.536365,
+    "accountedUSD": 1.59486868,
+    "maxUSD": 2,
+    "newUnsettledUSD": 0,
+    "priorCostUncertaintyPreserved": true
+  },
+  "remaining": [
+    "Broader live-model factual acceptance is not established by these targeted replies.",
+    "Unpublished client/game bug fixes and content remain local; only backend commit scope was deployed.",
+    "Historical test uncertainty remains held, and original v11 label-only failure remains documented."
+  ]
+}

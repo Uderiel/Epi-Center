@@ -3,6 +3,7 @@
 const homes=new Map(),extraActors=new Map(),roomGroups=new Map();function registerHome(id,adapter){homes.set(id,adapter);}function registerActor(id,adapter){const L=typeof module==='object'&&module.exports?require('./relationships'):globalThis.EpiRelationships;if(adapter.relationshipPolicy)L.register('npc:'+id,adapter.relationshipPolicy);if(adapter.ai&&(!adapter.ai.dossier||typeof adapter.ai.dossier!=='string'||!adapter.ai.communication||typeof adapter.ai.communication!=='string'))throw Error('Registered AI actors require authored dossier and communication fields.');extraActors.set(id,adapter);defs[id]={name:adapter.name,unit:adapter.unit};}
 const defs={richard:{name:'Richard Carter',unit:'7A'},daniel:{name:'Daniel Mercer',unit:'4C'},nadia:{name:'Nadia Voss',unit:'6E'},priya:{name:'Priya Shah',unit:'2F'}};
 function registeredLocation(s){for(const [id,h] of homes){if(!h.inside(s)||!h.rooms)continue;const space=h.space(s),room=typeof h.room==='function'?h.room(s):space?.split(':').at(-1),d=h.rooms[room];if(d)return {location:s.hub?.location,room,roomName:d.name,description:d.description||'',heading:(h.title||s.hub?.location||id)+' · '+d.name,space,registered:true};}return null;}
+function interaction(id){return extraActors.get(String(id).replace(/^npc:/,''))?.interaction||null;}
 function aiProfile(id){const a=extraActors.get(String(id).replace(/^npc:/,''));return a?.ai?{...a.ai,name:a.name}:null;}
 function registrationIssues(){const L=typeof module==='object'&&module.exports?require('./relationships'):globalThis.EpiRelationships;return [...extraActors].filter(([id])=>!L.policy('npc:'+id).authored).map(([id])=>'Missing authored relationship triggers: '+id).concat([...extraActors].filter(([id,a])=>!a.ai&&id!=='dart').map(([id])=>'Missing AI profile: '+id));}
 function actor(s,id){if(extraActors.has(id))return extraActors.get(id).actor(s);return id==='richard'?s.world?.richard:id==='daniel'?s.world?.department?.daniel:id==='nadia'?s.world?.marketing?.nadia:s.world?.priya;}
@@ -19,24 +20,26 @@ function listeners(s){return Object.entries(defs).filter(([id])=>canHear(s,id)&&
 function speak(s,text,directedTo=null){
  if(s.world?.priyaFlats?.active)throw Error('An inanimate body cannot speak aloud.');
  const node=typeof module==='object'&&module.exports,P=node?require('./bimbo-virus-penalties'):globalThis.EpiBimboVirusPenalties,V=node?require('./bimbo-virus-presentation'):globalThis.EpiBimboVirusPresentation,R=node?require('./relationships'):globalThis.EpiRelationships;
- const parsed=I.parse(P?.speechImpaired(s)?P.spoken(s,text):V?.translate(s,text).text??text);
+ const L=node?require('./layla-expression'):globalThis.EpiLaylaExpression;
+ const delivered=P?.speechImpaired(s)?P.spoken(s,text):V?.translate(s,text).text??text;
+ const parsed=I.parse(L?.translate(s,delivered).text??delivered);
  let spoken=parsed.expressed.replace(/^(?:speaking to (?:the )?(?:room|conference room)|to (?:the )?room)\s*[:,]?\s*/i,'').trim();
  if(!spoken)return null;
  const address=spoken.match(/^(?:I (?:say|speak|talk) to|speaking to|to)\s+([^:\n]{1,60}):\s*(.*)$/i);
  if(address){
-  const recipient=R.entity(address[1]);
+  const entity=R.entity(address[1]),recipient=entity==='form:erin'&&extraActors.has('erin')?'npc:erin':entity;
   if(!recipient.startsWith('npc:')||!defs[recipient.slice(4)])throw Error('That named recipient is not an available local character.');
-  if(directedTo&&R.entity(directedTo)!==recipient)throw Error('The named recipient conflicts with the selected recipient.');
+  if(directedTo&&R.entity(directedTo)!==R.entity(recipient))throw Error('The named recipient conflicts with the selected recipient.');
   directedTo=recipient;spoken=address[2].trim();if(!spoken)return null;
  }
  const heard=listeners(s);
  if(directedTo&&!heard.some(x=>x.id===directedTo))throw Error('That recipient is no longer in your room or tile.');
  s.world||={};s.hub||={};const events=s.world.localSpeech||=[];
- const e={id:(s.hub.speechSequence=(s.hub.speechSequence||0)+1),at:s.worldClock?.minutes||0,space:player(s),playerId:R.player(s),presentationKey:JSON.stringify([s.activeForm||null,s.erinRestoration?.stage||0,s.appearance?.face||null]),speaker:s.name,text:spoken,directedTo,listeners:heard.map(x=>x.id)};
+ const e={id:(s.hub.speechSequence=(s.hub.speechSequence||0)+1),at:s.worldClock?.minutes||0,space:player(s),playerId:R.player(s),presentationKey:JSON.stringify([s.activeForm||null,s.erinRestoration?.stage||0,s.appearance?.face||null]),speaker:L?.policy(s)?.name||s.name,text:spoken,directedTo,listeners:heard.map(x=>x.id)};
  events.push(e);s.world.localSpeech=events.slice(-40);
  const Shared=node?require('./relationship-interactions'):globalThis.EpiRelationshipInteractions;
  for(const target of (directedTo?[directedTo]:e.listeners.filter(id=>id.startsWith('npc:'))))Shared?.conversation(s,target,spoken,{event:e});
  return e;
 }
-return Object.freeze({registerLocation:registerHome,registerHome,registerActor,registeredLocation,aiProfile,registrationIssues,defs,actor,player,space,present,canHear,listeners,speak,registerRoomGroup,perceptionSpace,sameRoom,canSee});
+return Object.freeze({registerLocation:registerHome,registerHome,registerActor,registeredLocation,interaction,aiProfile,registrationIssues,defs,actor,player,space,present,canHear,listeners,speak,registerRoomGroup,perceptionSpace,sameRoom,canSee});
 });

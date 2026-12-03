@@ -1,0 +1,136 @@
+{
+  "status": "named-components-locally-verified-full-route-incomplete",
+  "checkedAtUTC": "2026-11-26T09:23:30.418213+00:00",
+  "published": false,
+  "retailSaleOpen": false,
+  "focused": {
+    "suites": 36,
+    "checks": 390,
+    "failures": 0,
+    "evidence": "verification/aiko-shift-assignments-regressions.json"
+  },
+  "browser": {
+    "suites": 6,
+    "checks": 39,
+    "failures": 0,
+    "suitesAndLimits": [
+      {
+        "suite": "service-behavior",
+        "checks": 6,
+        "evidence": "work/aiko-live-integration/behavior-browser.json",
+        "limits": [
+          "Isolated slot3,QA contract/staff/customer/drink stock",
+          "No live casino actors,stock activation,paid AI or publication"
+        ]
+      },
+      {
+        "suite": "native-return",
+        "checks": 4,
+        "evidence": "work/aiko-live-integration/return-browser.json",
+        "limits": [
+          "Actual Repository and world movement controllers",
+          "QA headband delivery and intake readiness fixture;production stock and staff remain absent",
+          "Isolated slot3,no paid AI or publication"
+        ]
+      },
+      {
+        "suite": "training-controls",
+        "checks": 5,
+        "evidence": "work/aiko-live-integration/training-browser.json",
+        "limits": [
+          "Isolated slot3 with QA intake/trainer/supply/bed sources",
+          "Actual live intake actors and provisioning not supplied by this test",
+          "No paid AI or publication"
+        ]
+      },
+      {
+        "suite": "native-intake-and-uniform",
+        "checks": 7,
+        "evidence": "work/aiko-live-integration/intake-browser.json",
+        "limits": [
+          "Isolated slot3 with actual product and three actual supervisors",
+          "QA final-readiness override and pre-wear starting location only;native security performs admission",
+          "Real full street route is covered by the separate real-path browser suite",
+          "No live stock activation,paid AI or publication"
+        ]
+      },
+      {
+        "suite": "paid-release-branches",
+        "checks": 10,
+        "evidence": "work/aiko-live-integration/release-browser.json",
+        "limits": [
+          "Isolated slot3,preset paid intake account and earned form state only",
+          "Actual Elena actor,appointment,movement,release UI/text,retention and reload",
+          "Payment through a full career not asserted by this endpoint test",
+          "No live stock opening,paid AI or publication"
+        ]
+      },
+      {
+        "suite": "reached-appearance",
+        "checks": 7,
+        "evidence": "work/aiko-first-wear/browser-results.json",
+        "limits": [
+          "Fresh isolated slot3 only",
+          "QA merchandise and physical-return adapters;production stock,actual route source and intake remain absent",
+          "No paid AI or publication"
+        ]
+      }
+    ]
+  },
+  "nativeTraining": {
+    "status": "passed",
+    "attendedMinutes": 1440,
+    "elapsedMinutes": 1440,
+    "instructorWaitingMinutes": 0,
+    "actualHandovers": [
+      {
+        "from": "npc:mika-hayashi",
+        "to": "npc:tessa-ward",
+        "at": 960
+      }
+    ],
+    "firstShiftEligibleAt": 2520,
+    "debt": 20000,
+    "wages": 0,
+    "limits": [
+      "Actual native supervisors,loan uniform,assigned bed and face-mould sources",
+      "Isolated preset intake fixture;customer practice orders/meals/needs not implemented by this attendance test"
+    ]
+  },
+  "approvedReleaseBranches": [
+    "mastered original-body restoration/same retained artifact",
+    "unmastered nonpermanent restoration/actual later refit appointments/no new debt-training-job-fee",
+    "permanent discharge ends indenture/confinement,keeps binding and same worn artifact"
+  ],
+  "pendingDecisions": [
+    "operating reserve/game-access/dining economy after requested payout clarification",
+    "screened exterior retained appointment for restored original18\u201320body",
+    "Operational F1bar/cashier/floor-supervisor/B1kitchen roster submitted in consultation8"
+  ],
+  "remainingSources": [
+    "production route readiness and live unique stock opening",
+    "bar/cashier/floor-manager/kitchen/customer/supplier actors and actual task event producers",
+    "worker meals/snacks/needs and loan return/private-changing procedure",
+    "guard breaks/relief dispatch",
+    "ordinary employee pay/ranks/promotion review",
+    "actual apartment tenancy,stock,fixture use and7500liquidation",
+    "whole earned-work repayment-to-release acceptance"
+  ],
+  "textAudit": "130 attribute families, 18 ID-only button sites, 7 forms, 117 existing text adapters inventoried",
+  "bibleSHA256": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "testIsolation": [
+    "Fresh local slot3 fixtures only",
+    "No owner saves or paid generation",
+    "Endpoint accounts preset paid;no complete retail-to-earned-payoff claim",
+    "QA final-readiness and stock sources remain explicitly isolated"
+  ],
+  "latestContinuation": "verification/aiko-shift-assignments-summary.json",
+  "newestBrowserRun": {
+    "checks": 6,
+    "evidence": "verification/aiko-shift-assignments-browser.json",
+    "note": "The earlier39phone checks are retained prior evidence,not rerun in this continuation."
+  }
+}

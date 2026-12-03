@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "checks": [
+    "browser scripts load the registered Aiko profile",
+    "private appearance answer respects satisfaction",
+    "private debt answer requests forgiveness",
+    "twelve-hour shifts are dialogue lore",
+    "daily praise cap works with browser parser loaded later",
+    "incidental gambling mention does not deduct points",
+    "continued pressure uses per-player negative trigger",
+    "conversation cannot change resources, influence, inventory or money",
+    "food preferences survive private browser routing",
+    "makeup constraints survive private browser routing",
+    "apartment option is described without a payment",
+    "winning fantasy is not a gambling request",
+    "accountability is negative in the real browser path",
+    "cooperation threshold 25 uses actual relationship",
+    "cooperation threshold 75 uses actual relationship",
+    "cooperation threshold 100 uses actual relationship",
+    "affirmation reinforces entitlement in browser",
+    "self-care request does not transfer authority",
+    "approved v2 portrait attached",
+    "approved portrait loads in browser"
+  ],
+  "passed": 20,
+  "pageErrors": [],
+  "limits": [
+    "Synthetic save only",
+    "Native private dialogue/controller and image loading; no newly authored full acquisition or actual casino employment",
+    "No paid or external calls"
+  ]
+}

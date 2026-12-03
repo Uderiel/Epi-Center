@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "attendedMinutes": 1440,
+  "elapsedMinutes": 1440,
+  "instructorWaitingMinutes": 0,
+  "actualHandovers": [
+    {
+      "from": "npc:mika-hayashi",
+      "to": "npc:tessa-ward",
+      "at": 960
+    }
+  ],
+  "firstShiftEligibleAt": 2520,
+  "debt": 20000,
+  "wages": 0,
+  "limits": [
+    "Actual native supervisors,loan uniform,assigned bed and face-mould sources",
+    "Isolated preset intake fixture;customer practice orders/meals/needs not implemented by this attendance test"
+  ]
+}

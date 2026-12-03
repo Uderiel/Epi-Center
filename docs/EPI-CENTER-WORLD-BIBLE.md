@@ -1,5 +1,9 @@
+## Current client candidate v1.0.142
+
+This candidate carries the approved Repository storage/security, Room F optional-restoration removal, Room G mastered-unworn-form conversion, biomechanical outcomes, stands/chips and existing gated casino/Aiko components, together with the owner-requested interface, save/navigation and AI integration repairs. Current component scope and deferred systems are recorded in releases/v1.0.142-synopsis.md and the source-backed snapshot. Short room summaries preserve full examination; resistance highlights reflect actual availability. Eve disregards panic/bad-event reports and offers no invented rescue/security dispatch. Accepted-cat home directions use real roads and the existing open-window/fire-escape connection. Paid model failures and authored fallback are not counted as correct generated speech. This is release preparation, not deployment or a completed-whole-game statement; later deployment evidence belongs in status/handoff rather than modifying this frozen canon.
+
 <!-- current-release-profiles:begin -->
-## Source-backed profiles for v1.0.141
+## Source-backed profiles for v1.0.142
 
 | Entity | Rarity | Endurance | Fitness | Intuition | Reflexes | Willpower | Reasoning | Stability | Presence | Insight | Influence | Total |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

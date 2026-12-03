@@ -1,0 +1,25 @@
+{
+  "status": "Owner-directed Intuition versus Influence awareness core locally implemented; live route settings remain pending",
+  "focusedChecks": 21,
+  "cases": [
+    14,
+    7
+  ],
+  "playerAttribute": "Original-player Intuition",
+  "formAttribute": "Layla Influence",
+  "purpose": "Notice manipulation, separate from agreement/control resistance",
+  "rollEngine": "Existing opposed d20",
+  "persistedPerOpportunity": true,
+  "automaticAgreement": false,
+  "failedAwarenessChangesMeters": false,
+  "originalInputOrIdentityChanged": false,
+  "liveConfigured": false,
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "published": false,
+  "pending": "Five-minute sessions and30-minute start-to-start cooldown; other previously proposed live route/reset/identity settings remain unreviewed",
+  "freeAwarenessApproved": true,
+  "awarenessResolveCost": 0,
+  "activeResistanceResolveCost": 3,
+  "costFocusedChecks": 15
+}

@@ -5,7 +5,7 @@
     "Parameterized forms and deeper navigation branches require dedicated text/provider checks.",
     "No claim every natural-language phrase or every dynamic scene has browser coverage."
   ],
-  "buttonAttributeFamilies": 117,
+  "buttonAttributeFamilies": 151,
   "rows": [
     {
       "attribute": "data-activity-id",
@@ -13,6 +13,87 @@
         "rebuild/hub/erin-activities-ui.js"
       ],
       "sourceOccurrences": 2,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-care",
+      "files": [
+        "rebuild/hub/aiko-care-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-first",
+      "files": [
+        "rebuild/hub/aiko-first-wear-ui.js"
+      ],
+      "sourceOccurrences": 2,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-intake-action",
+      "files": [
+        "rebuild/hub/aiko-intake-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-offer",
+      "files": [
+        "rebuild/hub/aiko-care-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-region",
+      "files": [
+        "rebuild/hub/aiko-care-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-release",
+      "files": [
+        "rebuild/hub/aiko-care-ui.js",
+        "rebuild/hub/aiko-casino-release-ui.js"
+      ],
+      "sourceOccurrences": 3,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-resistance",
+      "files": [
+        "rebuild/hub/aiko-care-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-retained",
+      "files": [
+        "rebuild/hub/aiko-care-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-shift",
+      "files": [
+        "rebuild/hub/aiko-shift-assignments-ui.js"
+      ],
+      "sourceOccurrences": 2,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-aiko-training",
+      "files": [
+        "rebuild/hub/aiko-retraining-ui.js"
+      ],
+      "sourceOccurrences": 3,
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
@@ -64,6 +145,22 @@
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
+      "attribute": "data-autonomy",
+      "files": [
+        "rebuild/hub/autonomous-chips-ui.js"
+      ],
+      "sourceOccurrences": 2,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-biomechanical-interface-action",
+      "files": [
+        "rebuild/hub/biomechanical-interface-ui.js"
+      ],
+      "sourceOccurrences": 2,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
       "attribute": "data-book",
       "files": [
         "rebuild/hub/erin-life-ui.js"
@@ -109,6 +206,30 @@
         "rebuild/hub/burkes-retail-ui.js"
       ],
       "sourceOccurrences": 2,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-casino",
+      "files": [
+        "rebuild/hub/casino-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-casino-id",
+      "files": [
+        "rebuild/hub/casino-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-casino-lodging",
+      "files": [
+        "rebuild/hub/casino-lodging-ui.js"
+      ],
+      "sourceOccurrences": 4,
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
@@ -187,11 +308,51 @@
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
+      "attribute": "data-chip",
+      "files": [
+        "rebuild/hub/autonomous-chips-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
       "attribute": "data-clothing-id",
       "files": [
         "rebuild/hub/cherished-shop-ui.js"
       ],
       "sourceOccurrences": 3,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-command",
+      "files": [
+        "rebuild/hub/autonomous-chips-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-conversion",
+      "files": [
+        "rebuild/hub/repository-conversion-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-conversion-id",
+      "files": [
+        "rebuild/hub/repository-conversion-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-conversion-revision",
+      "files": [
+        "rebuild/hub/repository-conversion-ui.js"
+      ],
+      "sourceOccurrences": 1,
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
@@ -348,6 +509,14 @@
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
+      "attribute": "data-form",
+      "files": [
+        "rebuild/hub/autonomous-chips-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
       "attribute": "data-form-id",
       "files": [
         "rebuild/hub/equipment-ui.js"
@@ -431,6 +600,22 @@
       "attribute": "data-kissing",
       "files": [
         "rebuild/hub/kissing-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-layla-care",
+      "files": [
+        "rebuild/hub/layla-final-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-layla-final",
+      "files": [
+        "rebuild/hub/layla-final-ui.js"
       ],
       "sourceOccurrences": 1,
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
@@ -798,6 +983,30 @@
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
+      "attribute": "data-removal",
+      "files": [
+        "rebuild/hub/repository-removal-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-removal-id",
+      "files": [
+        "rebuild/hub/repository-removal-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-removal-revision",
+      "files": [
+        "rebuild/hub/repository-removal-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
       "attribute": "data-repository",
       "files": [
         "rebuild/hub/form-repository-ui.js"
@@ -817,6 +1026,22 @@
       "attribute": "data-repository-retail",
       "files": [
         "rebuild/hub/repository-retail-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-repository-security",
+      "files": [
+        "rebuild/hub/repository-security-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-residential-stand",
+      "files": [
+        "rebuild/hub/residential-display-stands-ui.js"
       ],
       "sourceOccurrences": 1,
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
@@ -861,6 +1086,22 @@
         "rebuild/hub/richard-home-ui.js"
       ],
       "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-room-f-fixture",
+      "files": [
+        "rebuild/hub/repository-room-f-fixtures-ui.js"
+      ],
+      "sourceOccurrences": 2,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-room-g-fixture",
+      "files": [
+        "rebuild/hub/repository-room-g-fixtures-ui.js"
+      ],
+      "sourceOccurrences": 2,
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
@@ -928,6 +1169,14 @@
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
     },
     {
+      "attribute": "data-stand",
+      "files": [
+        "rebuild/hub/residential-display-stands-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
       "attribute": "data-storage-name",
       "files": [
         "rebuild/hub/erin-life-ui.js"
@@ -955,6 +1204,30 @@
       "attribute": "data-travel-mode",
       "files": [
         "rebuild/hub/priya-flats-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-vault",
+      "files": [
+        "rebuild/hub/repository-vault-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-vault-gate",
+      "files": [
+        "rebuild/hub/repository-vault-ui.js"
+      ],
+      "sourceOccurrences": 1,
+      "classification": "Contextual text bridge + original controller; per-scene availability applies"
+    },
+    {
+      "attribute": "data-vault-rarity",
+      "files": [
+        "rebuild/hub/repository-vault-ui.js"
       ],
       "sourceOccurrences": 1,
       "classification": "Contextual text bridge + original controller; per-scene availability applies"
@@ -1124,6 +1397,70 @@
       "name": "aiPhysicalContext"
     },
     {
+      "file": "rebuild/hub/aiko-care-ui.js",
+      "name": "aikoCareText"
+    },
+    {
+      "file": "rebuild/hub/aiko-care.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/aiko-casino-release-ui.js",
+      "name": "aikoCasinoReleaseText"
+    },
+    {
+      "file": "rebuild/hub/aiko-casino-release.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/aiko-control.js",
+      "name": "context"
+    },
+    {
+      "file": "rebuild/hub/aiko-control.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/aiko-first-wear-ui.js",
+      "name": "aikoFirstWearText"
+    },
+    {
+      "file": "rebuild/hub/aiko-first-wear.js",
+      "name": "context"
+    },
+    {
+      "file": "rebuild/hub/aiko-first-wear.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/aiko-intake-ui.js",
+      "name": "aikoIntakeText"
+    },
+    {
+      "file": "rebuild/hub/aiko-intake.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/aiko-retention.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/aiko-retraining-ui.js",
+      "name": "aikoRetrainingText"
+    },
+    {
+      "file": "rebuild/hub/aiko-retraining.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/aiko-shift-assignments-ui.js",
+      "name": "aikoShiftAssignmentText"
+    },
+    {
+      "file": "rebuild/hub/aiko-shift-assignments.js",
+      "name": "intent"
+    },
+    {
       "file": "rebuild/hub/aniya-compliments.js",
       "name": "context"
     },
@@ -1138,6 +1475,10 @@
     {
       "file": "rebuild/hub/appearance-catalog.js",
       "name": "context"
+    },
+    {
+      "file": "rebuild/hub/autonomous-chips-ui.js",
+      "name": "autonomousChipText"
     },
     {
       "file": "rebuild/hub/bimbo-virus-policy.js",
@@ -1156,8 +1497,28 @@
       "name": "recognitionContext"
     },
     {
+      "file": "rebuild/hub/biomechanical-interface-ui.js",
+      "name": "biomechanicalInterfaceText"
+    },
+    {
       "file": "rebuild/hub/canine-intent.js",
       "name": "parse"
+    },
+    {
+      "file": "rebuild/hub/casino-lodging-ui.js",
+      "name": "casinoLodgingText"
+    },
+    {
+      "file": "rebuild/hub/casino-lodging.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/casino-ui.js",
+      "name": "casinoRoundText"
+    },
+    {
+      "file": "rebuild/hub/casino-ui.js",
+      "name": "casinoText"
     },
     {
       "file": "rebuild/hub/charity-visitors.js",
@@ -1190,6 +1551,10 @@
     {
       "file": "rebuild/hub/easter-egg.js",
       "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/equipment-ui.js",
+      "name": "formStorageText"
     },
     {
       "file": "rebuild/hub/erin-activities.js",
@@ -1232,6 +1597,14 @@
       "name": "intent"
     },
     {
+      "file": "rebuild/hub/form-conversion-outcome.js",
+      "name": "parseWeight"
+    },
+    {
+      "file": "rebuild/hub/form-living.js",
+      "name": "originContext"
+    },
+    {
       "file": "rebuild/hub/form-living.js",
       "name": "context"
     },
@@ -1242,6 +1615,18 @@
     {
       "file": "rebuild/hub/form-minds.js",
       "name": "context"
+    },
+    {
+      "file": "rebuild/hub/form-origins.js",
+      "name": "context"
+    },
+    {
+      "file": "rebuild/hub/form-repository-ui.js",
+      "name": "repositoryRoomFArtText"
+    },
+    {
+      "file": "rebuild/hub/form-repository-ui.js",
+      "name": "repositoryServiceFeesText"
     },
     {
       "file": "rebuild/hub/index.html",
@@ -1270,6 +1655,18 @@
     {
       "file": "rebuild/hub/language-actions-ui.js",
       "name": "languageActionText"
+    },
+    {
+      "file": "rebuild/hub/layla-final-ui.js",
+      "name": "laylaFinalText"
+    },
+    {
+      "file": "rebuild/hub/layla-final-ui.js",
+      "name": "laylaCareText"
+    },
+    {
+      "file": "rebuild/hub/layla-permanent.js",
+      "name": "context"
     },
     {
       "file": "rebuild/hub/lee-social.js",
@@ -1388,6 +1785,18 @@
       "name": "repositoryArcadeText"
     },
     {
+      "file": "rebuild/hub/repository-consultation.js",
+      "name": "context"
+    },
+    {
+      "file": "rebuild/hub/repository-conversion-ui.js",
+      "name": "repositoryConversionText"
+    },
+    {
+      "file": "rebuild/hub/repository-conversion.js",
+      "name": "statusText"
+    },
+    {
       "file": "rebuild/hub/repository-display-ui.js",
       "name": "repositoryDisplayText"
     },
@@ -1396,8 +1805,40 @@
       "name": "repositoryLobbyText"
     },
     {
+      "file": "rebuild/hub/repository-pricing.js",
+      "name": "conversionResultText"
+    },
+    {
+      "file": "rebuild/hub/repository-pricing.js",
+      "name": "conversionProgressionText"
+    },
+    {
+      "file": "rebuild/hub/repository-removal-ui.js",
+      "name": "repositoryRemovalText"
+    },
+    {
       "file": "rebuild/hub/repository-retail-ui.js",
       "name": "repositoryRetailText"
+    },
+    {
+      "file": "rebuild/hub/repository-room-f-art.js",
+      "name": "context"
+    },
+    {
+      "file": "rebuild/hub/repository-room-f-fixtures-ui.js",
+      "name": "repositoryRoomFFixturesText"
+    },
+    {
+      "file": "rebuild/hub/repository-room-f-fixtures.js",
+      "name": "intent"
+    },
+    {
+      "file": "rebuild/hub/repository-room-g-fixtures-ui.js",
+      "name": "repositoryRoomGFixturesText"
+    },
+    {
+      "file": "rebuild/hub/repository-security-ui.js",
+      "name": "repositorySecurityText"
     },
     {
       "file": "rebuild/hub/repository-social-boundaries.js",
@@ -1406,6 +1847,14 @@
     {
       "file": "rebuild/hub/repository-specialists.js",
       "name": "context"
+    },
+    {
+      "file": "rebuild/hub/repository-vault-ui.js",
+      "name": "repositoryVaultText"
+    },
+    {
+      "file": "rebuild/hub/residential-display-stands-ui.js",
+      "name": "residentialStandText"
     },
     {
       "file": "rebuild/hub/richard-office.js",
@@ -1426,6 +1875,10 @@
     {
       "file": "rebuild/hub/roleplay-input.js",
       "name": "parse"
+    },
+    {
+      "file": "rebuild/hub/shared-activities-ui.js",
+      "name": "sharedActivityText"
     },
     {
       "file": "rebuild/hub/technology-center.js",
@@ -1458,6 +1911,10 @@
     {
       "file": "rebuild/hub/text-actions-ui.js",
       "name": "textActionRestoreFields"
+    },
+    {
+      "file": "rebuild/hub/text-actions-ui.js",
+      "name": "catControlText"
     },
     {
       "file": "rebuild/hub/tits.js",

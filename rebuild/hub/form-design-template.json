@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "template": "form-design-v1",
+  "formOrigin": {
+    "schema": 1,
+    "kind": "store-bought",
+    "source": null,
+    "biography": null,
+    "worldAnchors": [],
+    "priorConnections": [],
+    "priorWelcome": []
+  },
+  "sections": [
+    {
+      "id": "origin-and-identity",
+      "status": "unreviewed"
+    },
+    {
+      "id": "body-and-capabilities",
+      "status": "unreviewed"
+    },
+    {
+      "id": "mind-and-communication",
+      "status": "unreviewed"
+    },
+    {
+      "id": "needs-and-impulses",
+      "status": "unreviewed"
+    },
+    {
+      "id": "relationships-and-memory",
+      "status": "unreviewed"
+    },
+    {
+      "id": "control-and-mastery",
+      "status": "unreviewed"
+    },
+    {
+      "id": "ownership-and-equipment",
+      "status": "unreviewed"
+    },
+    {
+      "id": "persistence-and-verification",
+      "status": "unreviewed"
+    }
+  ],
+  "inheritedLife": {
+    "status": "not-applicable",
+    "home": null,
+    "employer": null,
+    "calendar": null
+  },
+  "playable": false
+}

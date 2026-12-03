@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "passed": 3,
+  "checks": [
+    "actual private composer answers drink preferences",
+    "actual private composer answers snack preferences",
+    "reload keeps preference facts without food grants, money changes, recovery or social rewards"
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Character preferences only; no new food stock, consumption or gift reward",
+    "Synthetic completed-body fixture; no owner save, paid call or publication"
+  ]
+}

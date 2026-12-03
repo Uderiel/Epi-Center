@@ -1,0 +1,24 @@
+{
+  "scope": "Owner-approved Layla55-point Uncommon attributes and resource capacities",
+  "counts": {
+    "controller": 7,
+    "persona": 9,
+    "quiet": 19,
+    "final": 11,
+    "expression": 13,
+    "ai": 65,
+    "resources": 11,
+    "presence": 28
+  },
+  "focusedChecks": 163,
+  "browserChecks": 6,
+  "browserEvidence": "layla-capabilities-browser.json",
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "published": false,
+  "limits": [
+    "No actual opening stock or acquisition/equipment lifecycle created",
+    "Permanent-ending negative-effect additions are draft only",
+    "Existing owned-form values/modifiers are reconciled through the shared engine without healing"
+  ]
+}

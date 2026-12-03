@@ -28,3 +28,15 @@ Requested gym appearance amendments:appearance-catalog.js,profiles.get(variant:p
 Sorority requested appearance amendments:appearance-catalog.js,profiles.get(variant:mental). Plain searchable comment only.
 
 Approved club appearance:club-appearance.js,EpiClubAppearance. Plain searchable maintenance comment only.
+
+Aiko casino enforcement:rebuild/hub/aiko-enforcement.js,consumeEvent/status. Owner-requested plain `(explicit adult)` maintenance locator only; no tone field, model instruction or gameplay effect. Service/order/enforcement adapters now exist;actual production customer/bar/supply sources remain incomplete.
+
+Aiko retained legacy headband:rebuild/hub/aiko-retention.js,wear/release. Plain `(explicit adult)` maintenance comment, no narration tone change.
+
+Aiko first wearing:rebuild/hub/aiko-first-wear.js stages/reached; aiko-transition-description.js frame/describe; aiko-first-wear-ui.js live-feed delivery. Plain maintenance comments only,never imported as model instructions.
+
+Aiko authorized removal/refit:rebuild/hub/aiko-casino-release.js release/legacyRefit and aiko-casino-release-ui.js feed delivery. Plain `(explicit adult)` searchable maintenance comments only;no tone field,model instruction or gameplay effect.
+
+Approved Erin paid-removal reversion:rebuild/hub/erin-restoration.js,completeServiceRemoval.The plain source comment is a maintenance locator only;no runtime tone instruction is added.
+
+Spectra paid form conversion:rebuild/hub/repository-conversion.js,complete. Plain source-only `(explicit adult)` locator;no runtime tone field or model instruction.

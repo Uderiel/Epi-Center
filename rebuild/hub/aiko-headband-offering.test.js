@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),P=require('./aiko-headband-offering'),R=require('./repository-retail'),Q=require('./form-repository'),First=require('./aiko-first-wear'),Rel=require('./relationships');const copy=x=>JSON.parse(JSON.stringify(x));let n=0;function test(name,f){f();n++;console.log('PASS '+name);}const off=P.install();
+function fresh(){const s={playerId:'offering-worker',slot:3,name:'QA',appearance:{age:'25'},attributes:{Willpower:4},gold:9000,hub:{location:Q.id},world:{},worldClock:{minutes:600},forms:{},inventory:{keepsake:1},equipment:{}};Q.enter(s);Q.move(s,'C');return s;}
+try{
+test('production stock stays absent without actual complete-route readiness',()=>{const s=fresh();assert.equal(P.ready(s),false);assert.equal(P.ensureStock(s),null);assert.equal(R.catalog(s).some(x=>x.listingId===P.LISTING),false);});
+const ready=P.registerReadinessSource('isolated-qa-route',s=>!s.qaNotReady);
+try{
+test('one actual offering requires Anyas available item-matched disclosure and never respawns',()=>{const s=fresh();P.ensureStock(s);P.ensureStock(s);assert.equal(R.list(s).filter(x=>x.item.id===P.ITEM).length,1);assert.equal(R.list(s)[0].quantity,1);assert.match(R.inspect(s,P.LISTING).text,/20,000gold/);const q=R.review(s,P.LISTING);R.checkout(s,q.revision);P.ensureStock(s);assert.equal(R.list(s)[0].quantity,0);assert.equal(R.catalog(s).length,0);});
+test('native purchase preserves casino title,paid receipt,custody and separate intake debt timing',()=>{const s=fresh();P.ensureStock(s);Rel.set(s,'Lee',50);const q=R.review(s,P.LISTING);assert.equal(q.quote.total,3150);R.checkout(s,q.revision);assert.equal(s.gold,5850);assert.equal(s.inventory[P.ITEM],1);assert(First.custody(s));assert.equal(s.activeForm,undefined);assert.equal(s.world.silverShackle?.service?.accounts?.[s.playerId],undefined);assert.equal(s.equipment.head,undefined);});
+test('loss of actual route readiness invalidates payment without losing money or stock',()=>{const s=fresh();P.ensureStock(s);const q=R.review(s,P.LISTING);s.qaNotReady=true;const before=copy(s);assert.throws(()=>R.checkout(s,q.revision));assert.deepEqual(s,before);});
+test('a mislabelled object cannot borrow Aikos native curse or custody contract',()=>{const s=fresh();assert.throws(()=>R.receiveItem(s,{batchId:'wrong',id:'wrong',quantity:1,item:{...P.definition,name:'Ordinary decorative ears'},analysis:copy(P.analysis)}));});
+}finally{ready();}
+}finally{off();}console.log(n+' authored Aiko offering checks passed');

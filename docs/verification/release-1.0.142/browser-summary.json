@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "suites": 15,
+  "results": [
+    {
+      "name": "room-display",
+      "script": "scripts/browser-room-display.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 13.46,
+      "log": "work/release-1.0.142/browser/room-display.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "window",
+      "script": "scripts/browser-priya-window-route.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 24.45,
+      "log": "work/release-1.0.142/browser/window.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "work-menu",
+      "script": "scripts/browser-work-menu.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 10.21,
+      "log": "work/release-1.0.142/browser/work-menu.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "save-retry",
+      "script": "scripts/browser-save-retry.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 30.44,
+      "log": "work/release-1.0.142/browser/save-retry.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "cat-controls",
+      "script": "scripts/browser-priya-cat-controls.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 35.2,
+      "log": "work/release-1.0.142/browser/cat-controls.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "eve-navigation",
+      "script": "scripts/browser-eve-navigation.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 6.15,
+      "log": "work/release-1.0.142/browser/eve-navigation.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "text-shopping",
+      "script": "scripts/browser-text-shopping.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 10.85,
+      "log": "work/release-1.0.142/browser/text-shopping.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "discount",
+      "script": "scripts/browser-repository-discount-scope.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 10.85,
+      "log": "work/release-1.0.142/browser/discount.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "room-e",
+      "script": "work/eve-distress-repair/room-e/browser.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 27.65,
+      "log": "work/release-1.0.142/browser/room-e.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "room-f",
+      "script": "work/eve-distress-repair/room-f/browser.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 42.45,
+      "log": "work/release-1.0.142/browser/room-f.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "room-g",
+      "script": "work/eve-distress-repair/room-g/browser.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 49.38,
+      "log": "work/release-1.0.142/browser/room-g.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "formatting",
+      "script": "work/eve-distress-repair/formatting-replay/replay.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 4.71,
+      "log": "work/release-1.0.142/browser/formatting.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "nadia-delivery",
+      "script": "scripts/browser-nadia-departure-delivery.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 4.74,
+      "log": "work/release-1.0.142/browser/nadia-delivery.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "release-smoke",
+      "script": "scripts/browser-release-regressions.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 4.6,
+      "log": "work/release-1.0.142/browser/release-smoke.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    },
+    {
+      "name": "eve-distress",
+      "script": "work/eve-distress-repair/offline-browser.cjs",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 5.25,
+      "log": "work/release-1.0.142/browser/eve-distress.log",
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false
+    }
+  ],
+  "scope": "Current v1.0.142 candidate, isolated synthetic browser contexts; actual retained responses are offline replay, not fresh provider calls."
+}

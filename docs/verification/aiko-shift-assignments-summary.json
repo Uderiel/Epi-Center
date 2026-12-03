@@ -1,0 +1,69 @@
+{
+  "status": "approved-assignment-link-locally-verified-full-route-incomplete",
+  "checkedAtUTC": "2026-11-26T09:23:30.418213+00:00",
+  "published": false,
+  "retailSaleOpen": false,
+  "approvedScope": "Actual completed unpaid course -> actual supervisor18:00assignment -> actual payroll-backed report -> shared career settlement",
+  "implemented": [
+    "Immutable original assigning officer plus actual next-watch report authorization",
+    "720minute18:00shift with180/195,360/420,540/555break offsets",
+    "Only one pending assignment;owner/procedure/course/presence/attached-indentured gates",
+    "Scheduling gives no payroll,attendance,debt credit or operating capital",
+    "One actual reporting minute counted once inside shift;early reports earn none",
+    "Full native-supervisor patrol shift credits700once against actual debt under isolated reviewed-test terms",
+    "Repeated requests/reports,reload and mismatched-source protection",
+    "No stale indenture assignment in released/ordinary-employment routing or AI context",
+    "Native Items/Casino controls,typed/action-narrated commands,player help and private authority facts"
+  ],
+  "newFocusedChecks": 10,
+  "regression": {
+    "suites": 36,
+    "checks": 390,
+    "failures": 0,
+    "evidence": "verification/aiko-shift-assignments-regressions.json"
+  },
+  "browser": {
+    "status": "passed",
+    "checks": [
+      "actual Items button issues one18:00assignment through present Mika without opening treasury or paying wages",
+      "typed request and reload preserve the same pending assignment",
+      "closed operating economy blocks payroll/report atomically without time or attendance",
+      "actual Tessa accepts the saved Mika assignment at18:00and payroll reserves700with one elapsed reporting minute",
+      "repeat native report creates no second shift,reserve,attendance or clock charge",
+      "reported shift and actual payroll reservation survive reload without crediting debt early"
+    ],
+    "pageErrors": [],
+    "limits": [
+      "Isolated slot3seed from a full actual native unpaid course",
+      "Real supervisors/assignment,UI/text and game clock",
+      "QA operating contract/treasury opening only,no production economic approval or full customer supply route",
+      "No owner saves,paid AI or publication"
+    ]
+  },
+  "pending": [
+    "Existing operating economy review remains unanswered",
+    "Existing exterior retained-refit review remains unanswered",
+    "New operational service-staff roster submitted,not approved/instantiated",
+    "Late/missed-shift resolution/reassignment,actual service patrons/supply/stock/meals,ordinary employment and apartment still incomplete"
+  ],
+  "textAudit": "131 attribute families, 18 ID-only button sites, 7 forms, 119 existing text adapters inventoried",
+  "sourceSHA256": {
+    "rebuild/hub/aiko-shift-assignments.js": "fc3eada6705e16b82e5574d17e103026ca2a8a8a0f8258611f82a1e6d1cae92c",
+    "rebuild/hub/aiko-shift-assignments-ui.js": "ac35ea651144c48966a26971002958f596b50d52a763e38ac7240db1df031279",
+    "rebuild/hub/casino-career.js": "8d8664ef7c11fc134999a1b317b9cdf0367fb94b102c4866ff85df84a93ca9a8",
+    "rebuild/hub/casino-ui.js": "23246f2964b5d437cc0dd203bbd3f711f2330535d7857073631e94c93916d10d",
+    "rebuild/hub/aiko-retraining-ui.js": "9612b6970ff393c7c19766e8353365bced897c8593feadaf0be4b99025fa5680",
+    "rebuild/hub/aiko-control.js": "750e6bc5930c94c3a70fcca15faa9a95eb37a790aa38a5c50dd7a0534e6831b3",
+    "rebuild/hub/player-guide.js": "fb95381080e72ec374a85f442a5180451f802928d15c826729aa2c8282d86509",
+    "rebuild/hub/index.html": "796ef2e0c91141224a7fc2a767dca4b84a4520e9084567ccf02c4e90eee6bfd7"
+  },
+  "bibleSHA256": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "limits": [
+    "Isolated completed native course fixture and actual saved supervisors",
+    "Production operating economy not approved/open;full live work/customer/supply/repayment chain not asserted",
+    "No owner saves,paid AI,staff roster activation or publication"
+  ]
+}

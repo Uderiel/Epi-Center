@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "scope": "Shared Reception C checkout for forms, cursed merchandise and register goods",
+  "focusedChecks": 69,
+  "suites": [
+    "repository-retail",
+    "repository-merchandise",
+    "repository-discount-scope",
+    "repository-pricing",
+    "repository-commerce-pricing",
+    "repository-cursed-disclosure",
+    "repository-display",
+    "aiko-casino-contract"
+  ],
+  "browserChecks": [
+    "typed inspection discloses analyzed effects without charging or equipping",
+    "typed cursed review applies actual10percent courtesy plus5point voucher",
+    "saved reviewed purchase pays once after reload and preserves separate custody/title",
+    "repeated typed payment cannot spend again",
+    "desired and negated purchase statements do not execute",
+    "actual category,item,review and cancel buttons share the same native purchase controller",
+    "actual pay button delivers register goods at the same discounted price"
+  ],
+  "browserTestCorrection": "Use the actual Accessible Rooms summary and saved item Back button; no forced visibility or nonexistent location drawer.",
+  "limits": [
+    "Fresh isolated slot3,QA product definitions and delivered test stock only",
+    "No actual cursed merchandise or Aiko purchase/activation added",
+    "No paid model calls or publication"
+  ],
+  "publication": "none"
+}

@@ -1,0 +1,237 @@
+{
+  "version": "1.0.142",
+  "dateUTC": "2026-12-03T13:34:48.848987+00:00",
+  "status": "Verified local release candidate; not published",
+  "baselinePublicClient": "1.0.141",
+  "baselineMain": "70dcab9269605b339c6637ef4cbfbc784f163e38",
+  "clientPublished": false,
+  "backendAlreadyDeployed": true,
+  "backendChangedByThisCandidate": false,
+  "backendFilesMatchDeployedCommit": true,
+  "ownerSavesUsed": false,
+  "scope": "Current approved wired source since v1.0.141, including Repository services/storage/art headers/stands/chips and owner-reported UI/save/navigation/AI repairs. Existing partial/deferred gated systems are preserved, not declared complete.",
+  "fixes": [
+    "Eve disregards panic/bad-event complaints without rescue/security/wait promises; addressed help reaches Eve.",
+    "Brief default room summaries across74 home/facility rooms and133 casino zones, with full examination retained.",
+    "Conditional green resistance readiness uses actual controller availability without a roll or resource spend.",
+    "Compact Work/cat controls, Save Retry/draft recovery and real checkout/navigation/payment persistence.",
+    "Accepted-cat bounded home directions over real district roads to actual3minute open-window/fire-escape route, including unknown-map, Priya-away and pre-mastery cases.",
+    "Purpose-scoped context retains roles, appearance and agreement without overflow; NPC initiatives are not player speech.",
+    "Shared final speech projection retains quoted speech, negation, optionality and timing; displayed NPC text is validated again.",
+    "Removed departure phrase whitelist; original valid Nadia response reaches player and reload without fallback.",
+    "Unsupported named new-work assignments cannot be added to recorded departure reasons; known valid ordinary reasons remain allowed."
+  ],
+  "native": {
+    "passed": true,
+    "suites": 292,
+    "namedChecks": 3746,
+    "evidence": "docs/releases/v1.0.142-tests.json",
+    "log": "work/release-1.0.142/verify-development-current.log",
+    "runtimeEditsPrecedeRun": true
+  },
+  "controlledBrowser": {
+    "passed": true,
+    "suites": 15,
+    "results": [
+      {
+        "name": "room-display",
+        "script": "scripts/browser-room-display.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 13.46,
+        "log": "work/release-1.0.142/browser/room-display.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "window",
+        "script": "scripts/browser-priya-window-route.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 24.45,
+        "log": "work/release-1.0.142/browser/window.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "work-menu",
+        "script": "scripts/browser-work-menu.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 10.21,
+        "log": "work/release-1.0.142/browser/work-menu.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "save-retry",
+        "script": "scripts/browser-save-retry.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 30.44,
+        "log": "work/release-1.0.142/browser/save-retry.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "cat-controls",
+        "script": "scripts/browser-priya-cat-controls.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 35.2,
+        "log": "work/release-1.0.142/browser/cat-controls.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "eve-navigation",
+        "script": "scripts/browser-eve-navigation.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 6.15,
+        "log": "work/release-1.0.142/browser/eve-navigation.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "text-shopping",
+        "script": "scripts/browser-text-shopping.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 10.85,
+        "log": "work/release-1.0.142/browser/text-shopping.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "discount",
+        "script": "scripts/browser-repository-discount-scope.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 10.85,
+        "log": "work/release-1.0.142/browser/discount.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "room-e",
+        "script": "work/eve-distress-repair/room-e/browser.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 27.65,
+        "log": "work/release-1.0.142/browser/room-e.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "room-f",
+        "script": "work/eve-distress-repair/room-f/browser.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 42.45,
+        "log": "work/release-1.0.142/browser/room-f.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "room-g",
+        "script": "work/eve-distress-repair/room-g/browser.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 49.38,
+        "log": "work/release-1.0.142/browser/room-g.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "formatting",
+        "script": "work/eve-distress-repair/formatting-replay/replay.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 4.71,
+        "log": "work/release-1.0.142/browser/formatting.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "nadia-delivery",
+        "script": "scripts/browser-nadia-departure-delivery.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 4.74,
+        "log": "work/release-1.0.142/browser/nadia-delivery.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "release-smoke",
+        "script": "scripts/browser-release-regressions.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 4.6,
+        "log": "work/release-1.0.142/browser/release-smoke.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      },
+      {
+        "name": "eve-distress",
+        "script": "work/eve-distress-repair/offline-browser.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "seconds": 5.25,
+        "log": "work/release-1.0.142/browser/eve-distress.log",
+        "newPaidRequests": 0,
+        "ownerSavesUsed": false
+      }
+    ],
+    "scope": "Current v1.0.142 candidate, isolated synthetic browser contexts; actual retained responses are offline replay, not fresh provider calls.",
+    "notFreshProviderCalls": true,
+    "priorHarnessFailuresRetained": "work/release-1.0.142/browser/initial-summary.json"
+  },
+  "actualProvider": {
+    "latestPriya": {
+      "passed": true,
+      "newPaidRequests": 1,
+      "fallback": false,
+      "report": "work/release-1.0.142/live-priya/live-results.json",
+      "requestIds": [
+        "bebe69f8-8020-4ec4-984b-1862e3bdcc12"
+      ]
+    },
+    "Eve": "Earlier two actual paid model replies complied without fallback; later current offline browser negative controls also pass.",
+    "Daniel": "Actual generated departure passed targeted check under current deployed writer; retained raw speech/staging remain evidence.",
+    "Nadia": "First actual model reply was valid; false client rejection is repaired and exact reply now passes current delivery/reload. Recheck spent no new tokens.",
+    "priorPriyaUnsupportedProject": "Previously accepted raw request96 is now rejected; fresh current request100 passed without that invention.",
+    "fallbackIsSuccessfulGeneration": false,
+    "arbitraryModelCorrectnessGuaranteed": false
+  },
+  "accounting": {
+    "newPaidCallsSinceBroader634CallCheckpoint": 23,
+    "newCostUSD": "0.03794442",
+    "cumulativeCalls": 657,
+    "knownUSD": "1.16280226",
+    "historicalUncertaintyUSD": "0.53636500",
+    "accountedUSD": "1.69916726",
+    "ceilingUSD": 2,
+    "ledger": "work/live-ai-post-publication/live-ledger.json",
+    "newUnsettledRequests": false
+  },
+  "bibleIntegrity": {
+    "version": "1.0.142",
+    "canonical": "docs/EPI-CENTER-WORLD-BIBLE.md",
+    "frozen": "docs/bible/v1.0.142-world-bible.md",
+    "bytes": 145759,
+    "sha256": "10f866ca9d6cc8b63e49e2059732c0e1e9544189729e6c7454ee0323d81f7197"
+  },
+  "previousFrozenBibleUnchanged": true,
+  "sourceSnapshot": "work/release-1.0.142/source-snapshot.json",
+  "weekendGuide": "https://chatgpt.com/space/page_0261635670548191ae9251db89152461",
+  "portableGuide": "docs/INDEPENDENT-AI-WEEKEND-SETUP.md",
+  "limits": [
+    "No published-client deployment or public-byte smoke test is claimed for this local candidate.",
+    "No promise of every arbitrary AI reply being factual or every future game feature complete.",
+    "Existing Aiko production stock/economy/task-source limitations and deferred form/quest work retain actual gates and decisions.",
+    "Existing Repository artwork remains review drafts; decoded sizes/header wiring do not create new final-layout approval."
+  ],
+  "workflowCorrection": "Initial helper gate for the latest paid retest omitted numeric fields; wrapper incorrectly continued. Actual test driver independently reserved under standing authorization and unchanged cost/call ceilings. Gate bookkeeping was corrected and original rejection retained."
+}

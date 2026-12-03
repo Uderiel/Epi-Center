@@ -42,11 +42,12 @@ function submitName(s,id,name){
 function pendingNames(s){const id=R().player(s);return Object.values(s.world?.repositoryArcade?.players?.[id]?.runs||{}).filter(r=>r.nameEntryAvailable&&s.world.repositoryArcade.boards[r.gameId]?.some(b=>b.ownerId===id&&b.runId===r.id));}
 // No player checkout calls this yet. Later stock/payment code must commit this quote atomically with its own verified receipt.
 function consume(s,id,{resolved=false,receiptId,playerId,itemId,quote}={}){
+ if(quote?.category==='form')throw Error('Forms use fixed rarity prices; this arcade voucher has not been spent.');
  const who=R().player(s),rows=s.world?.repositoryArcade?.players?.[who],v=rows&&Object.hasOwn(rows.vouchers||{},id)?rows.vouchers[id]:null;
  if(!resolved||!receiptId||!itemId||playerId!==who||!quote||quote.kind!=='purchase'||quote.itemId!==itemId||quote.voucherId!==id)throw Error('A completed single-item purchase receipt and matching quote are required.');
  if(v?.status==='redeemed'){if(v.receiptId===receiptId&&v.itemId===itemId)return {duplicate:true,consumed:false};throw Error('That arcade voucher has already been used.');}
  if(!v||v.ownerId!==who||v.status!=='available')throw Error('That arcade voucher is unavailable to this player.');
- get('./repository-pricing','EpiRepositoryPricing').validate(s,quote,quote.baseGold,{kind:'purchase',itemId,voucherId:id});
+ get('./repository-pricing','EpiRepositoryPricing').validate(s,quote,quote.baseGold,{kind:'purchase',category:quote.category||'goods',itemId,voucherId:id});
  v.status='redeemed';v.receiptId=receiptId;v.itemId=itemId;v.redeemedAt=now(s);return {consumed:true,id,receiptId,itemId};
 }
 A().register(ADAPTER,{

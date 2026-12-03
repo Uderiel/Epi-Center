@@ -1,0 +1,36 @@
+{
+  "scope": "Owner-approved merchandise discount categories and Anya pre-sale curse disclosure",
+  "focusedChecks": 147,
+  "suites": {
+    "retail": 9,
+    "prices": 5,
+    "discounts": 10,
+    "commerce": 7,
+    "disclosure": 6,
+    "arcade": 13,
+    "attendant": 11,
+    "boundaries": 14,
+    "ai": 65,
+    "discountScope": 7
+  },
+  "phoneWidthBrowserChecks": 6,
+  "browserEvidence": "repository-discount-scope-browser.json",
+  "syntaxChecks": 12,
+  "whitespacePassed": true,
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "published": false,
+  "implemented": [
+    "Full-price form quotes and native checkout with no courtesy or arcade vouchers",
+    "Form voucher buttons removed and denied attempts preserve vouchers",
+    "Stale discounted/category-forged form quotes rejected",
+    "Cursed items and register goods retain courtesy/additive eligible arcade discount",
+    "Matching completed Anya analysis shared by cursed-item inspection and quote; stale facts invalidate quote",
+    "Staff descriptions updated to the actual category scope"
+  ],
+  "limits": [
+    "Browser supplied explicit QA stock/voucher; no production merchandise or owner save",
+    "Actual cursed item stock/item-specific effects and native sale/trade/consignment transfers still need authoring",
+    "Existing service discount rules preserved; no removal/conversion fees invented"
+  ]
+}

@@ -1,3 +1,7 @@
+## v1.0.142 candidate presentation clarification
+
+The resistance drawer is highlighted green only when the existing native resistance action is currently available, including the existing desperate-resistance case with positive Resolve. Rendering the cue does not roll resistance or spend Resolve. Zero Resolve, mastery or permanent binding clears availability according to the existing controller. No combat allocation, roll formula, cooldown, binding or mastery rule is changed by the highlight. Full resistance and entity rules below remain authoritative.
+
 ## Approved resource tiers — locally implemented, unpublished
 
 Owner approves **base** bands Common100–150, Uncommon200–250, Rare300–350, Epic400–450, Legendary500–550; individual HigherLegendary resource bands600–650, Countess possibly beyond with no exact value. Approved derivation: Health=floor+5E; Stamina=floor+2.5(E+Fitness); Resolve=floor+2.5(Willpower+Stability), nearest5/halves up. Shared authority and named NPC/form adoption are now locally implemented, preserving actual damage/spending and above-base approved modifiers. Charity425/420/450; Lee335/335/345; Aniya425/425/435; Anya425/425/425 and Spectra550/550/535in reference profiles only; Kibbles130/135/120; Erin120/120/130. See `COMBAT-RESOURCE-TIER-PROPOSAL.md` and verification/combat-resource-tiers-summary.json. Attribute budgets unchanged; Arousal and damage/cost/resistance remain open. Common versus Legendary is intentionally overwhelmingly unfavorable. No publication or new live actors/summon are claimed.

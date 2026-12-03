@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "totalPassed": 355,
+  "suites": [
+    {
+      "suite": "ai-context",
+      "passed": 65,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/ai-context-rhythm.log"
+    },
+    {
+      "suite": "aiko-capabilities",
+      "passed": 4,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-capabilities-rhythm.log"
+    },
+    {
+      "suite": "aiko-care",
+      "passed": 11,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-care-rhythm.log"
+    },
+    {
+      "suite": "aiko-casino-contract",
+      "passed": 8,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-casino-contract-rhythm.log"
+    },
+    {
+      "suite": "aiko-control",
+      "passed": 11,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-control-rhythm.log"
+    },
+    {
+      "suite": "aiko-persona",
+      "passed": 23,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-persona-rhythm.log"
+    },
+    {
+      "suite": "appearance-alignment",
+      "passed": 18,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/appearance-alignment-rhythm.log"
+    },
+    {
+      "suite": "current-appearance",
+      "passed": 18,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/current-appearance-rhythm.log"
+    },
+    {
+      "suite": "equipment-storage",
+      "passed": 30,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/equipment-storage-rhythm.log"
+    },
+    {
+      "suite": "form-minds",
+      "passed": 43,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-minds-rhythm.log"
+    },
+    {
+      "suite": "form-origins",
+      "passed": 17,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-origins-rhythm.log"
+    },
+    {
+      "suite": "form-presence",
+      "passed": 28,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/form-presence-rhythm.log"
+    },
+    {
+      "suite": "layla-capabilities",
+      "passed": 7,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/layla-capabilities-rhythm.log"
+    },
+    {
+      "suite": "layla-persona",
+      "passed": 9,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/layla-persona-rhythm.log"
+    },
+    {
+      "suite": "repository-retail",
+      "passed": 9,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/repository-retail-rhythm.log"
+    },
+    {
+      "suite": "resistance-availability",
+      "passed": 8,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/resistance-availability-rhythm.log"
+    },
+    {
+      "suite": "aiko-enforcement",
+      "passed": 26,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-enforcement-rhythm.log"
+    },
+    {
+      "suite": "aiko-retention",
+      "passed": 10,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-retention-rhythm.log"
+    },
+    {
+      "suite": "aiko-rhythm",
+      "passed": 10,
+      "exitCode": 0,
+      "evidence": "work/aiko-persona/aiko-rhythm-rhythm.log"
+    }
+  ]
+}

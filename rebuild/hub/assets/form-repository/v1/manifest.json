@@ -1,0 +1,250 @@
+{
+  "status": "draft-for-owner-review",
+  "originalReference": "Owner-attached notebook drawing in current conversation;original binary not saved locally. See attached-diagram-observations.json for actual inspected layout.",
+  "assets": [
+    {
+      "id": "storefront",
+      "label": "Storefront",
+      "period": "day",
+      "file": "day/outside.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "03377081e037b85fdf19ee36d9c8d8dc29c40cb80706844bf9be9f6ca897246e",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/day/storefront.png",
+      "sourceOriginalSha256": "ef84d73ed37c750ba1d6bbd4ec59c8d5ea8b908d3d1facc7e86f8454004620c9"
+    },
+    {
+      "id": "storefront",
+      "label": "Storefront",
+      "period": "night",
+      "file": "night/outside.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "f4946a1aef43bdc567a9d287e263e4c5ff7bb091e6c927818d0b9af3cb7da1f8",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/night/storefront.png",
+      "sourceOriginalSha256": "d9b49bbd46904ba62c00c52da7f3ef0fb475c6ec2d1dea0323bdfba7e3d12a80"
+    },
+    {
+      "id": "a-lobby",
+      "label": "Room A \u2014 Entry Lobby",
+      "period": "day",
+      "file": "day/a.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "52c80161389787531341821c7b003686a2f8152cd06787250019c7990e08b482",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/day/a-lobby.png",
+      "sourceOriginalSha256": "51590bf78a968961fd1fbb9f11786310940feb410d663b52dce44553e2bafb01"
+    },
+    {
+      "id": "a-lobby",
+      "label": "Room A \u2014 Entry Lobby",
+      "period": "night",
+      "file": "night/a.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "a4a972d197249d5b9bb68853572360051db91fb2e056a59a7eb48ae241adde9d",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/night/a-lobby.png",
+      "sourceOriginalSha256": "1295855907ae67d75e76825d7add53da043a15eb78bef37aa9dec59e80d27e56"
+    },
+    {
+      "id": "b-display",
+      "label": "Room B \u2014 Form Display",
+      "period": "day",
+      "file": "day/b.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "4b7492ebd4aca3d80803c5669f66c3347af69065d75ed0a0c9d46f9e1ff386dd",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/day/b-display.png",
+      "sourceOriginalSha256": "617426cf27b9fa9b6fb0a70e19d1e6f13554ae4d300b63f7afd59d7af9e07eca"
+    },
+    {
+      "id": "b-display",
+      "label": "Room B \u2014 Form Display",
+      "period": "night",
+      "file": "night/b.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "3c1dba37ee2d7d1f21cde38c94c2174a543c378e22e39df8c901c33fbe02b529",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/night/b-display.png",
+      "sourceOriginalSha256": "1d252b5e24a4479b2ea1d13924858de197ab75eafb042c3ccaa14f6ada25486e"
+    },
+    {
+      "id": "c-reception",
+      "label": "Room C \u2014 Reception / Service Desk",
+      "period": "day",
+      "file": "day/c.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "7c592cc2ff321872d265133b67b23cb7606703c014e86d8f301ac6b42e03fe8d",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/day/c-reception.png",
+      "sourceOriginalSha256": "8a38a3d0b5a4c6354ca19f51716ccb3875bb1a7fafcc572ce5deac877cfa2755"
+    },
+    {
+      "id": "c-reception",
+      "label": "Room C \u2014 Reception / Service Desk",
+      "period": "night",
+      "file": "night/c.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "820e83e299a6d4be73d654f54a244e1dba8ccc39799e3dea0a805032ba7f15b7",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/night/c-reception.png",
+      "sourceOriginalSha256": "93b999f704f5eea08ca181fa1ee85aef86ff052b421f30efc88b5aa4c995626f"
+    },
+    {
+      "id": "d-standard-storage",
+      "label": "Room D \u2014 Standard Storage / Sublevel Access",
+      "period": "day",
+      "file": "day/d.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "ae1f9481b87054c1efeb79ded01881f9233456a534bc8d411df7f53eaadccbc2",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/day/d-standard-storage.png",
+      "sourceOriginalSha256": "e3989b7a4d4c854f8ff0dacbd4533ed09a07eaf0030b49826eaeaa320f25f21c"
+    },
+    {
+      "id": "d-standard-storage",
+      "label": "Room D \u2014 Standard Storage / Sublevel Access",
+      "period": "night",
+      "file": "night/d.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "36226c981c45820f3227e4c6af95c7501d09e3f2d4c40e89f00a24afdb6444ab",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/night/d-standard-storage.png",
+      "sourceOriginalSha256": "8ef442355f5a225be6d8e08a254095399115116f41c2166e6e5769c7b6add78f"
+    },
+    {
+      "id": "e-high-security",
+      "label": "Room E \u2014 High-Security Storage",
+      "period": "day",
+      "file": "day/e.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "1e075dedbd0d244d2c7edd56dca44c9ae48cbed9a532cfcece836ebe07d9b597",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/day/e-high-security.png",
+      "sourceOriginalSha256": "68118a1df00f8b17881dd58ab342e7bff7f0dbcc216341ee46467518c4701cc6"
+    },
+    {
+      "id": "e-high-security",
+      "label": "Room E \u2014 High-Security Storage",
+      "period": "night",
+      "file": "night/e.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "59f2b11b638c810f31905b4efe2cd4270d67f4bfc3260d3ef5c8864296e38b90",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/night/e-high-security.png",
+      "sourceOriginalSha256": "2fe5b624fd7fa5cc1da125bfa6aa3dc55d5268e50ae4e7d1d999738c7075a82c"
+    },
+    {
+      "id": "f-consultation",
+      "label": "Room F \u2014 Anya\u2019s Consultation Suite",
+      "period": "day",
+      "file": "day/f.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "24ca5e848449422bd2be2f6718c1efc36efb257cf04f5bf142556eaa2405748a",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/day/f-consultation.png",
+      "sourceOriginalSha256": "1dc13b1fc4dd911c4d0371ddb2cb7a805fd27393d802fb45a214a533a6eff3c2"
+    },
+    {
+      "id": "f-consultation",
+      "label": "Room F \u2014 Anya\u2019s Consultation Suite",
+      "period": "night",
+      "file": "night/f.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "14015926f3d924d6531ae2512ab7db494ce6d6f5621d70b0f85a0cf6d1c5a8a8",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/night/f-consultation.png",
+      "sourceOriginalSha256": "d6b3c7e81dc6f2a84f44fc237831c913512e9ea1dcace6e67d3fc38b3b475d99"
+    },
+    {
+      "id": "g-conversion",
+      "label": "Room G \u2014 Spectra\u2019s Conversion Suite",
+      "period": "day",
+      "file": "day/g.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "d798fbf678e811453a0be56453e0a7bd82d08ca43e655449e93f2f15854380e0",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/day/g-conversion.png",
+      "sourceOriginalSha256": "a131b3298d98c70e0c03f6015f48e6f60cbb8b4c7cc70bf7f4251d92294019c1"
+    },
+    {
+      "id": "g-conversion",
+      "label": "Room G \u2014 Spectra\u2019s Conversion Suite",
+      "period": "night",
+      "file": "night/g.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "4d3e040f4b57f5f1474f2cd6f8cab248ced87949e769f4aa670f3552cd0fa7b9",
+      "status": "draft",
+      "shownDirectlyInChat": true,
+      "sourceOriginal": "assets/night/g-conversion.png",
+      "sourceOriginalSha256": "9998aab4701ac142a3ac226d7a706f4b25df5469e68cd1f2e553abfe9c6e8a11"
+    }
+  ],
+  "runtimeInstalled": true,
+  "published": false,
+  "artworkStandard": "docs/ARTWORK-STANDARD.md",
+  "normalization": "Aspect-preservingImageMagickdownsampleandcenterextent.Exact1100x733;originalPNGfilesretained.Nocreative regeneration orlayoutchange."
+}

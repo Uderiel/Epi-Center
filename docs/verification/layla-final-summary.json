@@ -1,0 +1,32 @@
+{
+  "scope": "Approved native Layla final sequence, zero initial influence and deceptive private meter explanations",
+  "published": false,
+  "focusedChecks": 214,
+  "suites": {
+    "controller": 11,
+    "presence": 28,
+    "actions": 33,
+    "immersion": 15,
+    "persona": 9,
+    "virus": 5,
+    "expression": 13,
+    "origins": 17,
+    "ai": 65,
+    "resolve-ack": 9,
+    "binding": 9
+  },
+  "nativeFinalBrowserChecks": 6,
+  "personaBrowserChecks": 5,
+  "browserEvidence": [
+    "layla-final-browser.json",
+    "layla-final-persona-browser.json"
+  ],
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "limits": [
+    "Tests supply a synthetic authored Layla body and Influence attribute; actual attributes and stock are not created",
+    "Ordinary immersion lesson and silence timer adapters remain unfinished",
+    "Permanent action presentation does not implement autonomous selection of every action",
+    "Existing source identity/private input and legitimately earned memories are preserved"
+  ]
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "suite": "aiko-service-behavior",
+    "exitCode": 0,
+    "checks": 11
+  },
+  {
+    "suite": "aiko-casino-return",
+    "exitCode": 0,
+    "checks": 7
+  },
+  {
+    "suite": "aiko-first-wear",
+    "exitCode": 0,
+    "checks": 13
+  },
+  {
+    "suite": "aiko-transition-description",
+    "exitCode": 0,
+    "checks": 5
+  },
+  {
+    "suite": "aiko-enforcement",
+    "exitCode": 0,
+    "checks": 26
+  },
+  {
+    "suite": "aiko-control",
+    "exitCode": 0,
+    "checks": 11
+  },
+  {
+    "suite": "aiko-casino-contract",
+    "exitCode": 0,
+    "checks": 8
+  },
+  {
+    "suite": "aiko-retention",
+    "exitCode": 0,
+    "checks": 10
+  },
+  {
+    "suite": "casino-orders",
+    "exitCode": 0,
+    "checks": 9
+  },
+  {
+    "suite": "casino-services",
+    "exitCode": 0,
+    "checks": 20
+  },
+  {
+    "suite": "casino-ledger",
+    "exitCode": 0,
+    "checks": 12
+  },
+  {
+    "suite": "casino-games",
+    "exitCode": 0,
+    "checks": 14
+  },
+  {
+    "suite": "casino-workday",
+    "exitCode": 0,
+    "checks": 5
+  },
+  {
+    "suite": "casino-midnight",
+    "exitCode": 0,
+    "checks": 8
+  },
+  {
+    "suite": "navigation",
+    "exitCode": 0,
+    "checks": 29
+  },
+  {
+    "suite": "hub-world",
+    "exitCode": 0,
+    "checks": 19
+  },
+  {
+    "suite": "current-appearance",
+    "exitCode": 0,
+    "checks": 18
+  },
+  {
+    "suite": "repository-merchandise",
+    "exitCode": 0,
+    "checks": 12
+  },
+  {
+    "suite": "repository-retail",
+    "exitCode": 0,
+    "checks": 9
+  },
+  {
+    "suite": "aiko-retraining",
+    "exitCode": 0,
+    "checks": 8
+  },
+  {
+    "suite": "aiko-intake-staff",
+    "exitCode": 0,
+    "checks": 6
+  },
+  {
+    "suite": "aiko-intake",
+    "exitCode": 0,
+    "checks": 5
+  },
+  {
+    "suite": "aiko-headband-offering",
+    "exitCode": 0,
+    "checks": 5
+  },
+  {
+    "suite": "casino-operational-staff",
+    "exitCode": 0,
+    "checks": 6
+  },
+  {
+    "suite": "casino-game-help",
+    "exitCode": 0,
+    "checks": 2
+  },
+  {
+    "suite": "aiko-worker-provisions",
+    "exitCode": 0,
+    "checks": 5
+  },
+  {
+    "suite": "aiko-casino-release",
+    "exitCode": 0,
+    "checks": 7
+  },
+  {
+    "suite": "aiko-free-life",
+    "exitCode": 0,
+    "checks": 7
+  },
+  {
+    "suite": "aiko-care",
+    "exitCode": 0,
+    "checks": 11
+  },
+  {
+    "suite": "aiko-capabilities",
+    "exitCode": 0,
+    "checks": 4
+  },
+  {
+    "suite": "appearance-alignment",
+    "exitCode": 0,
+    "checks": 18
+  },
+  {
+    "suite": "repository-cursed-disclosure",
+    "exitCode": 0,
+    "checks": 6
+  },
+  {
+    "suite": "equipment-storage",
+    "exitCode": 0,
+    "checks": 30
+  },
+  {
+    "suite": "casino-career-terms",
+    "exitCode": 0,
+    "checks": 2
+  },
+  {
+    "suite": "player-guide",
+    "exitCode": 0,
+    "checks": 12
+  }
+]

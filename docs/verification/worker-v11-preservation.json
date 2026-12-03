@@ -1,0 +1,176 @@
+{
+  "dateUTC": "2026-12-03T01:11:17.951886+00:00",
+  "candidateCommit": "09112ceebb1b961a69950fc0b150bd32c6e8df01",
+  "candidateFrozen": true,
+  "candidateFilesGitSHA": {
+    "services/ai/core.mjs": "7f8b006aaf25d31b0c6f71fad46f08831c205d07",
+    "services/ai/deploy-worker.mjs": "bebfb2ab3880c6a10ca30b2d586a6a5ae1cd15fd",
+    "services/ai/test.mjs": "16ea1759f46c310255f18bcbefe97cb17d17588a"
+  },
+  "mainHeadObserved": "899afaeb5748076cf7b0cff9389d9b154baa2daa",
+  "deploymentPerformed": false,
+  "sourceChangesSincePublishedBaseline": [
+    "Additional private-author-lore/disclosure constraints in SYSTEM.",
+    "Bounded per-speaker loreDisclosureScope passed into NPC scene facts.",
+    "A specific writing purpose when the controller marks a reply as information, not a completed service."
+  ],
+  "preservedOriginalFunctions": [
+    {
+      "name": "packet",
+      "candidateMatchesDeployed": true,
+      "candidateMatchesV11": true
+    },
+    {
+      "name": "messagesFor",
+      "candidateMatchesDeployed": true,
+      "candidateMatchesV11": true
+    },
+    {
+      "name": "cleanText",
+      "candidateMatchesDeployed": true,
+      "candidateMatchesV11": true
+    },
+    {
+      "name": "monthKey",
+      "candidateMatchesDeployed": true,
+      "candidateMatchesV11": true
+    },
+    {
+      "name": "pricing",
+      "candidateMatchesDeployed": true,
+      "candidateMatchesV11": true
+    },
+    {
+      "name": "inspectRequest",
+      "candidateMatchesDeployed": true,
+      "candidateMatchesV11": true
+    },
+    {
+      "name": "generate",
+      "candidateMatchesDeployed": true,
+      "candidateMatchesV11": true
+    },
+    {
+      "name": "providerTimeoutFor",
+      "candidateMatchesDeployed": true,
+      "candidateMatchesV11": true
+    }
+  ],
+  "workerAuthenticationBillingTransportBytesUnchangedSinceV11": true,
+  "legacyRegression": {
+    "candidateCommit": "09112ceebb1b961a69950fc0b150bd32c6e8df01",
+    "v11Source": "47b0852",
+    "deployedSource": "899afaeb5748076cf7b0cff9389d9b154baa2daa",
+    "originalTestSHA256": "d951930e4ec7f147d7c3e9bbb541222b3f60cc592a270bfdcdda63f2c6bfc11c",
+    "testCaseBodiesUnchanged": true,
+    "reportingInstrumentation": "Only imports/harness collect failures and projection packets; original test cases/assertions are byte-identical.",
+    "counts": {
+      "original-v11": {
+        "passed": 87,
+        "failed": 0,
+        "exitCode": 0
+      },
+      "deployed-baseline": {
+        "passed": 86,
+        "failed": 1,
+        "exitCode": 1
+      },
+      "candidate": {
+        "passed": 86,
+        "failed": 1,
+        "exitCode": 1
+      }
+    },
+    "newCandidateFailures": [],
+    "changedFailures": [],
+    "baselineVersionOnlyFailures": [
+      {
+        "name": "health identifies the request assembly independently from the old release label",
+        "passed": false,
+        "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'request-handoff-v12-repository'\n- 'request-handoff-v11'\n                     ^\n",
+        "expected": "request-handoff-v11",
+        "actual": "request-handoff-v12-repository"
+      }
+    ],
+    "passedRelativeToDeployed": true,
+    "paidRequests": 0
+  },
+  "protections": [
+    {
+      "behavior": "Request interpretation and response writing remain separate",
+      "cases": [
+        "internal request interpreter has no competing character role or dialogue schema",
+        "completed NPC writer keeps exact result and history without reintroducing the action decision role"
+      ],
+      "whatThisProves": "Recorded resolved outcomes reach a writer; the original request interpreter role is not reintroduced by candidate."
+    },
+    {
+      "behavior": "Consent, cat-offer stages and blocked/nonverbal input",
+      "cases": [
+        "accepted but unequipped cat and entered cat have distinct body perception and reply purposes",
+        "offer writing task keeps every recorded prerequisite and removes the false form-creation history cue",
+        "completed writer preserves blocked outcome and nonverbal input without inventing quoted speech",
+        "Nadia household choices stay optional without unrelated cat or mastery instructions"
+      ],
+      "whatThisProves": "The tested request contracts retain their pending/accepted/entered/blocked distinction and named prerequisites."
+    },
+    {
+      "behavior": "Shop, household and office result ownership and scope",
+      "cases": [
+        "completed writer preserves supplied facts across shop, household, canine witness and office menu replies",
+        "menu topic packet preserves request speaker outcome and access while excluding unrelated work biography"
+      ],
+      "whatThisProves": "The tested Tits/Charity/Nadia/Daniel/Richard packets preserve the recorded result and speaker instead of creating a new task."
+    },
+    {
+      "behavior": "Transformation reached-stage limits",
+      "cases": [
+        "reached transformation milestones and exact targets survive in the latest provider turn for heels and illness"
+      ],
+      "whatThisProves": "Recorded milestones/targets are carried in the tested provider input, not removed or replaced by this update."
+    },
+    {
+      "behavior": "Billing, duplicated requests, ambiguous failures and retries",
+      "cases": [
+        "duplicate request identity cannot create a second paid response",
+        "ambiguous network failure holds allowance and never retries generation",
+        "monthly budget reserve atomically blocks concurrent over-allocation",
+        "truncated streams and interrupted body reads remain uncertain and never fabricate usage"
+      ],
+      "whatThisProves": "Existing Worker billing/authentication/transport source is unchanged and these original assertions still pass."
+    }
+  ],
+  "requestProjection": {
+    "historicalPacketsCompared": 60,
+    "unexpectedChangesApartFromExplicitAddedPrivacyInstructions": [],
+    "freeActualDeployedInspections": 8,
+    "allActualDeployedMessagesMatchSavedPublishedBaseline": true,
+    "candidateRetainsOldMessageContentsExceptDeclaredPrivacyAdditions": true,
+    "inspectionIsNotModelGeneration": true,
+    "paidGenerationCalls": 0
+  },
+  "rollback": {
+    "sandboxOnly": true,
+    "productionRollbackPerformed": false,
+    "restoresOnly": [
+      "services/ai/core.mjs",
+      "services/ai/deploy-worker.mjs",
+      "services/ai/test.mjs"
+    ],
+    "baseline": "899afaeb5748076cf7b0cff9389d9b154baa2daa",
+    "restoredFilesSHA256": {
+      "services/ai/core.mjs": "eff7cfaec72c0df44aa228e6711a5e1448e4ed03acebbd420cd628009d1eea57",
+      "services/ai/deploy-worker.mjs": "308124aa783190aa31f409030c6fd0da44bf66cabba8842d08654e14573b798a",
+      "services/ai/test.mjs": "e714ec7382ced1fe51234516eda8942315b68f7ad7e718a19c7c0126552bed32"
+    },
+    "backendChecks": 87,
+    "passed": true,
+    "productionPlan": "A new backend-only commit restoring these three files, with an expected-head lease. Never force-reset main or restore unrelated frontend files. Git build completion would still be required; this is not an instant production rollback guarantee."
+  },
+  "limits": [
+    "The v11 historical report already distinguished request/native correctness from arbitrary generated-prose acceptance.",
+    "These checks establish preservation for tested source/contracts; they do not guarantee every future model answer or an error-free deployment.",
+    "New generated replies against the changed deployed backend remain untested because candidate is held.",
+    "The automatic approval review rejection of shared main/Pages update remains in effect; owner concern is not deployment approval."
+  ]
+}

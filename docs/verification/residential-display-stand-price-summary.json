@@ -1,0 +1,98 @@
+{
+  "scope": "Separate residential display stand1500goldbase at existingReceptiongoodscheckout,actualreceipt-backedownedinventorydelivery,menu/text/catalogue/help,persistence,multipleuniqueunits/nohouseprerequisite;placement remains separate.",
+  "passed": true,
+  "checks": 241,
+  "suite_count": 15,
+  "suites": [
+    {
+      "suite": "residential-display-stands",
+      "exit_code": 0,
+      "checks": 9
+    },
+    {
+      "suite": "repository-retail",
+      "exit_code": 0,
+      "checks": 9
+    },
+    {
+      "suite": "repository-merchandise",
+      "exit_code": 0,
+      "checks": 12
+    },
+    {
+      "suite": "repository-pricing",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "repository-commerce-pricing",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-attendant",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "repository-discount-scope",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-stock-context",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-dialogue",
+      "exit_code": 0,
+      "checks": 23
+    },
+    {
+      "suite": "repository-open-dialogue",
+      "exit_code": 0,
+      "checks": 22
+    },
+    {
+      "suite": "autonomous-chips",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "autonomous-chip-equip",
+      "exit_code": 0,
+      "checks": 17
+    },
+    {
+      "suite": "ai-context",
+      "exit_code": 0,
+      "checks": 65
+    },
+    {
+      "suite": "player-guide",
+      "exit_code": 0,
+      "checks": 12
+    },
+    {
+      "suite": "location-details",
+      "exit_code": 0,
+      "checks": 11
+    }
+  ],
+  "browser_checks": 6,
+  "browser_errors": [],
+  "paid_calls": 0,
+  "published": false,
+  "frozen_bibles": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "limits": [
+    "Purchase only;no residence or furnishing rights granted,no placement/form movement integration",
+    "Existing eligible goods discounts/vouchers unchanged",
+    "No chipquota/formcarry/ordinaryformstock or parkedcontent changes"
+  ],
+  "evidence_receipt": "residential-display-stand1500-final",
+  "source_stable": true
+}

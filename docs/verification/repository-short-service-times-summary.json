@@ -1,0 +1,96 @@
+{
+  "scope": "Shorter5/10/15/20/25activegame-minute ladder for BOTH conversion/removal,sharedquotes/UI/staff/provider/help,actualtimers and savedpending/paidmigration;creditedwork and immutablepayment/completedhistory preserved,nosecondcharge.",
+  "passed": true,
+  "checks": 267,
+  "suite_count": 14,
+  "suites": [
+    {
+      "suite": "repository-service-fees",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "repository-conversion",
+      "exit_code": 0,
+      "checks": 21
+    },
+    {
+      "suite": "repository-removal",
+      "exit_code": 0,
+      "checks": 28
+    },
+    {
+      "suite": "form-conversion-outcome",
+      "exit_code": 0,
+      "checks": 13
+    },
+    {
+      "suite": "repository-pricing",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "repository-specialists",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "repository-dialogue",
+      "exit_code": 0,
+      "checks": 23
+    },
+    {
+      "suite": "repository-open-dialogue",
+      "exit_code": 0,
+      "checks": 22
+    },
+    {
+      "suite": "repository-stock-context",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "ai-context",
+      "exit_code": 0,
+      "checks": 65
+    },
+    {
+      "suite": "player-guide",
+      "exit_code": 0,
+      "checks": 12
+    },
+    {
+      "suite": "form-conversion-refund",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "form-repository-access",
+      "exit_code": 0,
+      "checks": 3
+    },
+    {
+      "suite": "repository-retail",
+      "exit_code": 0,
+      "checks": 9
+    }
+  ],
+  "browser_checks": 21,
+  "conversion_phone_checks": 11,
+  "removal_phone_checks": 10,
+  "browser_errors": [],
+  "paid_calls": 0,
+  "published": false,
+  "frozen_bibles": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "limits": [
+    "Localservice implementation only;no multiplayer server/queue/publication change",
+    "Fees,mastery/outcomes/XPrefund/weight/escorts/recovery rules retained",
+    "Unsupported profiles/legacy evidence and broaderRepository/stock/housing remain separate"
+  ],
+  "phase": "localimplementationandverificationcomplete",
+  "evidence_receipt": "shorter-removal-conversion-times-final",
+  "source_stable": true
+}

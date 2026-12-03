@@ -7,7 +7,7 @@ function repositoryArcadeMarkup(){
  else out+=Object.values(A.games).map(g=>b('begin','Play '+g.name+' · '+g.genre,g.id)).join('');
  for(const g of Object.values(A.games))out+='<details><summary>'+htmlEscape(g.name)+' high scores</summary><ol>'+A.board(save,g.id).map(row=>'<li>'+htmlEscape(row.name)+' · '+row.score+'</li>').join('')+'</ol></details>';
  for(const run of A.pendingNames(save))out+='<div data-arcade-name="'+htmlEscape(run.id)+'"><label>Three-letter arcade initials for '+htmlEscape(A.games[run.gameId].name)+'<input name="arcadeName" maxlength="3" autocomplete="off" aria-label="Three-letter arcade initials"></label><button type="button" class="btn secondary" data-arcade="name-submit">Enter arcade initials</button></div>';
- out+='<p>Available arcade vouchers: '+vouchers.length+'. One voucher adds five percentage points to the valid discount on one purchased item. Item checkout is currently unavailable.</p></details>';return out;
+ out+='<p>Available arcade vouchers: '+vouchers.length+'. One voucher adds five percentage points to the valid discount on one eligible cursed item or register good. Forms use fixed prices.</p></details>';return out;
 }
 function repositoryArcadeAction(action,id='',name=''){
  try{let r;if(action==='begin')r=EpiRepositoryArcade.begin(save,id);else if(action==='stage'||action==='finish')r=EpiRepositoryArcade.wait(save,action==='finish');else if(action==='stop')r=EpiRepositoryArcade.stop(save);else if(action==='name')r=EpiRepositoryArcade.submitName(save,id,name);else throw Error('Unknown arcade action.');

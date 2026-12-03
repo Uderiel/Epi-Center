@@ -49,3 +49,6 @@ body.combat-active #app .v882-shell:has(.ec-encounter){grid-template-rows:auto m
 /* Universal resistance readiness: green only when the native controller offers a roll. */
 .play-docks .mind-dock[data-ready="true"]{border-color:#63d58f;background:#102f29}
 .play-docks .mind-dock[data-ready="true"]>summary,.play-docks .mind-dock[data-ready="true"]>summary:after{color:#b2f3c8;background:#16393b}
+/* Keep the ready cue visible even while the resistance drawer is collapsed. */
+.play-docks #internalResistance[data-ready="true"]{border:2px solid #54ef83;background:#12351e;box-shadow:0 0 0 1px #54ef8355,0 0 12px #54ef8333}
+.play-docks #internalResistance[data-ready="true"]>summary,.play-docks #internalResistance[data-ready="true"]>summary:after{background:#174b2a;color:#d2ffdc}

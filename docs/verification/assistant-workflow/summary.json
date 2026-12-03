@@ -1,0 +1,143 @@
+{
+  "scope": "Collaboration workflow tooling only; no game/whole-project acceptance",
+  "passed": true,
+  "checks": [
+    {
+      "name": "all-register-routes",
+      "passed": true,
+      "details": {
+        "register_count": 63,
+        "covered_count": 63,
+        "missing": [],
+        "unknown": [],
+        "groups": {
+          "intent": [
+            "C12",
+            "C18",
+            "C20",
+            "C22",
+            "C23",
+            "C26",
+            "C29",
+            "C46",
+            "C53",
+            "C54",
+            "C56"
+          ],
+          "sequence": [
+            "C11",
+            "C24",
+            "C28",
+            "C32",
+            "C35",
+            "C37",
+            "C42",
+            "C50",
+            "C57",
+            "C62"
+          ],
+          "sources": [
+            "C30",
+            "C31",
+            "C33",
+            "C40",
+            "C41",
+            "C47",
+            "C48",
+            "C49",
+            "C52"
+          ],
+          "reuse": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C10",
+            "C36",
+            "C55"
+          ],
+          "evidence": [
+            "C08",
+            "C09",
+            "C15",
+            "C16",
+            "C21",
+            "C38",
+            "C45",
+            "C55",
+            "C63"
+          ],
+          "communication": [
+            "C14",
+            "C17",
+            "C19",
+            "C20",
+            "C25",
+            "C27",
+            "C28",
+            "C34",
+            "C39",
+            "C44",
+            "C58",
+            "C59",
+            "C60",
+            "C61"
+          ],
+          "boundaries": [
+            "C13",
+            "C43"
+          ],
+          "cleanup": [
+            "C51"
+          ],
+          "costs": [
+            "C39"
+          ]
+        },
+        "limits": "Coverage maps each complaint to a workflow route; it does not prove every complaint can be detected automatically."
+      }
+    },
+    {
+      "name": "instruction-and-verifier-wiring",
+      "passed": true
+    },
+    {
+      "name": "current-owner-plan-valid",
+      "passed": true
+    },
+    {
+      "name": "deferred-context-coverage",
+      "passed": true,
+      "tracked_count": 63
+    },
+    {
+      "name": "development-verifier-syntax",
+      "passed": true
+    },
+    {
+      "name": "stateful-scenarios-and-real-cli",
+      "passed": true,
+      "test_count": 88,
+      "exit_code": 0
+    }
+  ],
+  "files": {
+    "scripts/assistant-workflow.py": "974c404a6b87fabad9ef650f8997951692c943156b08f9c28613140800d9bd7c",
+    "scripts/test_assistant_workflow.py": "fdce85745e3ceb616888b140270ed5b48bde8d73ba724678dc535e416f5434bc",
+    "scripts/verify-assistant-workflow.py": "701cf17b233ebf7254f936a48bd127606465702ceaa3d9060f7679ba8ad75352",
+    "scripts/verify-development.cjs": "9bc389491bd69cce80aff1ec1d880e41926225f675c28b7a5431b7f76c644454",
+    "docs/ASSISTANT-WORKFLOW-CONTROLLER.md": "b0eea38e81a09fac1aaa9d9e1014806b48c5005a3d36ba10cd0629dbfce86a8f",
+    "docs/ASSISTANT-WORKFLOW-PLAN.json": "515a3c1a31a0e2b0b39cc7b227160a3dd93520adf366fdb1be59f8ee92cde0a1",
+    "AGENTS.md": "9686ecbd7e7f5407ed2c21b303d76aa0cd325f8afadb72fc4b2ea2143cca25d9",
+    "docs/audits/PROJECT-COLLABORATION-CORRECTION-REVIEW.json": "289efd072f9a58be0d44bdbb3f35e860a0bbc459097904646bc3ff4c529f1c16",
+    "scripts/deferred_work.py": "1a024f18a3dc0090fc72f2e8da4d9df39f1ab281626480f29c37cc640542f032",
+    "scripts/artwork_contract.py": "c5703be6466bd659c7c2ef35274302b77db0d3603796310c15bdeed73e4aeff6",
+    "docs/ARTWORK-STANDARD.md": "60e57c95f4a764cd32230c39969b59cf21c5b226ca63b1a64b50a98433f0f599",
+    "docs/DEFERRED-SYSTEMS-TRACKER.md": "8e88538a09d655046bf697783669c4ddffcad015a63d137bb54bc58d534f8418",
+    "docs/audits/DEFERRED-WORK-TRIGGERS.json": "59121543321ff3214609f60efeae047a07be3f4781a6d50e35e9443f367bb371"
+  },
+  "limits": "No host-level automatic interception, semantic guarantee, paid calls, game changes or publication."
+}

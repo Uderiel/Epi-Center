@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "scope": "Receipt-backed retained legacy headband and native mastered re-wear/removal; not full NPC or venue completion",
+  "focusedPassed": 345,
+  "focusedSuites": 18,
+  "browserPassed": 6,
+  "additionalCheck": "player-guide.test.js passed; text-action source audit passed",
+  "evidence": [
+    "aiko-retention-tests.json",
+    "aiko-retention-browser.json"
+  ],
+  "limits": [
+    "Synthetic actual-release fixture; real first casino release/transfer remains unbuilt",
+    "Only mastered retained re-wear/removal is connected; no new unmastered activation/release route invented",
+    "Ordinary post-release work and performance-based promotion approved direction, not active jobs or ranks",
+    "Post-freedom character response is proposed only",
+    "No owner save, paid model call, Bible modification or publication"
+  ]
+}

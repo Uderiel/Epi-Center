@@ -1,0 +1,63 @@
+{
+  "scope": "DisplaystandtechnicalquestionsreferTechnologyCenterwithapproveddesign/distributionorigin.NativeLee/Aniya/Anya/AI/Eve/productinformationandconditionaldistinctunderstatedhints,basicusageretained;no physical/price/publishchange,no newdanger/quest/travelaction.",
+  "passed": true,
+  "checks": 197,
+  "suite_count": 9,
+  "suites": [
+    {
+      "suite": "display-stand-technical-referral",
+      "checks": 7,
+      "exit_code": 0
+    },
+    {
+      "suite": "residential-display-stand-deployment",
+      "checks": 18,
+      "exit_code": 0
+    },
+    {
+      "suite": "residential-display-stands",
+      "checks": 9,
+      "exit_code": 0
+    },
+    {
+      "suite": "repository-dialogue",
+      "checks": 23,
+      "exit_code": 0
+    },
+    {
+      "suite": "repository-open-dialogue",
+      "checks": 22,
+      "exit_code": 0
+    },
+    {
+      "suite": "repository-specialists",
+      "checks": 25,
+      "exit_code": 0
+    },
+    {
+      "suite": "lee-social",
+      "checks": 16,
+      "exit_code": 0
+    },
+    {
+      "suite": "ai-context",
+      "checks": 65,
+      "exit_code": 0
+    },
+    {
+      "suite": "player-guide",
+      "checks": 12,
+      "exit_code": 0
+    }
+  ],
+  "browser_rerun": false,
+  "prior_physical_evidence": "residential-display-stand-deployment-final-r4:341checks/13phoneflows",
+  "published": false,
+  "paid_calls": 0,
+  "frozen_bibles": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "evidence_receipt": "display-stand-technical-hints-final",
+  "source_stable": true
+}

@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "scope": "Conditional first-wear controller,per-stage current appearance and before/after native narration",
+  "suites": [
+    {
+      "suite": "aiko-first-wear",
+      "exitCode": 0,
+      "passedCases": 13
+    },
+    {
+      "suite": "aiko-transition-description",
+      "exitCode": 0,
+      "passedCases": 5
+    },
+    {
+      "suite": "aiko-casino-contract",
+      "exitCode": 0,
+      "passedCases": 8
+    },
+    {
+      "suite": "aiko-control",
+      "exitCode": 0,
+      "passedCases": 11
+    },
+    {
+      "suite": "aiko-retention",
+      "exitCode": 0,
+      "passedCases": 10
+    },
+    {
+      "suite": "aiko-persona",
+      "exitCode": 0,
+      "passedCases": 28
+    },
+    {
+      "suite": "aiko-free-life",
+      "exitCode": 0,
+      "passedCases": 7
+    },
+    {
+      "suite": "current-appearance",
+      "exitCode": 0,
+      "passedCases": 18
+    },
+    {
+      "suite": "appearance-alignment",
+      "exitCode": 0,
+      "passedCases": 18
+    },
+    {
+      "suite": "navigation",
+      "exitCode": 0,
+      "passedCases": 29
+    },
+    {
+      "suite": "hub-world",
+      "exitCode": 0,
+      "passedCases": 19
+    },
+    {
+      "suite": "repository-merchandise",
+      "exitCode": 0,
+      "passedCases": 12
+    },
+    {
+      "suite": "repository-retail",
+      "exitCode": 0,
+      "passedCases": 9
+    }
+  ],
+  "focusedAndRegressionChecks": 187,
+  "newFocusedChecks": 18,
+  "browser": {
+    "status": "passed",
+    "checks": [
+      "actual Wear button rejects missing live physical-return source without equipping",
+      "Appearance tab updates reached hair while original height and feet remain",
+      "live feed preserves existing black colour and private voice has not started at hair",
+      "typed continue applies face only and starts the private voice at that reached stage",
+      "reload preserves current appearance and stage without advancing or replaying it",
+      "native buttons update each remaining stage in Appearance and finish the full body before arrival",
+      "feed height direction uses real prior height and original body/possessions remain recorded"
+    ],
+    "pageErrors": [],
+    "limits": [
+      "Fresh isolated slot3 only",
+      "QA merchandise and physical-return adapters;production stock,actual route source and intake remain absent",
+      "No paid AI or publication"
+    ]
+  },
+  "productionReady": false,
+  "limits": [
+    "No production cursed merchandise or physical-return source registered",
+    "Actual return routing,custody authorization,intake/retraining and first removal remain unfinished",
+    "No owner saves,paid model calls or publication"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "Layla owner correction: concise authoritative voice and influence-driven speech design",
+  "implemented": [
+    "Private persona voice uses short, simple, direct authoritative phrasing",
+    "Natural affirmation reinforces confidence and enjoyment of being Layla",
+    "Persona version v2 prevents reuse of superseded voice drafts"
+  ],
+  "approvedButPending": [
+    "Influence thresholds for old-name restriction and outward speech/mannerisms",
+    "Public speech projection before NPC hearing and memory"
+  ],
+  "proposalOnly": {
+    "speechStagesPercent": [
+      20,
+      40,
+      60,
+      80
+    ],
+    "awarenessStageBonuses": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "verification": {
+    "personaChecks": 8,
+    "immersionAwarenessCostChecks": 15,
+    "syntax": true,
+    "whitespace": true,
+    "logs": [
+      "work/layla-appearance/concise-voice-persona.log",
+      "work/layla-appearance/concise-voice-immersion.log"
+    ]
+  },
+  "limits": {
+    "ownerSavesUsed": 0,
+    "paidCalls": 0,
+    "published": false,
+    "outwardSpeechAdapterImplemented": false
+  }
+}

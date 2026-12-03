@@ -1,0 +1,68 @@
+{
+  "status": "Approved Layla mind/private voice locally implemented; hypnosis/identity-takeover mechanics proposed only",
+  "focusedChecks": 205,
+  "focusedSuites": 10,
+  "browserChecks": 4,
+  "cases": [
+    {
+      "log": "persona-presence.log",
+      "passed": true,
+      "checks": 28
+    },
+    {
+      "log": "persona-origins.log",
+      "passed": true,
+      "checks": 17
+    },
+    {
+      "log": "persona-ai-context-final.log",
+      "passed": true,
+      "checks": 65
+    },
+    {
+      "log": "persona-conversation.log",
+      "passed": true,
+      "checks": 15
+    },
+    {
+      "log": "persona-current-appearance.log",
+      "passed": true,
+      "checks": 18
+    },
+    {
+      "log": "persona-canine.log",
+      "passed": true,
+      "checks": 9
+    },
+    {
+      "log": "persona-markus-regression.log",
+      "passed": true,
+      "checks": 7
+    },
+    {
+      "log": "persona-cat.log",
+      "passed": true,
+      "checks": 30
+    },
+    {
+      "log": "persona-binding.log",
+      "passed": true,
+      "checks": 9
+    },
+    {
+      "log": "persona-focused-final.log",
+      "passed": true,
+      "checks": 7
+    }
+  ],
+  "browserEvidence": "layla-persona-browser.json",
+  "ownerSavesUsed": false,
+  "paidCalls": 0,
+  "newStock": false,
+  "independentNPCCreated": false,
+  "hypnosisImplemented": false,
+  "published": false,
+  "scope": "Registered private mind, actual private target, complete authored voice, current body controller, existing backend message projection, versioned memory, genuine mastery/zero-Resolve binding regression; synthetic owned/active body for browser checks",
+  "limits": "Not paid/model prose acceptance, a full Layla transformation route or actual stock/gear acceptance",
+  "nextReview": "Proposed mirror hypnosis and progress100/influence100 final identity-takeover branch; exact timing/costs/checks unapproved"
+}

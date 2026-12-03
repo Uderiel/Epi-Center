@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "passed": 7,
+  "checks": [
+    "real completed-body startup initializes100/0 and Aiko authority without healing",
+    "actual common cooldown keeps the drawer blue and resistance disabled",
+    "startup timing persists across reload instead of restarting",
+    "real timer turns the drawer green and menu recovery uses the shared+6and cooldown",
+    "actual composer resistance uses the original-player roll,3Resolve and Common progress outcomes",
+    "earned influence/progress/spending/cooldown survive reload",
+    "private AI context uses real current authority rather than contradictory supplied metadata"
+  ],
+  "pageErrors": [],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "limits": [
+    "Synthetic completed-body fixture; no actual item acquisition/transformation",
+    "No paid model calls",
+    "Casino routes and physical release remain unbuilt"
+  ]
+}

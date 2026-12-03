@@ -1,0 +1,177 @@
+{
+  "scope": "Room D native staff console/server/cooling/aggregate search/exterior cameras and facility lockdown/release; actual staff NPC duties; no visitor console access; staff overrides preserve paid/unpaid service return and supervised exit.",
+  "passed": true,
+  "checks": 560,
+  "suite_count": 31,
+  "suites": [
+    {
+      "suite": "repository-security",
+      "exit_code": 0,
+      "checks": 21
+    },
+    {
+      "suite": "repository-security-services",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "form-repository",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "form-repository-access",
+      "exit_code": 0,
+      "checks": 3
+    },
+    {
+      "suite": "repository-counter-storage",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "repository-conversion",
+      "exit_code": 0,
+      "checks": 21
+    },
+    {
+      "suite": "repository-removal",
+      "exit_code": 0,
+      "checks": 28
+    },
+    {
+      "suite": "lee-routine",
+      "exit_code": 0,
+      "checks": 5
+    },
+    {
+      "suite": "lee-breaks",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "npc-social-routines",
+      "exit_code": 0,
+      "checks": 14
+    },
+    {
+      "suite": "repository-specialists",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "repository-attendant",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "repository-pricing",
+      "exit_code": 0,
+      "checks": 10
+    },
+    {
+      "suite": "repository-commerce-pricing",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "repository-public-floor",
+      "exit_code": 0,
+      "checks": 4
+    },
+    {
+      "suite": "repository-dialogue",
+      "exit_code": 0,
+      "checks": 23
+    },
+    {
+      "suite": "repository-open-dialogue",
+      "exit_code": 0,
+      "checks": 22
+    },
+    {
+      "suite": "repository-stock-context",
+      "exit_code": 0,
+      "checks": 7
+    },
+    {
+      "suite": "equipment-storage",
+      "exit_code": 0,
+      "checks": 30
+    },
+    {
+      "suite": "current-appearance",
+      "exit_code": 0,
+      "checks": 18
+    },
+    {
+      "suite": "form-origins",
+      "exit_code": 0,
+      "checks": 17
+    },
+    {
+      "suite": "autonomous-chips",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "autonomous-chip-equip",
+      "exit_code": 0,
+      "checks": 17
+    },
+    {
+      "suite": "erin-restoration",
+      "exit_code": 0,
+      "checks": 25
+    },
+    {
+      "suite": "erin-autonomous",
+      "exit_code": 0,
+      "checks": 19
+    },
+    {
+      "suite": "apartment-navigation",
+      "exit_code": 0,
+      "checks": 9
+    },
+    {
+      "suite": "text-actions",
+      "exit_code": 0,
+      "checks": 6
+    },
+    {
+      "suite": "location-details",
+      "exit_code": 0,
+      "checks": 11
+    },
+    {
+      "suite": "narration-grounding",
+      "exit_code": 0,
+      "checks": 68
+    },
+    {
+      "suite": "canonical-lore",
+      "exit_code": 0,
+      "checks": 30
+    },
+    {
+      "suite": "ai-context",
+      "exit_code": 0,
+      "checks": 65
+    }
+  ],
+  "browser_checks": 14,
+  "browser_errors": [],
+  "paid_calls": 0,
+  "published": false,
+  "frozen_bibles": {
+    "docs/EPI-CENTER-WORLD-BIBLE.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+    "docs/bible/v1.0.141-world-bible.md": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639"
+  },
+  "limits": [
+    "Existing NPC staff operate natively; no playable Anya form/acquisition has been authored. Genuine staff-form controls require a registered source-identity provider; positive phone cases use an explicitly labeled authored test fixture, never a save name or copied permissions.",
+    "Counts reflect actual repository-stored records in the current save; no unconnected multiplayer population is invented.",
+    "Normal green/stable/cool state is authored; no numeric temperature, random incident/repair/damage or new automatic lockdown trigger.",
+    "Room art, broader merchandise/housing/consignment and parked forms remain outside this increment."
+  ]
+}
