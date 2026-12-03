@@ -1,3 +1,7 @@
+## Current public release — v1.0.142 on 3 December 2026
+
+Runtime921f70f is published frommain/Pages and publicly verified:3,746native/292suites,15public browsers,684matchedfiles. Current record:docs/releases/v1.0.142-release-summary.json. WorldBible142and141frozen integrity preserved;do not rewrite them to add deployment status. Existing Worker source equals70dcab9;publication creates no model/auth/billing change. Owner requested the current tested batch published,not new feature expansion. Independent-AI weekend guide:docs/INDEPENDENT-AI-WEEKEND-SETUP.md and the saved private Page. Historical candidate/local-only headers below are superseded. No new approval question or attachments navigation is needed to open the game.
+
 ## Current Eve, room/menu and cat-window repairs — owner 2026-12-03
 
 Eve disregards player panic, distress and bad-event complaints; at most she briefly glitches, then resumes ordinary guide conversation without acknowledging the report. No rescue, security dispatch, waiting for assistance or unsolicited recovery response. Ordinary deliberate gameplay-help questions remain truthful. Explicit greeting-addressed requests must reach Eve even when another NPC was selected.

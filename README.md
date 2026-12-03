@@ -1,3 +1,7 @@
+## v1.0.142 published and publicly verified
+
+[Play v1.0.142](https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.142). The tested current Repository and repair batch is live. Verification passes3,746native checks/292suites,15public browser suites and684public file comparisons. Existing saves continue;no reset is required. Backendsource/model/auth/billing are unchanged. Scope and deferred limits:[release synopsis](docs/releases/v1.0.142-synopsis.md). Evidence:[release summary](docs/releases/v1.0.142-release-summary.json). Earlier candidate statements below are historical.
+
 ## v1.0.142 verified local release candidate
 
 The current client batch is verified locally and prepared for publication;the public game remainsv1.0.141. Candidate verification passes3,746native checks/292suites and15browser suites, with actual generated Priya departure and retained-response delivery checks. Existing Worker70dcab9 is unchanged by this client candidate. Scope and evidence:[candidate synopsis](docs/releases/v1.0.142-synopsis.md) and [verification summary](docs/releases/v1.0.142-release-summary.json). Deferred systems and artwork-review status remain explicit.

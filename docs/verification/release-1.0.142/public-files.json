@@ -1,0 +1,4806 @@
+{
+  "passed": true,
+  "commit": "921f70fc25fb8987122a01722c9b512583b21f56",
+  "publicBase": "https://uderiel.github.io/Epi-Center/",
+  "startedUTC": "2026-12-03T13:48:27.747759+00:00",
+  "files": 684,
+  "results": [
+    {
+      "path": "rebuild/character-creation/appearance-builder.js",
+      "passed": true,
+      "sha256": "be3d2940d67acafc26fe9759ea43f598270c7a06ba0fad7e92c6199159521faf",
+      "bytes": 11584,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/character-creation/index.html",
+      "passed": true,
+      "sha256": "9e59d2ba950790ac8023541edfd4c88b5ba4b3809e0e2e56406d99c775ed109d",
+      "bytes": 14692,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/arousal-capacity.test.js",
+      "passed": true,
+      "sha256": "9e687eef10b11e8b5f05e13a5900e70118d2e53a9bb9b3bb72bcf12ba9315fb9",
+      "bytes": 1731,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/attribute-cap.test.js",
+      "passed": true,
+      "sha256": "378a41ee320d983512490b3a2c07c3e455a42a39466b94bc2e08a0cbad320623",
+      "bytes": 3771,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/civilian-encounter.js",
+      "passed": true,
+      "sha256": "d1db6c83bc7536d97af58ea945f05499be1e4147cb6aae235987a7e267245a63",
+      "bytes": 13534,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/civilian-encounter.test.js",
+      "passed": true,
+      "sha256": "b0c9b7b2a00d7cb30f821c2873df37aa93e890c980968d7e04e3fd196ee78855",
+      "bytes": 5550,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/dice-advantage.test.js",
+      "passed": true,
+      "sha256": "bae59eb132b3c27593d091a8d8389cfea693a504c466094aeafb52c65377a02b",
+      "bytes": 4981,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-contract.js",
+      "passed": true,
+      "sha256": "51f31ec6cd3c74534d7d3c5d31be1c1c1ff2b4e562f06ee7497c0d4ff1c4a917",
+      "bytes": 2457,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.35.css",
+      "passed": true,
+      "sha256": "9eb9b66424155d3e88a90bfa55bbb91dfe3abcbe9b2a0337c732df146f7b0383",
+      "bytes": 776,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.35.js",
+      "passed": true,
+      "sha256": "9d8dadb3eba611d9e32a4cf2b91bd67c2e3c3e615b6a202c2e55ec1f53578c65",
+      "bytes": 3089,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.36.css",
+      "passed": true,
+      "sha256": "cf07d81967ff6559ebb4d81a14da784dc5eb11841c13d5cbd5a454a4a4c1901c",
+      "bytes": 7506,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.36.js",
+      "passed": true,
+      "sha256": "5a9743a9b4e530c459a7ddffa64c4a86b3553ff3a04cd3b9f60ebac4d7e841f6",
+      "bytes": 3727,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.37.css",
+      "passed": true,
+      "sha256": "266de1273a1304b9e574a233ebb1a7d9a55d7d739515a52742dad9392e43f759",
+      "bytes": 10438,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.37.js",
+      "passed": true,
+      "sha256": "83a8e47989c34f4c4eca5623cec5c05abe7eaab7268e1ff0be8961baf9bfb2d9",
+      "bytes": 4411,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.39.css",
+      "passed": true,
+      "sha256": "09a5f094f927235581d1380c89fe2a6032143f9c914e51b2563e8b8471ccf362",
+      "bytes": 11710,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.39.js",
+      "passed": true,
+      "sha256": "71dbfe73f663ec17b2930b7af23ab08682933c1e7f1f54a84c7209f5e5afb179",
+      "bytes": 4926,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/encounter-ui-v1.0.40.css",
+      "passed": true,
+      "sha256": "6ff1245113943839723745ddf6d5a39616d7e798a86812e514df90678ba3b507",
+      "bytes": 12696,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/engine.js",
+      "passed": true,
+      "sha256": "b0d0b4bc2ba57fe2e04fb707cf67b3bbdd8e476bda7c65cf95c4b15bfbbae6b0",
+      "bytes": 15813,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/entity-rules.js",
+      "passed": true,
+      "sha256": "bd7d93bc25b91e1a737d5a9dacb1b66d436fa04478305227c91486c61139e2e0",
+      "bytes": 4991,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/entity-rules.test.js",
+      "passed": true,
+      "sha256": "49b6a2a91d393aa0529cdd2a8372933c27b9ee030e15e5081471c3787d01c3a9",
+      "bytes": 828,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/kibbles-ai.js",
+      "passed": true,
+      "sha256": "52a9be70b2763243cfffb7daaf15cc87e15a3ae15d70dd70df8d8253256e8ae2",
+      "bytes": 8556,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/kibbles-ai.test.js",
+      "passed": true,
+      "sha256": "dffed44554bbf7deed8c48789b6cf3e1b0f9fa26d2cdc8a59643a9b75d554c98",
+      "bytes": 11958,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/kibbles-form.js",
+      "passed": true,
+      "sha256": "2be4418b68bc57352f374d26254c6bf7532f6a30a5ce7c4d21bc8f4bfcc730a8",
+      "bytes": 11232,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/kibbles-form.test.js",
+      "passed": true,
+      "sha256": "0437d3c71bd1d86e9f54ba825542ddca14a4c05b54854706f8392ed38b8bf91d",
+      "bytes": 9285,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/kibbles-presentation.test.js",
+      "passed": true,
+      "sha256": "80d9de439f9c752d6a17ad382fdd846e125ad5225a90ef9bfc289c4b4a26ca6f",
+      "bytes": 8366,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/kibbles-text.js",
+      "passed": true,
+      "sha256": "5116f1ab5c0e74b7b5b1f344ae4b25675261b745e46270f5ae7f78facaafc033",
+      "bytes": 6804,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/outcomes.js",
+      "passed": true,
+      "sha256": "cc6f0a00cb3006245bcc6c3694b899b329c53a646b7c82516decd478448e0a7f",
+      "bytes": 5949,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/play-encounter.js",
+      "passed": true,
+      "sha256": "cc61e7ece0ecb19b3e84915c568492264dcd733c4b32058656d6f79826425f3c",
+      "bytes": 20510,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/play-encounter.test.js",
+      "passed": true,
+      "sha256": "ec1083a427c5318cc61095aef26d782424653daecabbcba13b00871f77cc418e",
+      "bytes": 11420,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/rarity-profiles.test.js",
+      "passed": true,
+      "sha256": "db54e6e14948a6404161dafc570a7852358c3951f0db3d3e566675c7e48f43b4",
+      "bytes": 3502,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/combat/resource-profiles.test.js",
+      "passed": true,
+      "sha256": "142274c6d7ec030caa5f3e067e61ba7a461591904a6577f9e73f892a222fa6ff",
+      "bytes": 7465,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/action-lexicon.js",
+      "passed": true,
+      "sha256": "6414f7a955dfe7e76601055bace9af1a29fca50f49830acbb7ade83e9c070783",
+      "bytes": 17058,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/ai-client.test.js",
+      "passed": true,
+      "sha256": "57111769b541fed7553e6809d90f615c50d4e86d420516e77103183f43524cb1",
+      "bytes": 42669,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/ai-context.js",
+      "passed": true,
+      "sha256": "d5970a86081a36d39e5a3df56eb3d6e58bfcdf4ab6fa1130629d8b2cae0b36f8",
+      "bytes": 117410,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/ai-context.test.js",
+      "passed": true,
+      "sha256": "dd406c2b5545ae7f323fdde55c859563b1d5b42df3231f82365cc03a80454872",
+      "bytes": 46872,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/ai-integration-cases.js",
+      "passed": true,
+      "sha256": "1d9757bd12a643d9f6cdd056ff2c2a416331e89ff87beac918a7fc7c61b5ff3f",
+      "bytes": 3050,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/ai-integration-ui.js",
+      "passed": true,
+      "sha256": "713689266ef999e59462f933420c2d492a08eb332cffb763d98940bfba2edda7",
+      "bytes": 4980,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/ai-ui.js",
+      "passed": true,
+      "sha256": "ec87314f3964a91185fa0ba30899d1057cef45952091af2e58e1b1a1163f96be",
+      "bytes": 76284,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-appearance.js",
+      "passed": true,
+      "sha256": "98822c93547720389a2a7a2a1f340a2a1819367515ef5606f82ade5fab8c00c8",
+      "bytes": 9212,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-capabilities.js",
+      "passed": true,
+      "sha256": "a6221187430f76192edabf5fc64a5fd5ffa9b540553a7e6a5a1aa65d340c145e",
+      "bytes": 1091,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-capabilities.test.js",
+      "passed": true,
+      "sha256": "0ff12aa0773b1db2486f342ad2a77fd0bb6139937ebbe6a251b5a40240cd0360",
+      "bytes": 2681,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-care-ui.js",
+      "passed": true,
+      "sha256": "9d614253ca5a8cea149fd2a29c83968d5cdaf086a9a08e0b6ec8904294e6fc41",
+      "bytes": 5243,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-care.js",
+      "passed": true,
+      "sha256": "5524545e84af860ce478e591b4ac07d43fbc7acdaa4687c13eefda1f40fb326e",
+      "bytes": 4781,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-care.test.js",
+      "passed": true,
+      "sha256": "4c70ae69d7880e4c115eaf3742c079fde6fd7b8b0c2c51fc8af6b90e7e4af285",
+      "bytes": 7088,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-casino-contract.js",
+      "passed": true,
+      "sha256": "9cd6597f0b45f4cf1d028f5ed931955e578f05fe25b2ad3ff6c27f3fbb78237c",
+      "bytes": 2383,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-casino-contract.test.js",
+      "passed": true,
+      "sha256": "d1e9e583a7ccf76e9a7d426bc154628785dcd57e4f67539325c2d7d048dcfe8f",
+      "bytes": 4821,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-casino-release-ui.js",
+      "passed": true,
+      "sha256": "c5b1f75e6ef6095bad0c4945dcfa7c24d8b812d9cb5a19103f69587dc4b938b1",
+      "bytes": 1826,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-casino-release.js",
+      "passed": true,
+      "sha256": "736477ffde37526ba29c9ede0f7fba49d971ece0076a24c78acfcd5919eb916b",
+      "bytes": 7483,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-casino-release.test.js",
+      "passed": true,
+      "sha256": "297d7366a38e057694ea88a0770e6706e16c3808198a3d30aa0b85479102b3ad",
+      "bytes": 7368,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-casino-return.js",
+      "passed": true,
+      "sha256": "5d9936835191c6f2c467d5c274fb3fa63a892f99ece38d3a34dfcaca70f28f25",
+      "bytes": 3074,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-casino-return.test.js",
+      "passed": true,
+      "sha256": "696059d60c6d7aff7781fb8898068c5f197cc3da8d956c1437305d4adb4e3b23",
+      "bytes": 5655,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-control.js",
+      "passed": true,
+      "sha256": "750e6bc5930c94c3a70fcca15faa9a95eb37a790aa38a5c50dd7a0534e6831b3",
+      "bytes": 5752,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-control.test.js",
+      "passed": true,
+      "sha256": "25345fea54bb9496e40308bcc4871617a0daf45eb402a99f151218cdd2ee5a41",
+      "bytes": 6321,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-enforcement.js",
+      "passed": true,
+      "sha256": "0c0b48fc21ade3f72c4c6f218b6a9d1acacd054b02d0bfb1a65b73d364d4697e",
+      "bytes": 6873,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-enforcement.test.js",
+      "passed": true,
+      "sha256": "eea29b9360a11e02fda6e7263dc098dffe1c9b2f03f8363fbc4cc6fa07b57643",
+      "bytes": 12708,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-first-wear-ui.js",
+      "passed": true,
+      "sha256": "4b87429c5a70517e94d2de4296a45ddb30473aad2589309bc97a8d8b2071bb8e",
+      "bytes": 2413,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-first-wear.js",
+      "passed": true,
+      "sha256": "5eeef28dfc7609a7f2ee3bd3160771b00c958e1c9bdbd9d6d45b85761a61314c",
+      "bytes": 10532,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-first-wear.test.js",
+      "passed": true,
+      "sha256": "605299c5135d0d51185606e8a538315192d33dd7d22204ce5a111ca34755f026",
+      "bytes": 9256,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-free-life.test.js",
+      "passed": true,
+      "sha256": "0f98d14e0362c69bb08007265f3565714708f3f553bdf93d3389dac2833b6d3c",
+      "bytes": 5835,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-headband-offering.js",
+      "passed": true,
+      "sha256": "93cbdd346f329300ef210df90f3c09e94dd3e8a79185e575c847ee445ece4620",
+      "bytes": 4604,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-headband-offering.test.js",
+      "passed": true,
+      "sha256": "dfff709788064a6a0fe969a323b55d2e248587e3019f4967aae6d4ee03f9008a",
+      "bytes": 2501,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-intake-staff.js",
+      "passed": true,
+      "sha256": "123e6a487d2a992db85e9e9cf2d1213f8816c8ed13fda1797220ade6e071031a",
+      "bytes": 9494,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-intake-staff.test.js",
+      "passed": true,
+      "sha256": "1f46967085deb97a0837af0f865fe4631bc9c8288c4e284bb4fc1c0aed5ba84a",
+      "bytes": 4833,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-intake-ui.js",
+      "passed": true,
+      "sha256": "f087897a0b0ac4216f7df3621014e9c2c9152737ee58e93275f4e689eb284eb2",
+      "bytes": 1591,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-intake.js",
+      "passed": true,
+      "sha256": "30cc854f55a83e141d6f608ecd64e1261566f71c8d70c2b2bb800cde56cf9c71",
+      "bytes": 6296,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-intake.test.js",
+      "passed": true,
+      "sha256": "b791def1f091987268f6688c341c86f74806d2682653b0602f594f39c2c2f542",
+      "bytes": 5144,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-persona.js",
+      "passed": true,
+      "sha256": "1be5ef89ae0c24a0d4f2697de27f3196ee785877883793596fd9b93b35e62774",
+      "bytes": 44750,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-persona.test.js",
+      "passed": true,
+      "sha256": "a14c966f62058927bf4ef15e38d0a576d6468007e6f9abc27c0f431fc4f4d81c",
+      "bytes": 16679,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-retention.js",
+      "passed": true,
+      "sha256": "3f21c7c1dc77b1363bba9f01195db5aef5786e2ab92b8b3043beb5c6054278cb",
+      "bytes": 6963,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-retention.test.js",
+      "passed": true,
+      "sha256": "d682b9f99d4164cf2f361fa74ac9016fae4d1bbbfc9fdf9e093c6d5698b60ef9",
+      "bytes": 6354,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-retraining-ui.js",
+      "passed": true,
+      "sha256": "9612b6970ff393c7c19766e8353365bced897c8593feadaf0be4b99025fa5680",
+      "bytes": 2324,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-retraining.js",
+      "passed": true,
+      "sha256": "2dd67a4f35e83ea6f2d97dcf2be45d3d2ff96e52c20b31497a89635c260a2bb9",
+      "bytes": 11350,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-retraining.test.js",
+      "passed": true,
+      "sha256": "dc3af69218a45c9e925b8fd268af93a3a980912f7f1b539e40ea93db063d74a7",
+      "bytes": 6498,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-rhythm.test.js",
+      "passed": true,
+      "sha256": "348d2853a2f7ab90fbbacb2cd3c015a5e10fb6a31524424ca3041448c3d59870",
+      "bytes": 4199,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-service-behavior.js",
+      "passed": true,
+      "sha256": "321fd572e1f68ab3edec1ca7a9c81b39c0b28af6cf1de3919c563ed9dcd082b1",
+      "bytes": 4272,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-service-behavior.test.js",
+      "passed": true,
+      "sha256": "211d67d8a1c58fb076d6a8ac154174129b9684165a67c213349cf51b2188a5f5",
+      "bytes": 8620,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-shift-assignments-ui.js",
+      "passed": true,
+      "sha256": "ac35ea651144c48966a26971002958f596b50d52a763e38ac7240db1df031279",
+      "bytes": 1738,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-shift-assignments.js",
+      "passed": true,
+      "sha256": "fc3eada6705e16b82e5574d17e103026ca2a8a8a0f8258611f82a1e6d1cae92c",
+      "bytes": 6896,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-shift-assignments.test.js",
+      "passed": true,
+      "sha256": "7aebbf1e654719fe33b5897f81b4c0292aed739d4ebedff715cfdb6793c56191",
+      "bytes": 7667,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-transition-description.js",
+      "passed": true,
+      "sha256": "e60fee3141fadd248fe177be2f3105650c7244d62eaa988b4a93c8f4775a087f",
+      "bytes": 7472,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-transition-description.test.js",
+      "passed": true,
+      "sha256": "c737dde1be3a35c92bfec33a27e60175b26fd51e1d3c9ad602773908939045d0",
+      "bytes": 2415,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-worker-provisions.js",
+      "passed": true,
+      "sha256": "53248665874b42fe8f46e1c3cf1113babec9ba8070ea2c5c8a7b43bee0715569",
+      "bytes": 6480,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aiko-worker-provisions.test.js",
+      "passed": true,
+      "sha256": "480b59fa03138c3913130029795de2dc85907f96bde08b99eaab49ee94771811",
+      "bytes": 5868,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-appearance.js",
+      "passed": true,
+      "sha256": "3495dba94a18430137b6beba9ccb61c5dd3368472a3222d3a8768cfdc1cf442f",
+      "bytes": 4445,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-appearance.test.js",
+      "passed": true,
+      "sha256": "ccf991ec24515f4cfa329211ca1adcead8e967a4c7f318e767be40c0d5c11e65",
+      "bytes": 1751,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-brief.test.js",
+      "passed": true,
+      "sha256": "0e0afd877bc55e116cafe30fac977a7dac1846ff245fd9e039b1ea6e8c38b3e4",
+      "bytes": 3216,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-compliments.js",
+      "passed": true,
+      "sha256": "410d087bfbefb28155910aecc0beeb1f60484c88a8dd6cd889c01807b1927179",
+      "bytes": 4774,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-compliments.test.js",
+      "passed": true,
+      "sha256": "6191aeec9ce4bcc35dc7ffa30ab77825feaf1e8947f1d9c9a9ea412f605fceb4",
+      "bytes": 3979,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-conduct.js",
+      "passed": true,
+      "sha256": "ad1683cf24f2a266f4ac380fc3fd91f2fe50c374abb90ede94287faf7f117117",
+      "bytes": 7243,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-conduct.test.js",
+      "passed": true,
+      "sha256": "3171ab425c942ff1f6eb2465ebc924e2cd46f19e81e2aba1b8b57f7a84564432",
+      "bytes": 6275,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-feeding.js",
+      "passed": true,
+      "sha256": "f7bd8d5a339c86689cb7ec5c42d71d4248c3cbfd63faee60790c51049584a7b9",
+      "bytes": 3181,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-feeding.test.js",
+      "passed": true,
+      "sha256": "9034aaddeb1c272597d521b43e3f7362f1d33392a086288ad2e29b19d8751094",
+      "bytes": 5111,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-gifts.test.js",
+      "passed": true,
+      "sha256": "1210216ba344a385be0950b2c77218062fc7be8b02061ca8459585051702857e",
+      "bytes": 3323,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-routine.js",
+      "passed": true,
+      "sha256": "2614019c17385e0a4ecb2e4c97127c71fc787af460a7f2518f48c1d266ae7a76",
+      "bytes": 2140,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/aniya-social.js",
+      "passed": true,
+      "sha256": "4b38f7b76987d2035200a61fb5c5aefff5772d5bf630856d88b68df8a01066e0",
+      "bytes": 6137,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/apartment-navigation.js",
+      "passed": true,
+      "sha256": "41a4798482f5933cc5569bb0911949e3dc80ae4eb9febc8bc538b8f05d329de3",
+      "bytes": 5811,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/apartment-navigation.test.js",
+      "passed": true,
+      "sha256": "ae0b15ba683bfc027dbb38e1ddfc6b25ca32fdd312f948aa18e8233d4ebb1a62",
+      "bytes": 4430,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/appearance-alignment.js",
+      "passed": true,
+      "sha256": "baff4028a564a35649b3f55245953ec6319a3f636451f338acfc8607f79fdcbc",
+      "bytes": 7936,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/appearance-alignment.test.js",
+      "passed": true,
+      "sha256": "82d4ed1952b9390ea05c00c3e8e8e2bcb653651a3451e59b7fd89318adf6cbaa",
+      "bytes": 18010,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/appearance-catalog.js",
+      "passed": true,
+      "sha256": "82fff58689fff87dd7050c1c9091f4f2269a81d380dbcc2b55d96c94fbfa5356",
+      "bytes": 19869,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/appearance-measurements.js",
+      "passed": true,
+      "sha256": "f7953fd3b5e1e9899932ec5d9bb50d84c5c991100d833a71e51df645b56a6795",
+      "bytes": 6625,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/appearance-measurements.test.js",
+      "passed": true,
+      "sha256": "bcdd9d4095c365f5c9d2b523c8dd3f9d74fa62cfd04cb97ff74304aa06545899",
+      "bytes": 5832,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/appearance-profiles-ui.js",
+      "passed": true,
+      "sha256": "d7bf9428b70b21473976114d4b147760998cb896453de8c7072281f7b0b06074",
+      "bytes": 4751,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/appearance-template.js",
+      "passed": true,
+      "sha256": "89b66ae16929a2b989fda08bd8831fceb5395a013125d07b7608ac2fece8bc74",
+      "bytes": 52623,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/appearance-template.test.js",
+      "passed": true,
+      "sha256": "ddd82d284b08f7e56fa92fe98b6d89c2c96a96c807ea9b160072a7a36cea7fa4",
+      "bytes": 12654,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/applewood-building.js",
+      "passed": true,
+      "sha256": "46b43f7b1f7e56be3eafb8699b1864591196456d60da0e9adca98b8df5288fd2",
+      "bytes": 4068,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/arousal-effects.js",
+      "passed": true,
+      "sha256": "6f6314709a89e8484c9f3f3e4db494a827209bf25834a89ccc5c3b9e509c1a43",
+      "bytes": 1808,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/arousal-effects.test.js",
+      "passed": true,
+      "sha256": "c22ebcd6208505056fef37413cb8da7ef7f2dc9d4d794436d8e5aca45d870ce3",
+      "bytes": 1989,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/arousal-feeding.js",
+      "passed": true,
+      "sha256": "5aa35e5835111af93d663f1536cd9b4980194f67f27b7bcebcb34de0eb3519d9",
+      "bytes": 7028,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/arousal-feeding.test.js",
+      "passed": true,
+      "sha256": "b4fc54d5625a0ec43eacad9e36ee7aea1d4b6dc09c3775a03470916bef8bd0a3",
+      "bytes": 2835,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/manifest.json",
+      "passed": true,
+      "sha256": "7ed090144258676f04cf36b915e8622540d14fd3002735a31700ad63f9e5abf5",
+      "bytes": 8411,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/authored-dialogue.js",
+      "passed": true,
+      "sha256": "ff5bb0a65b507652c9aa5bfaedd3b8e6a2b146bb2f250a063fa8cd2b87ffd5d5",
+      "bytes": 640,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/authored-dialogue.test.js",
+      "passed": true,
+      "sha256": "90008ee612ea145d10bd2fbc46fd9dd9ddcab8c75b6003f2b5d6e4ea6568a72b",
+      "bytes": 2318,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/autonomous-chip-equip.test.js",
+      "passed": true,
+      "sha256": "18385d88cee85b46cd67118aed9bca3cb950fd26ebba6b161a0ccc7e1f3757db",
+      "bytes": 6754,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/autonomous-chips-ui.js",
+      "passed": true,
+      "sha256": "5f775717afa3838754291af0e98cab3196ee28d45c237f6cbe232c1519c44319",
+      "bytes": 4430,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/autonomous-chips.js",
+      "passed": true,
+      "sha256": "400ddb9710e5ddc8b972e279df003a7a94ee10cc53ae4aca2e17c50dc9f2e611",
+      "bytes": 9399,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/autonomous-chips.test.js",
+      "passed": true,
+      "sha256": "d9bf3c9b0254810ee5bb5fac64a9b8bd7cfbb4a9e238f0b83d8913c7aa15202c",
+      "bytes": 10731,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bible-integrity.test.js",
+      "passed": true,
+      "sha256": "e1e7142c89379542857b554ac12cc70cd527408cdca66fb5b3964ae1dab8fe7f",
+      "bytes": 1038,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-appearance.js",
+      "passed": true,
+      "sha256": "d576e39290791c02903d0d90005ed2a267d00081ed3005004141a8f5393f6056",
+      "bytes": 9078,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-appearance.test.js",
+      "passed": true,
+      "sha256": "9898d2c0d5efa94549fef9196d5e151dfe5742afd70e1fa47454f38fd076eff7",
+      "bytes": 10072,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-attributes.js",
+      "passed": true,
+      "sha256": "8f9f025edc97975e5f67b271e4ac1f741e10b62638d926e3ac6af1d27fe12d92",
+      "bytes": 3117,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-attributes.test.js",
+      "passed": true,
+      "sha256": "9d27f0005c998bf1380cd05915a324a7ea63672b9b56345bcdab4689459118b2",
+      "bytes": 6316,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-base-lock.js",
+      "passed": true,
+      "sha256": "ffadf90c1e7d690ed35a7d06e64abd19e9d31a32eb9630566a950f0ad07633ed",
+      "bytes": 1476,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-base-lock.test.js",
+      "passed": true,
+      "sha256": "1ac2608a0e3acf5e67554d882ec4fd31a18344ef04d5934c7bff808d5ad49423",
+      "bytes": 2604,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-cure.js",
+      "passed": true,
+      "sha256": "add357b36f04c6290b2204578292b3dcfd7c82372848942c05856ddb8b673878",
+      "bytes": 5066,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-cure.test.js",
+      "passed": true,
+      "sha256": "bceeac47f108dfd34ab28d8429251a3a17901d136072555328b53b5516deaab4",
+      "bytes": 5263,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-debug.js",
+      "passed": true,
+      "sha256": "2d4dc1123457f33d2476b1d730c1ba04e8ed179bcb782aeae0bff47ad1657205",
+      "bytes": 3268,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-debug.test.js",
+      "passed": true,
+      "sha256": "a568e286b0c28c7ff30947fd56eef54f327460e647d4603d35c3de9347c0d53d",
+      "bytes": 3262,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-exposure.js",
+      "passed": true,
+      "sha256": "e231951d36f87366c7bd35592b861d60a22f7b820500ddbf34eb21bcbc5d8e10",
+      "bytes": 8830,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-exposure.test.js",
+      "passed": true,
+      "sha256": "37eb590cdd9745f55378cd009fb714d5e22a4d1200ef75ce7846399f3018375f",
+      "bytes": 7224,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-identity.js",
+      "passed": true,
+      "sha256": "9e6121c8207c352ef3065786c910e98bb93d4ee9fb13b67e30956398e99bb4a3",
+      "bytes": 2054,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-identity.test.js",
+      "passed": true,
+      "sha256": "5eab32da256768ddf47cc55e5d77f3bb8e2bdb6f305fec8d9e71ccc1e831441d",
+      "bytes": 2837,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-penalties.js",
+      "passed": true,
+      "sha256": "bb87f9f3039485368a7676184f0a768d13cf9171c1fb23b24c0e5dbe6c974684",
+      "bytes": 4429,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-penalties.test.js",
+      "passed": true,
+      "sha256": "a78493715ae23e9f2e103071795514820a6a969a7609e02333f01a9c17c731a9",
+      "bytes": 6426,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-physiology.js",
+      "passed": true,
+      "sha256": "8079c358e6cc942dee8de046af621d09166e0b1d96ae718ef50f4a878690e0d0",
+      "bytes": 3259,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-physiology.test.js",
+      "passed": true,
+      "sha256": "b287443e9b4d367b76ae85102fa35d1b1d7b5c2d0bfe47671a46e41511292026",
+      "bytes": 7963,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-policy.js",
+      "passed": true,
+      "sha256": "1d4345837c41d68746f52c28b6615505572532d6fb985b7345c4bf198dec47dd",
+      "bytes": 4264,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-policy.test.js",
+      "passed": true,
+      "sha256": "6a2b40a213bd7bda9960f3b71dfbc8affe89bc63858d767e254765d747a2140d",
+      "bytes": 3175,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-presentation.js",
+      "passed": true,
+      "sha256": "07a8b2756c5ae9fcbf47b2d5eacc3f013ef555768b54ae84e06e091d752761ac",
+      "bytes": 3899,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-presentation.test.js",
+      "passed": true,
+      "sha256": "0e5838cfc7916480994f170213c0cdfc900614dd89ce7e321be489268402309d",
+      "bytes": 3582,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-resources.js",
+      "passed": true,
+      "sha256": "d4ac6be5f257b5fab88939de0e06dc7f865e5de72d6b9bc0939d2730434fd104",
+      "bytes": 3583,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-resources.test.js",
+      "passed": true,
+      "sha256": "e24a7e8a220d04606f1e6885b58332ba5f86a3e7e8d01f8a6f50033bbec3a131",
+      "bytes": 4207,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-sleep.js",
+      "passed": true,
+      "sha256": "45c121516e80742cd1d3e7e4d001251450bea11671e90236ff502118651c73b3",
+      "bytes": 3618,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-sleep.test.js",
+      "passed": true,
+      "sha256": "2c85915aa844ede4ef993c25dbab9227a00c44c68eca9c69a20db936af93dec5",
+      "bytes": 2520,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-social-ui.js",
+      "passed": true,
+      "sha256": "56181bdf7189f346b9a7df5cc5013788d220efcbdb299baabebdd7d29bf8b04f",
+      "bytes": 2673,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-social.js",
+      "passed": true,
+      "sha256": "0c826c806a405c0765c80c7ac57ac8245184d1a13f926163266590e11c60e7c5",
+      "bytes": 8668,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-social.test.js",
+      "passed": true,
+      "sha256": "4ab5567dc5227ac566289ff8869321c04754db48355baf0b4fd531fe494e12e8",
+      "bytes": 4459,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-timeline.js",
+      "passed": true,
+      "sha256": "6c152d8e5466192a43ebc42c2d17a1b6ef50266b770742f58366d9a0d5e945b0",
+      "bytes": 8584,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/bimbo-virus-timeline.test.js",
+      "passed": true,
+      "sha256": "e6e11342d99125285b638cc834685faf85ee82d27b6bad9af9a69e08de22a921",
+      "bytes": 3372,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/binding-and-footwear.test.js",
+      "passed": true,
+      "sha256": "70e42578509ca0543aebd55c6e109d94128bf4c8d4648a86fd1c1e0e934259e2",
+      "bytes": 5527,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/biomechanical-conversion.js",
+      "passed": true,
+      "sha256": "7b4ea57d915ae167660ed414fc35d67c15b5b1f59841de7e0020b205abc3937f",
+      "bytes": 7019,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/biomechanical-interface-ui.js",
+      "passed": true,
+      "sha256": "358594d695c8020123ed97decd9f68adec6f5d82b50c08595021f320958a268b",
+      "bytes": 1963,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/biomechanical-interface.js",
+      "passed": true,
+      "sha256": "b16eb57dfc138d050076dd2ab769bc203ac163b5d4f28a6c3c1e437cc15b5889",
+      "bytes": 3020,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-art.js",
+      "passed": true,
+      "sha256": "62cec4be6418f1cc95f5916517e8b923709aceb03a056e0f32bce9999fce9700",
+      "bytes": 1013,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-art.test.js",
+      "passed": true,
+      "sha256": "09b9a140ac3f484edebd64feeb9880388b8e01581003207fb71d3429fd57dfd4",
+      "bytes": 1559,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-baking.js",
+      "passed": true,
+      "sha256": "be801096a50bc3097d4ca41863534e1ff34e8099575bac4f5dfb4799cb1dda37",
+      "bytes": 6779,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-baking.test.js",
+      "passed": true,
+      "sha256": "8d81e22f69807c4147872a16d5c23754e6018a902e0945f54d1adbe9e2473b9b",
+      "bytes": 3643,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-delivery.js",
+      "passed": true,
+      "sha256": "adbfeaab252ee8ddc0273da1f946022f6f6c3ad58db54dac67ce5f51f34227f3",
+      "bytes": 6077,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-delivery.test.js",
+      "passed": true,
+      "sha256": "3f7943b26f9d7fe588785dcaf1159819cd352ba3093ab3e3082ed7c349fe04a1",
+      "bytes": 3536,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-queue.js",
+      "passed": true,
+      "sha256": "a8fbd06d5f17681d44e62dafa16d7dac868fb2e7d348a5a987f4d73fba3ff954",
+      "bytes": 3407,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-queue.test.js",
+      "passed": true,
+      "sha256": "dc3ddab4f4c646e221c9bb63d9fabc2843222b4b1d91a44737ad846048225c6f",
+      "bytes": 4384,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-retail-ui.js",
+      "passed": true,
+      "sha256": "d32eb00771f04965ef438168a17ea074cbbdf4471ebd7d5e63a73f29b98edbe0",
+      "bytes": 6319,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-retail.js",
+      "passed": true,
+      "sha256": "6a6933cf1f2e80f7f8213afd5ad71b83c9a20ca0ea1acf307f8c07af99bf5fd2",
+      "bytes": 19129,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-retail.test.js",
+      "passed": true,
+      "sha256": "9f17abf851d97f070f725b05c727e66b5ff1c47c7c2b4b3a17b9e7f21e6eea94",
+      "bytes": 10179,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-sweets-ui.js",
+      "passed": true,
+      "sha256": "1609e5d4508996c4e0e273ac2c4e40cf60faab49e8b8f94839cf273793995dbb",
+      "bytes": 5513,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-sweets.js",
+      "passed": true,
+      "sha256": "d77686cd73f8b75ad57d89ab8284271fa2f5e3293b86234ed5845cb9c4c1a9c4",
+      "bytes": 16475,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/burkes-sweets.test.js",
+      "passed": true,
+      "sha256": "e25421d0c392bb09056b117180350b0203a3e6ff6327c31d52a5964b160ccd1a",
+      "bytes": 5968,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/business-availability.js",
+      "passed": true,
+      "sha256": "ff5502cc647729970950d5ad4be3f62de01af310a421e58cd3785cfe47281074",
+      "bytes": 869,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/business-availability.test.js",
+      "passed": true,
+      "sha256": "4772d35a399ad6082559a519f2175b38184a658072bbffdf480bed2f1d2988d6",
+      "bytes": 3785,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/candy-effects.js",
+      "passed": true,
+      "sha256": "6c0f93d74d7355e89e98b78d0d8f3103135a01e3b70a4da0a2758eee85cc5c59",
+      "bytes": 5925,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/candy-effects.test.js",
+      "passed": true,
+      "sha256": "4cd3aa3fec5e90cd1ad245f979a010dd71b1f367892aab430c026a92ba2d9c1a",
+      "bytes": 2251,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/canine-conversation.test.js",
+      "passed": true,
+      "sha256": "bd77201504ff9fd39d4835c29543652de27c6fbee0520febc279988293eb4eb6",
+      "bytes": 3398,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/canine-expression.js",
+      "passed": true,
+      "sha256": "5f9dc2c3419c899ee162fbd0e28cb9775c0bd0d9b008279bd7e1b1dfda3468c6",
+      "bytes": 6808,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/canine-expression.test.js",
+      "passed": true,
+      "sha256": "4b6f56bde45b3da2f16de45847c7d0d155e39c4555195d6ff3059173d21894b8",
+      "bytes": 6146,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/canine-intent.js",
+      "passed": true,
+      "sha256": "444eb5d208cbacba9bea3996857493f706edf607316f4d8b46cfc09d295c654a",
+      "bytes": 3642,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/canine-routines.test.js",
+      "passed": true,
+      "sha256": "2680ed6764b48b6c4cb1c22264f834499a827797c7f9a504e25ba6aef484f44c",
+      "bytes": 9432,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/canonical-lore.js",
+      "passed": true,
+      "sha256": "9adc7349588e6f04413a64b0cb6300eeb4b187ed27120fc376c87e1172bd4532",
+      "bytes": 18086,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/canonical-lore.test.js",
+      "passed": true,
+      "sha256": "5d72cf98b0e24f49ceda61e8419ef29f201ad1909b606c3b7a991b7ce203c692",
+      "bytes": 16585,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-access.js",
+      "passed": true,
+      "sha256": "adbec63e91ee6d87bba60c100ef6ae580d47d2d748a6a97ab639b2c9c75ea410",
+      "bytes": 8717,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-career-terms.test.js",
+      "passed": true,
+      "sha256": "4469270c877fa24ffeeaa53b9e4a057b0db205213b85c9d66257aad4ef822c47",
+      "bytes": 2391,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-career.js",
+      "passed": true,
+      "sha256": "8d8664ef7c11fc134999a1b317b9cdf0367fb94b102c4866ff85df84a93ca9a8",
+      "bytes": 11819,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-data.js",
+      "passed": true,
+      "sha256": "faabd5e0a657602364cd0510b930f01db0d23ada4b6088c45462132bb4e20681",
+      "bytes": 17984,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-game-help.js",
+      "passed": true,
+      "sha256": "19424ea4a9567c11a25ae11f15bdca4b5e0b3118302b7785eb481267dfc7d5da",
+      "bytes": 3613,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-game-help.test.js",
+      "passed": true,
+      "sha256": "ec015d042c9f8bb77085f92593b1a684b2e3ca8b8304ed333581c262af3b7e10",
+      "bytes": 1136,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-games.js",
+      "passed": true,
+      "sha256": "bc24db306f48c01326a72480dca7ad9b490504660bc1f219390df6297a535a7a",
+      "bytes": 9862,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-games.test.js",
+      "passed": true,
+      "sha256": "fa4bb9f3f1c1075aea96eced93dff4d1e78d37f60ac08e92f27e01a7df89d993",
+      "bytes": 6002,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-ledger.js",
+      "passed": true,
+      "sha256": "d011adb91f8627c3b2e7d8702516d90642382ba9b7f5fb03ac2f451add16f40a",
+      "bytes": 11607,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-ledger.test.js",
+      "passed": true,
+      "sha256": "124c83f7de926bf1a6ecdc6137685c1012693849781cbd4cb99630c48e728826",
+      "bytes": 5880,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-lodging-ui.js",
+      "passed": true,
+      "sha256": "f1fbffcc54a7c86703889bfa4a84e8ce3c18989d23de77bf20b9d991562445c9",
+      "bytes": 2130,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-lodging.js",
+      "passed": true,
+      "sha256": "4439e841524c26b72a8f000d53f124c173fff6f173332d54168045f81be2e812",
+      "bytes": 6705,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-lodging.test.js",
+      "passed": true,
+      "sha256": "e258a4a36dbfd206523a84d75cc8dc22a448670a9fee685d2c43e563a54fad83",
+      "bytes": 5525,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-midnight.test.js",
+      "passed": true,
+      "sha256": "c322eedb811ec41aab2f6f2e7692597a694c46297a699024e9065d52746a2a52",
+      "bytes": 4937,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-navigation.js",
+      "passed": true,
+      "sha256": "a2d6d9008cfa2e167ad69409d2503a83dd585a983aa5e6424bd2c582a38a3295",
+      "bytes": 1499,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-operational-staff.js",
+      "passed": true,
+      "sha256": "c92cd92a3b27e1b107f5afeca3ecdfd6c807d4e065d8758b8c29d5d3e5b0b423",
+      "bytes": 9900,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-operational-staff.test.js",
+      "passed": true,
+      "sha256": "03e5573f7b56e759d758c1c8802b68737a5f06bc1233c7820e90495bfe4fa316",
+      "bytes": 3873,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-orders.js",
+      "passed": true,
+      "sha256": "9b124a1d58e79f5653aa7d191dc4fdd60a57661fc0f26de7a9173b86186def63",
+      "bytes": 11275,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-orders.test.js",
+      "passed": true,
+      "sha256": "11622f27f76a45d607dde70b9f444cdd5e84fc7c106b610f830789154cdb7033",
+      "bytes": 7153,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-program.test.js",
+      "passed": true,
+      "sha256": "c86ca395fc7054a4bc915de67898e5169dc0b9add4c8e0abceaf1fcdcd91ae9e",
+      "bytes": 3533,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-security.js",
+      "passed": true,
+      "sha256": "3a91f73e692f73b29eaee269665f1ef9226ba86b9c972a2ed3296aac5fa80b09",
+      "bytes": 1963,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-services.js",
+      "passed": true,
+      "sha256": "c773ff09bed644162750f7c417c88f0296ccc06f4279f1cadc0c7e2cd2a4c809",
+      "bytes": 13401,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-services.test.js",
+      "passed": true,
+      "sha256": "53ec91e6fc3fa18696dc1406643e688d0779649307b2724fec3c51a4dfdb1e3c",
+      "bytes": 11780,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-ui.js",
+      "passed": true,
+      "sha256": "5b81be5308457ae50b1bff6d388a31edcdc440591125fdda2c3354db0c894b44",
+      "bytes": 29652,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino-workday.test.js",
+      "passed": true,
+      "sha256": "52739948768e548674d66febe85e2a884ea74eba488ddbdf2c5b2effb46f0310",
+      "bytes": 5875,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/casino.css",
+      "passed": true,
+      "sha256": "cb4314a32aed31ca842a863a4ac4ca3d54bd574392e24f19910222e5dd89c380",
+      "bytes": 3910,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cat-narrative-frame.test.js",
+      "passed": true,
+      "sha256": "33dd3ee4aa360932c30fa03026a11d60f637219fa574ad331f7d68cc8a117877",
+      "bytes": 8280,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/character-conversation.test.js",
+      "passed": true,
+      "sha256": "63f97e60addb3a13823bf8fcff686a2fad0853aa373cc4d6412289e68387fe9c",
+      "bytes": 10715,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/character-home.js",
+      "passed": true,
+      "sha256": "29add3243b650fb3183f9965df6b707774ea1938f2ce06e5cb29d9ac73f43641",
+      "bytes": 4115,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-access.test.js",
+      "passed": true,
+      "sha256": "5525a675246826cbd90e661ed2066a827ab2176a63e59c945592b047609009a2",
+      "bytes": 5841,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-appearance.js",
+      "passed": true,
+      "sha256": "c23efdfb897632348414758686f5136e47daf24f4dd42279e262ee077e929ec5",
+      "bytes": 6135,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-delivery.test.js",
+      "passed": true,
+      "sha256": "7bccf6f8682ad905d1403afa8d7d096a268a72af53d4559adfaf0aa3c94ffba4",
+      "bytes": 3125,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-household-ui.js",
+      "passed": true,
+      "sha256": "ce064b064b80d7afabb4ecea7e9eeea07a186e5a561b5ecdabb80f06f38fbabb",
+      "bytes": 1735,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-household.js",
+      "passed": true,
+      "sha256": "5dffe343c716cde24fe2c2238a96471453dadf7ee18576015a5d1e4ddb415829",
+      "bytes": 31257,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-household.test.js",
+      "passed": true,
+      "sha256": "4ffe806401a58449e5adce383adc085f6316fd1e5aa3d170fb5e07b332264b6e",
+      "bytes": 11509,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-presence.test.js",
+      "passed": true,
+      "sha256": "b39660b0770730aee024e4159b7b6ee9ce4985b6bcd2691d2392b21d6f7f186b",
+      "bytes": 2421,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-service-ui.js",
+      "passed": true,
+      "sha256": "e03efd78c6286338615bb661d1af7a5e1315759935f06a399f12201010a04e79",
+      "bytes": 3119,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-service.js",
+      "passed": true,
+      "sha256": "b2cc409090a69da99ba6cd9b3e516ccdcfdf08985c0f50e3f69c4e8b1e401d63",
+      "bytes": 10987,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-service.test.js",
+      "passed": true,
+      "sha256": "d55067a3993f113792e3903cec7cc16f9a6ca1990045143d21f2e8f28735fe68",
+      "bytes": 5810,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-visitors.js",
+      "passed": true,
+      "sha256": "9d74f3a5aa63dc2e3717c6147266e92977885300f555fdc2e801b7c39bf25810",
+      "bytes": 6440,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity-visitors.test.js",
+      "passed": true,
+      "sha256": "2d3bfc50d7432c145cb721cff95f8267bf5174bb1482fa4185e93414a351f51a",
+      "bytes": 4677,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity.js",
+      "passed": true,
+      "sha256": "581b68229ab48ac764567a6ee2722c36e2fa109eeb1492f02492c5d2e6547f57",
+      "bytes": 15946,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/charity.test.js",
+      "passed": true,
+      "sha256": "39ed0e0aee724a6d75addf18de36d2627a39b80b74a19ca2e5d314c5c7270fca",
+      "bytes": 6985,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cherished-art.js",
+      "passed": true,
+      "sha256": "b4f3c8f976f26bd3a4f1e5b3c427020babcdcc54f773f1f8c0e93af0f96da961",
+      "bytes": 1449,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cherished-art.test.js",
+      "passed": true,
+      "sha256": "790c6b1de040daf38006d296e9d195c6bcd1f99c6004b314af82c8dd088704ab",
+      "bytes": 2712,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cherished-shop-ui.js",
+      "passed": true,
+      "sha256": "86bc10f786348ee8b53e758dd9ec7b201bbaa2fcf3c743635a8492a2ca538878",
+      "bytes": 10866,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cherished-shop.js",
+      "passed": true,
+      "sha256": "c3051d9e4bdac3dc38d31f8c5247df5d01a54e727777fd011e6f71e67bb622f2",
+      "bytes": 18599,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cherished-shop.test.js",
+      "passed": true,
+      "sha256": "64c9de66c92350dbed5961f5e91bd1b6159bdec3499be3916afc7d0bc0fdf317",
+      "bytes": 9477,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cherished-touch-ui.js",
+      "passed": true,
+      "sha256": "298d6805c71808470baa47e2afaea74aec1e695319d15d0e157a0f8bbe03d687",
+      "bytes": 6316,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cherished-touch.js",
+      "passed": true,
+      "sha256": "893bfa4f8804e43ac809cf42807f25b47292cad862a7d8616fce1b1bbe2e2f9d",
+      "bytes": 15421,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cherished-touch.test.js",
+      "passed": true,
+      "sha256": "749abf3425a1e744e7c466686210c9ba45b425f347b766deaafb8b7bf7f96bb6",
+      "bytes": 9765,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/club-appearance.js",
+      "passed": true,
+      "sha256": "40737d8cb5e891824a7f0e45748c9d1bb1abd09a49a1a28003c3395fc99a297b",
+      "bytes": 8531,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/club-appearance.test.js",
+      "passed": true,
+      "sha256": "ac14affd38d74a1116d0f0f09316f7d9281999f221c472c2be2d790e61cf8d2e",
+      "bytes": 5682,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/conversation-continuity.js",
+      "passed": true,
+      "sha256": "4e2508bc1d5e9490bed97bf7c47df3a413a4ac19cfa4077c1ceeab85e4816070",
+      "bytes": 4698,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/conversation-continuity.test.js",
+      "passed": true,
+      "sha256": "76084a2f6da7ecbc4bfddcce0a5cf143ef20c62918551ae608bbbf9f527ddced",
+      "bytes": 3824,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/conversion-narrative.js",
+      "passed": true,
+      "sha256": "492ffa1d1fd8cf5a37076677621735f5a8f980ee72a8e7f8817316130a403ae8",
+      "bytes": 10016,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cubicle-layout.test.js",
+      "passed": true,
+      "sha256": "bcec781127787f2a3d0cf4a6f47731fd703b340c11f84fc7b57ed8ab5c20f442",
+      "bytes": 2702,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/current-appearance.js",
+      "passed": true,
+      "sha256": "4910237fa1a1a666c37500de6fd73fa9afc0496ef73df2b5abbd8341138ad81e",
+      "bytes": 4127,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/current-appearance.test.js",
+      "passed": true,
+      "sha256": "f74cb5ab9e999a8139718dad7076c0d10303b21e498f69720f7c7ca08f51d23e",
+      "bytes": 11933,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cursed-exposure.js",
+      "passed": true,
+      "sha256": "a7489db4f890cecd79664ccaa67d3f934b742ab5f567c600902dc0f28dd8e39e",
+      "bytes": 1166,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/cursed-household-flow.test.js",
+      "passed": true,
+      "sha256": "63ad07c271db3950edc469de9601e80d1455f4e1b77a41086e6e682e1331c8ab",
+      "bytes": 14736,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/daniel-appearance.js",
+      "passed": true,
+      "sha256": "bd09390b7791138720124425904b7a2a7d111ec2de1a8aea943444088baa7328",
+      "bytes": 6053,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dart-appearance.js",
+      "passed": true,
+      "sha256": "59d6869b615a2d4b203bbb40f62f18ba9e373ef617069df9c4c0436278d6c898",
+      "bytes": 9595,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dart.js",
+      "passed": true,
+      "sha256": "41da2e3606df78840f1422ef661f3b9ac1bac192f2fe2f6e7edb41d7244f487f",
+      "bytes": 14258,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dart.test.js",
+      "passed": true,
+      "sha256": "8d431b41499456a6fe4d2578f4412a507c8ef187da398dd5263e3b78d0d727c6",
+      "bytes": 5903,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dating-readiness.js",
+      "passed": true,
+      "sha256": "63a84ba856b180172407c8c191d93d1b9933900e9795cceff8cb5085301e93ad",
+      "bytes": 8061,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dating-readiness.test.js",
+      "passed": true,
+      "sha256": "7bfc6d9239f858932c018ca964a8fb6f59f52bb488d47dcd0b21a06e064074dc",
+      "bytes": 5711,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/department-ui.js",
+      "passed": true,
+      "sha256": "29fb5ee9291f6bd2c147830fcae08999c9f053b88818b996f83564b7bf3d96dd",
+      "bytes": 10255,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/department.js",
+      "passed": true,
+      "sha256": "b2dd0eb564ea856eea94714c6268213908535f5c3c9420f0cd92eb8a7178e5a6",
+      "bytes": 27407,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/department.test.js",
+      "passed": true,
+      "sha256": "04100f640bf8ee50b272c534d9a5e8c4d0a5c41b74008145c0279c6c0d019d92",
+      "bytes": 14729,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dev-return-human.js",
+      "passed": true,
+      "sha256": "d12e32442fc66556eb3b71b6f7fb5f451e1f7931c0fdc54ea083434aa9074de1",
+      "bytes": 6810,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dev-return-human.test.js",
+      "passed": true,
+      "sha256": "893b418a2ee1ee9c2161e0c829f25ac13423fae429a809d857d7c0f0e689ad45",
+      "bytes": 4424,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dialogue-history-authority.test.js",
+      "passed": true,
+      "sha256": "fe1c4852bc0676bbcd4de2bc55996e826bcae98356c7130dca3bb292d2d7afa0",
+      "bytes": 5301,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dialogue-intents.js",
+      "passed": true,
+      "sha256": "634ce3b2dafe8fbfbd780f02226da5e1e04c942c72e6c66ce35374fd9c1f334f",
+      "bytes": 2458,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dialogue-memory.test.js",
+      "passed": true,
+      "sha256": "a6af065b56e34560781dc44ac292fed3c6ce4498a87ef9cf5bf5225aed039846",
+      "bytes": 6290,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/dialogue-presence.test.js",
+      "passed": true,
+      "sha256": "5743c253d9980707c0edc6a6a4af2c140fd6d1d426e6509d5e876646405a9fa6",
+      "bytes": 564,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/display-stand-adaptive.test.js",
+      "passed": true,
+      "sha256": "8e71a5de47748dc4af5bc0326af7795643a7a910cb3e91487484a14560ba0e22",
+      "bytes": 2926,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/display-stand-technical-referral.test.js",
+      "passed": true,
+      "sha256": "5eee877001d17bf5de426c4b0fea9403a05b5ac2eec9b4b33955ac01dd135f9d",
+      "bytes": 4273,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/easter-egg-ui.js",
+      "passed": true,
+      "sha256": "45ac73271f716b9cd7e70a0dc9f60d7066fb366a18567681eca3b95e69b7d46c",
+      "bytes": 3872,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/easter-egg.js",
+      "passed": true,
+      "sha256": "fa568c12416399bb61e644aa2e486e7992a39f9607bdcf685dffce8adc337f53",
+      "bytes": 7182,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/easter-egg.test.js",
+      "passed": true,
+      "sha256": "c08eaa5a15cc07a6c67a0b1feefe48094271156ea680919fec1148e5e05d0d70",
+      "bytes": 11362,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/enchanted-counter.test.js",
+      "passed": true,
+      "sha256": "4bba534c7196715b046d53e1021d7830d6d1cc72dd3e8790e21eae5a69633130",
+      "bytes": 8277,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/enchanted-effects.js",
+      "passed": true,
+      "sha256": "dae5486a9a3e0587062b718f86143c6969472090301f3a5dd9b06bff1b94a561",
+      "bytes": 6772,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/encounter-arousal.js",
+      "passed": true,
+      "sha256": "2670c0c9cf1e0930cb7fde4c98c79aadaa12afa24a6102dd4d1a2cafd0a6d641",
+      "bytes": 4027,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/encounter-arousal.test.js",
+      "passed": true,
+      "sha256": "b2f699b8ed9fe3e7e3c9f3a5c3bdafd9217745599f9166b8933dd5282cff8a8a",
+      "bytes": 3597,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/encounter-continuity.js",
+      "passed": true,
+      "sha256": "e72b87a2e59c781b8e435fd7b3b1e78bfd5ea6ef94e7572a0eb55cd0f5ef3925",
+      "bytes": 2426,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/encounter-continuity.test.js",
+      "passed": true,
+      "sha256": "52f6b97b56cf5a3a6ba71eb9fbd07b64487d347734155e3bea6e5790ce1b1d4b",
+      "bytes": 7071,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/equipment-regions.js",
+      "passed": true,
+      "sha256": "6c3632bc59c6108226380fb18a95d73b17cdbe5ffc034aeaac53c02ccecd51bb",
+      "bytes": 6878,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/equipment-storage.test.js",
+      "passed": true,
+      "sha256": "082a786e4190ad9e3bc73741b018320abaa2ee2197bdc3f10c7a8c0eb02c4aa1",
+      "bytes": 15584,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/equipment-ui.js",
+      "passed": true,
+      "sha256": "15cb819de4a5f7f3d7c1131b5ba4f0dbcf0e1c4d18d3d99816eed3ad3e5fc89c",
+      "bytes": 9020,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-activities-ui.js",
+      "passed": true,
+      "sha256": "88bf6045b3c21c1f943ff577c93208b1498c16367800baca0326a6d5187981cc",
+      "bytes": 3249,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-activities.js",
+      "passed": true,
+      "sha256": "90a4f066c62c3b29b1500151f3c40cbb4fee2b997f603fca6d4ad35d9871d696",
+      "bytes": 12875,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-agency.test.js",
+      "passed": true,
+      "sha256": "156f58fd78c130347dc5dbd86e50b9f7be6a1131e46b4503d2e814d4407c85ca",
+      "bytes": 14534,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-appearance.js",
+      "passed": true,
+      "sha256": "246ffc6d0f37063932c91ba9f434ff5fdd06208b667a9e1e9beb1937827abf8c",
+      "bytes": 9997,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-appearance.test.js",
+      "passed": true,
+      "sha256": "d6cd3ac7f2230ec382e1ed2a67a90dca06a93017f93d94670d7715ccb2669d14",
+      "bytes": 4154,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-autonomous.js",
+      "passed": true,
+      "sha256": "8ba180e1207543a49570c3e825c89fdb59f3d56d067cc08fc0f28d51ba0f54db",
+      "bytes": 12139,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-autonomous.test.js",
+      "passed": true,
+      "sha256": "ec32e4f5923663fec52edb0a7bae86f2197a0abe5b7d675f0107c2cc6a2ff527",
+      "bytes": 9588,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-daily-office.test.js",
+      "passed": true,
+      "sha256": "30ec979ea6ef20fb352efd1bc301719dbc2bef4f4e51c813d2bfacf2ff005f9d",
+      "bytes": 11001,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-daily.js",
+      "passed": true,
+      "sha256": "b1dfd22c2fc16ff0392d06a78e74c7547bd97e6cc8b618c8746db2f9f651c2ab",
+      "bytes": 17257,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-household-data.js",
+      "passed": true,
+      "sha256": "8f6a48256a8bf1b0420c3dc3bbfa282937228641771807d51b3947874145e83e",
+      "bytes": 20873,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-household.js",
+      "passed": true,
+      "sha256": "22f1c0206bb7d426e6f3c8e0cb157166ac6d66e3d8483e28b172bace8b55c162",
+      "bytes": 25965,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-life-ui.js",
+      "passed": true,
+      "sha256": "3ee2b9b9a0e964c312e803b751c04006d2717b153468d3d52c1d9a52370bda89",
+      "bytes": 17808,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-life.js",
+      "passed": true,
+      "sha256": "c07216402475124a8c75f16c8d2136d24df7f292de203cf826d8c7769731d58a",
+      "bytes": 58046,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-life.test.js",
+      "passed": true,
+      "sha256": "6850a7c0a310c4a49b45d12a2aa4fb9152ad5cfb182ae4861ea099f0aa22c692",
+      "bytes": 18479,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-office-ui.js",
+      "passed": true,
+      "sha256": "50efe0deabd40f10734c0cb811e59d81a4f1ea951c21ff0af4adecb58e742260",
+      "bytes": 6074,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-office.js",
+      "passed": true,
+      "sha256": "e4f79988fcf9cf506edc365d5ac2cfffda8bc3caeb5335693830d7c431d1ca31",
+      "bytes": 15572,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-refinement.test.js",
+      "passed": true,
+      "sha256": "587ef15c70e660cf9562c6464e049236a718827753939b3256a5779d93b33a8c",
+      "bytes": 13649,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-release.test.js",
+      "passed": true,
+      "sha256": "32262a3fc4bdae09b40ae8fe37e9be91567ad6d3001cca3069059a568d7405ce",
+      "bytes": 5361,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-restoration.js",
+      "passed": true,
+      "sha256": "ada97748eda8507311ea05c6058e69a9c6f7a4f860bb4fd048efd5676c777a8a",
+      "bytes": 32082,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-restoration.test.js",
+      "passed": true,
+      "sha256": "ed8a2c008c17c08e0df3fb0d57b5b25f3670fb9e1a26bfef06daecb4ef770d1f",
+      "bytes": 10259,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-shower-products.test.js",
+      "passed": true,
+      "sha256": "f5fa25cd9881ec20c2563f0d1384deff5e9f4a08433c0f750b4665d8ba5e6179",
+      "bytes": 4757,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-ui.js",
+      "passed": true,
+      "sha256": "080abf17c443df8d4f65b81ab23191ae9075b4197e181f01e1f3fc2ad7d6998b",
+      "bytes": 12043,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-wellbeing.test.js",
+      "passed": true,
+      "sha256": "c2b485cd6f0cf3eef5feac085b6b05cf53024c02a6ebcd3b575531d11ceac16a",
+      "bytes": 10815,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/erin-work.js",
+      "passed": true,
+      "sha256": "babc0250d5a69f4b2fd7d712d3dd0cf824bba7393712f6ef5599f43ac15131bb",
+      "bytes": 3976,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/eve-appearance.js",
+      "passed": true,
+      "sha256": "05540460a6b5ee774fd962f4ce4aad62a83f5dba1aa172e3f09d7b5fe8f8c23f",
+      "bytes": 10779,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/eve-appearance.test.js",
+      "passed": true,
+      "sha256": "e6c803b0a68e592e6fd8ec000cfb137bfc89a73954b067289a6453f98d6fb83a",
+      "bytes": 3235,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/eve-distress.test.js",
+      "passed": true,
+      "sha256": "20eaec8c5e946fe7f64176ed8f328517ada8c114bf9c9627a21e9a7617a57962",
+      "bytes": 4188,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/expanded-map.test.js",
+      "passed": true,
+      "sha256": "1eb7aeb6c10554f26a27e636f8fc29491a7fc8049edbe4b1035bf8b7891da270",
+      "bytes": 4355,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/explicit-action-types/fluid-contact.json",
+      "passed": true,
+      "sha256": "f2220f979e9b0ee9c1207c6955845899e1b02ca6997d89e6e22d3dc95c20840e",
+      "bytes": 1742,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/explicit-action-types/index.json",
+      "passed": true,
+      "sha256": "01e532d57dc271a61c38b47bdd1a90d1b31956653560e91c79630e28af8c5ebd",
+      "bytes": 525,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/explicit-action-types/lips/kissing.json",
+      "passed": true,
+      "sha256": "2a1de5cfb94a65f1fd553e62623f548604a1db6ba2316910f26b2bbe1fc70b2b",
+      "bytes": 7276,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/explicit-action-types/neutral-scene-wording.json",
+      "passed": true,
+      "sha256": "545d8b0852f51435ebd1a4415d94f0f7f23f61bade79fb907501830e1aac0ff0",
+      "bytes": 7289,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/feed-position.js",
+      "passed": true,
+      "sha256": "094a2fa1fdb81868b8e4c65edb6f77649706c7011329c0b4777d66e23b2c3e55",
+      "bytes": 983,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/flats-appearance.js",
+      "passed": true,
+      "sha256": "1468431ff83d90a59cb66f440ff756493ef5216ed945a0eb11e01286919207dc",
+      "bytes": 8381,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/flats-appearance.test.js",
+      "passed": true,
+      "sha256": "b95051f54e03d783ebb4a70e0a5d5364950719d21265bcbd7237720085955d54",
+      "bytes": 4566,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/flats-portraits.js",
+      "passed": true,
+      "sha256": "8d352d23086d682436ef0b40e47d8d8e3133dd26a22be6f858cea953a8bdf451",
+      "bytes": 641,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/flats-story.js",
+      "passed": true,
+      "sha256": "c5d71af00da3e00b01550eb0df8c05a7b260e001c968d704991616b10d749b8a",
+      "bytes": 2351,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/fluid-contact-lexicon.js",
+      "passed": true,
+      "sha256": "6ba44d33e6ea89a838325eb94133314e53d7301121696831e8c88006489cf0ca",
+      "bytes": 5505,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/fluid-contact-ui.js",
+      "passed": true,
+      "sha256": "66a900d3c12f0d2bec490d0e96b03349cca65b5e6faa297c97df7b7b8489483c",
+      "bytes": 1146,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/fluid-contact.js",
+      "passed": true,
+      "sha256": "9f8b3261fa0f90987e8e9869fd8f7ac87fb91be3838a1acd5e7bcd32ba34c024",
+      "bytes": 13521,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/fluid-contact.test.js",
+      "passed": true,
+      "sha256": "432ee98b1b5c4db092e2e59fcc97402a6cd2f76bec6f907e727e625121ce5527",
+      "bytes": 10486,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/footwear-senses.js",
+      "passed": true,
+      "sha256": "3d0a346832ec0f23619e2f932a0f0cb3b8d34167fca16a138795d1edf38a496f",
+      "bytes": 6522,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/footwear-senses.test.js",
+      "passed": true,
+      "sha256": "67b71937a93bcfcc7bcce6ae520690f16e5b1f227dcc22fefa679836d90e5683",
+      "bytes": 4121,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-body.js",
+      "passed": true,
+      "sha256": "a08de5223ea8c99707c2865342d3d373bd8709dafa1e80dd1264612191c47e97",
+      "bytes": 10854,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-conversion-outcome.js",
+      "passed": true,
+      "sha256": "3e0a1b3070fd66dfa61dbe9347e98e12eec1af3df2781b603b8948835f3ab7b1",
+      "bytes": 4857,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-conversion-outcome.test.js",
+      "passed": true,
+      "sha256": "bd22eec84d904f8606f978424cc1c2cf4325a21f3b995e6bdb08c6e33468acf5",
+      "bytes": 6423,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-conversion-refund.test.js",
+      "passed": true,
+      "sha256": "973cec154ea6a59be7a62b381164ea45cef1a0debf19a0818e7bd7786a73e7f7",
+      "bytes": 4421,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-design-template.json",
+      "passed": true,
+      "sha256": "0006d25f2d1cc862f953ead3d3f4a1536ac82bce9a5c3993f64a1d8bcfcd5122",
+      "bytes": 1034,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-living-template.json",
+      "passed": true,
+      "sha256": "fb2d6d2e266b9c64394f0a687cc17e388c6831fe5acfe37538e28f0153625f20",
+      "bytes": 635,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-living-world-template.json",
+      "passed": true,
+      "sha256": "8f45af527c3fee9f167e2e8c4e8cc6d4162dbc04f045a88ee8305946d425b127",
+      "bytes": 642,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-living.js",
+      "passed": true,
+      "sha256": "94bb25e69de325fc385c69c26fcd67f6d495ca76a77ac22b1ce20bdd5a074b93",
+      "bytes": 16264,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-minds-ui.js",
+      "passed": true,
+      "sha256": "f9c47f9d7530f71aa9c34e00beecd10b9e3d4586e206495dcabebb1855fd234b",
+      "bytes": 12662,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-minds.js",
+      "passed": true,
+      "sha256": "01a1e3e1c50ed7991596cfdae3df9cd058712997ac1428d80f4b42c0ff4bc4d5",
+      "bytes": 22673,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-minds.test.js",
+      "passed": true,
+      "sha256": "e2069151b4a2de89460cc2738d358f2ed303a5e6f15499f9b32d5cc190aae8a2",
+      "bytes": 20427,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-origins.js",
+      "passed": true,
+      "sha256": "766df135080852003a4e6e3cc247abcd49f39d20a440f6b278d542cecef8161c",
+      "bytes": 3881,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-origins.test.js",
+      "passed": true,
+      "sha256": "004b58aa5b07b32505c24e8b22ba0fc80a3530e97b4a073201cfc9778ce2152c",
+      "bytes": 11304,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-presence.test.js",
+      "passed": true,
+      "sha256": "c945adf9e290a97fd2b6c6dac135bfe3dedc3a02e2a9007ac7a1184bb0ce2f8f",
+      "bytes": 11284,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-reference.test.js",
+      "passed": true,
+      "sha256": "7bfad9afd553e3ee2b0ab6c4cc719fbb7b27a79e9eb012a020ad8dbd35583f8e",
+      "bytes": 7338,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-repository-access.js",
+      "passed": true,
+      "sha256": "e8b41d1aee3023378f7dff060e0ddf82fc9df47e482ac622ee338ee7420460f1",
+      "bytes": 2387,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-repository-access.test.js",
+      "passed": true,
+      "sha256": "497ddbea89cde65ea08730ffc56f747750e76481dbc0bcd17125d9bbc9cf7e50",
+      "bytes": 1926,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-repository-ui.js",
+      "passed": true,
+      "sha256": "e6910a49d9d3cab6c16b1b05d1d7db464e8509bddfd90333e4b9aae186505c34",
+      "bytes": 14123,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-repository.js",
+      "passed": true,
+      "sha256": "3f63af0b63f5b53f3c66cd3bb24adcd32c4d2c55b498a23dc1c9395d19f6ebff",
+      "bytes": 22789,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-repository.test.js",
+      "passed": true,
+      "sha256": "b6038877584dbe7276bc03be80bfdb08205f2d3537bfed8ff628a9aa22e259d4",
+      "bytes": 1974,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-storage.js",
+      "passed": true,
+      "sha256": "142be62c7aec0cb074ad3ec1ae9c297471fe82f6e4489da4f14abec2a9236728",
+      "bytes": 13058,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-tiers-ui.js",
+      "passed": true,
+      "sha256": "c73cac323d73867fa9b4207fb3a9bd381f602c5c1d20c9b00524c41a4056a1b6",
+      "bytes": 3454,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-tiers.js",
+      "passed": true,
+      "sha256": "d59916059181c3fa604837546356213303d553e312bc541054c3561b157ba9cc",
+      "bytes": 12144,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/form-tiers.test.js",
+      "passed": true,
+      "sha256": "8eb431b7b2e8bde8d14d10e6fae23afa55631908dfdf6e19acc28e7686113415",
+      "bytes": 8912,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/gargoyle-physiology.js",
+      "passed": true,
+      "sha256": "18ef3b43e919e38cf6e0e97d9d34812030c31ed53ca4cc2e9a21f49349dd32e0",
+      "bytes": 4195,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/gum-effects.js",
+      "passed": true,
+      "sha256": "7c333ca6ed3747ea364065abd7c8816ad8501fa4d699497b4196791d192a4ec4",
+      "bytes": 4913,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/gum-effects.test.js",
+      "passed": true,
+      "sha256": "3a46ebb7c083cb8439147ca7e189035ba6d766e22bb39a0f29e53583aaa9e5bc",
+      "bytes": 3503,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/hangry-fangs.js",
+      "passed": true,
+      "sha256": "f1a67d965b35f554dfcd7ca379c90c652f81d3d7284eaa8f53b59821ede08835",
+      "bytes": 7574,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/hangry-fangs.test.js",
+      "passed": true,
+      "sha256": "bddb3dc1716de40518aa8c841961477f6a21a10cbd28a3465ab42327d5d5a955",
+      "bytes": 7275,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/heard-accounts.js",
+      "passed": true,
+      "sha256": "d826df373159ab7517c352579645944e2ee8c2615937450f2538ac2385554091",
+      "bytes": 2779,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/heard-accounts.test.js",
+      "passed": true,
+      "sha256": "3e68c9063f709c9fd3cd19fa6482783291da7500f5aad7a34bb654b07bbeac55",
+      "bytes": 4258,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/high-influence.test.js",
+      "passed": true,
+      "sha256": "b6b06e35db29afa40e6677b4bece881690707311fc0b1fb24c44ea89e5eaa94c",
+      "bytes": 7912,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/household-ambience.js",
+      "passed": true,
+      "sha256": "f89057b3c20c2ef411b1f83d367a7b4d1f9493e7a58f722edd8b01950dc33c65",
+      "bytes": 2020,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/household-prices.js",
+      "passed": true,
+      "sha256": "2ce8cfd4e2d8c9f55aba113fbcd082bbb0bd55a7cc435ddf35b88fdacb2d7369",
+      "bytes": 1326,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/household-prices.test.js",
+      "passed": true,
+      "sha256": "c973879e446b2cdcddf0b88d9c2a495a1b6a13129d2eb6e297fff9cf7e38a05e",
+      "bytes": 4240,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/hub-art.js",
+      "passed": true,
+      "sha256": "e4738dbc047117a1441cb5dfbed0b1b489d8213439fa1dbd936fbcb4a562141e",
+      "bytes": 1168,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/hub-world.js",
+      "passed": true,
+      "sha256": "9904d69016b7e4fc932c369f6a180de116a00bfa7db9efe5bd60055fd646be88",
+      "bytes": 17867,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/hub-world.test.js",
+      "passed": true,
+      "sha256": "5d870a3252bb3d54e5a1908462f49009d1bd26a7caa0b7f2c0ce21e7ddc2cc2a",
+      "bytes": 6452,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/index.html",
+      "passed": true,
+      "sha256": "a262a43442601f43d9d65cff82c4d38e87aee6b5131892e0c4035db554bba7a7",
+      "bytes": 189483,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/interaction-state.js",
+      "passed": true,
+      "sha256": "c0e961ceb0b40453a989f3be5ef2d645718e22562f39518b4b3b782fe03da6bd",
+      "bytes": 1901,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/interaction-state.test.js",
+      "passed": true,
+      "sha256": "ae396d13886c130dfed21e9bdd9f001ec39dc38a104d2586fcde39190600e821",
+      "bytes": 2918,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/internal-mastery.js",
+      "passed": true,
+      "sha256": "6121aa5b59fd56a3831c2a09de88e6ed7515c7aa84f536512e0749b30da601c3",
+      "bytes": 10844,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/intimacy.js",
+      "passed": true,
+      "sha256": "2d0dca19e2de4daf8c7ee1e1d4dc299234f469053eb23271f6616f7c83bc1ee7",
+      "bytes": 2207,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/intimate-encounter-ui.js",
+      "passed": true,
+      "sha256": "029883ec65250f247015d4c9ea9abddd944555e9f7179a490e85e1daf1ad6f46",
+      "bytes": 694,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/intimate-encounter.js",
+      "passed": true,
+      "sha256": "a7dcbb259d2a656f5ab9e280268b924aab65d421d29eca94697a4f19455b9a6c",
+      "bytes": 7720,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/intimate-encounter.test.js",
+      "passed": true,
+      "sha256": "4c7c5e589b23dc44acaa16b9252e69eae65d5059006f5885bbf0536f3a1fe486",
+      "bytes": 4442,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/intro-target-appearance.test.js",
+      "passed": true,
+      "sha256": "7ab607615774c1fdefeb5f3b2dc48ccb45f6fe3162752533928d6bbc207ef6d7",
+      "bytes": 6675,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/kibbles-appearance.js",
+      "passed": true,
+      "sha256": "29717604014998ee021172bc5a3f4d0b4b9f32fdcf1d88487ad517bcbe784287",
+      "bytes": 29843,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/kibbles-appearance.test.js",
+      "passed": true,
+      "sha256": "1da70f09f4ecbd77b2a5aa391280c79b6aba208f53ff8a36996e0562824a06cc",
+      "bytes": 4171,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/kibbles-behavior.js",
+      "passed": true,
+      "sha256": "657a0dd819d75985f8341e4e562b766f400ba5cab0122b9e3f6051122a45477f",
+      "bytes": 17223,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/kibbles-state-flow.test.js",
+      "passed": true,
+      "sha256": "b020139654e89af3c8e92f800506143b918055719cdfc4c3df7ef992b254b866",
+      "bytes": 6933,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/kissing-types.js",
+      "passed": true,
+      "sha256": "87334be90831f648468875bfd6cd264176c35cce28c7d59328e1285ed5a4cb79",
+      "bytes": 5682,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/kissing-ui.js",
+      "passed": true,
+      "sha256": "7501b984051c93911611766c4376ac75c3465463e23bbd7cd2633a1d45fedd40",
+      "bytes": 1273,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/kissing.js",
+      "passed": true,
+      "sha256": "563d18f55e3178739bbd9fb4e97435e20292ddc1f3731ec2c9e6eb9886d09ad9",
+      "bytes": 7997,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/kissing.test.js",
+      "passed": true,
+      "sha256": "41e607661d2021cbe1037dc896792926a04c0d5ab85bd8037a8d78b045b17791",
+      "bytes": 5735,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/language-actions-ui.js",
+      "passed": true,
+      "sha256": "2d99fefa77bbf040dd46d2858b4b098b21ecc404219fd5c7b8f5e1e9b32e6de9",
+      "bytes": 15260,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/language-actions.js",
+      "passed": true,
+      "sha256": "19d4baf35fa4b116515f56b19ff041b1ca73b003dae4923ca18f2f1e3a231947",
+      "bytes": 2426,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/language-actions.test.js",
+      "passed": true,
+      "sha256": "fee4b09ab509add74ada67d47adbc52680c9d29ea9991fa4ed7ff7a20b0c0018",
+      "bytes": 5344,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-appearance.js",
+      "passed": true,
+      "sha256": "7e0f9f26f1fbce2aac603341a18514191a71d57e74978091370dae785dfdb6f2",
+      "bytes": 8134,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-capabilities.js",
+      "passed": true,
+      "sha256": "d36f76954d155dbb25b88c30892c7d20235e4f3c30aa4458ef51df869b81d9b0",
+      "bytes": 1094,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-capabilities.test.js",
+      "passed": true,
+      "sha256": "d940c8a84b140cf6600d2ba284b57ee646f113d9dcb1dc6d952eaf3e9cac04ae",
+      "bytes": 3159,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-expression.js",
+      "passed": true,
+      "sha256": "7b331dac2c96ce67257c4f3c607977e727f49a6613852923e147448e0320451b",
+      "bytes": 3870,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-expression.test.js",
+      "passed": true,
+      "sha256": "8038f807bcd738040b5d418b0aa4aaab76a145ab99a0cab643714131eda56722",
+      "bytes": 5894,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-final-ui.js",
+      "passed": true,
+      "sha256": "d14fc42732dab1be898d634ef1658f79802d8a9c08289639abe39bd67954698b",
+      "bytes": 5001,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-final.test.js",
+      "passed": true,
+      "sha256": "d48c2c483780832210fc3f56c2015c8b6d10ff52834669817a42b293a1757c68",
+      "bytes": 4880,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-immersion.js",
+      "passed": true,
+      "sha256": "6b9d5b9e463511cff30b2d8fd7f82211b81b760e48fef93b85e4830b7879cd51",
+      "bytes": 12551,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-immersion.test.js",
+      "passed": true,
+      "sha256": "8d4d320f4d3c312427165fc9d57c2b0b8df311dd58e526b1bdaea1205bdc90a0",
+      "bytes": 7738,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-permanent.js",
+      "passed": true,
+      "sha256": "d0cb3ac88e4a9e8f1aa7d866302f113fef6b5233f6f39aaa8905bcfe9f1bc3c9",
+      "bytes": 6756,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-permanent.test.js",
+      "passed": true,
+      "sha256": "87ae8d84ce999b7b1fe12d56f31fbd1b10328e57f0c387e03e0ac82a7470edd7",
+      "bytes": 6881,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-persona.js",
+      "passed": true,
+      "sha256": "e618c7014b49f061a1b1b25f6a7c979097122bcec575747b23b7381c4ec45c8b",
+      "bytes": 8730,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-persona.test.js",
+      "passed": true,
+      "sha256": "7f94308eb113f908abf3c1c6eb2de12de2100ee1536bf6e4d904481cce705870",
+      "bytes": 6196,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/layla-quiet.test.js",
+      "passed": true,
+      "sha256": "0d6baf60f288b63741bfb61e7513f5831a22db643b2ee62cbeecfb1bb33070b8",
+      "bytes": 7106,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-appearance.js",
+      "passed": true,
+      "sha256": "e4c2b0a26be7710b07f06f293781ffa5492be20b46771675b1842c07706eb1a4",
+      "bytes": 6425,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-appearance.test.js",
+      "passed": true,
+      "sha256": "80cbfbfc9a92c2f18c4e731c948b25cfee0d3eae9eff51204e9debef46b7b586",
+      "bytes": 5570,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-belongings.js",
+      "passed": true,
+      "sha256": "62ce7645ad57238c305e03a9ca3ff18dd3c55549c20bb2b0da7aac242db98c93",
+      "bytes": 9619,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-belongings.test.js",
+      "passed": true,
+      "sha256": "e790f7de768ff2f88535fa5bfc7fb1a6be3f84113639dec8dc1487b6c0f7afaf",
+      "bytes": 1642,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-breaks.js",
+      "passed": true,
+      "sha256": "4703ef2953a3629bf5b3fac120ec6326146d8cf53b932d2e2a4c22fbae8074a4",
+      "bytes": 15842,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-breaks.test.js",
+      "passed": true,
+      "sha256": "17c5b4abf2ed2dd062842b5264459bf733eb1b5e6e20d341f391c7378eb6ba48",
+      "bytes": 3346,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-care.test.js",
+      "passed": true,
+      "sha256": "feb8a1e63ee73c7781da8966fd2fa8da826cb10531162b1fad2d2ff38e12e5c1",
+      "bytes": 3210,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-character.test.js",
+      "passed": true,
+      "sha256": "2d3ca4e97e96927a5daf2e1a30cfe4d9ab91b80177f89cf3b5a5657435cc8665",
+      "bytes": 4854,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-defense.test.js",
+      "passed": true,
+      "sha256": "134a194b3a3dc1929c664f84014f50bcacaeb3f844d6b22e1abc8844a54c6db1",
+      "bytes": 2562,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-physiology.test.js",
+      "passed": true,
+      "sha256": "3910a75dacb9958b58c375457ae7d3d0eb2ad8e7c2626ae40d6d980cc3164885",
+      "bytes": 8055,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-routine.js",
+      "passed": true,
+      "sha256": "83dde89457d4ac3929bb403ca4c2603ab43d4b5504baf5d89062b72952b33089",
+      "bytes": 4070,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-routine.test.js",
+      "passed": true,
+      "sha256": "1b31ae40226bd7eec90f8f471e182f124b09417609a2ff047e1ee2c0ff6bdf70",
+      "bytes": 2542,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-social.js",
+      "passed": true,
+      "sha256": "2b159bdf55dd56e89d28ea988d13c456e2de5e3563c2914d99d7b35a885a9849",
+      "bytes": 10362,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lee-social.test.js",
+      "passed": true,
+      "sha256": "e7258ce2a4702bf270b445cedf30d8a77c866c51f91a0087314f57b29eaf8aa8",
+      "bytes": 9422,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/legacy-0884-data.js",
+      "passed": true,
+      "sha256": "158eceb08f30fc1aa567e56cf7d7e71f602fd2ff1c2f4f7f6512fa6ffcacc0a3",
+      "bytes": 19012,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/legacy-autonomy.js",
+      "passed": true,
+      "sha256": "808f0536f7f09f6c4e645b6e09c391dd39eff8bd3e3d5d8b74a4eb6b3b17d34d",
+      "bytes": 7583,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lip-cosmetics-ui.js",
+      "passed": true,
+      "sha256": "974d78263c3b946bfe87b9dcc76f056e1ad4f5aab2970717a6d40db411912b3d",
+      "bytes": 1458,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lip-cosmetics.js",
+      "passed": true,
+      "sha256": "ad86345e024352c2c1665153164bfd4e679d6afc6fdad8237775653ff8734c9c",
+      "bytes": 6074,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lip-cosmetics.test.js",
+      "passed": true,
+      "sha256": "dd8f970106b4653e6311f700f47fd9139470e12c8b72273e3524ae69178ef6eb",
+      "bytes": 5066,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/live-time-ui.js",
+      "passed": true,
+      "sha256": "8b2277a7b2327cbeb200e7d0b1157c86fa34512bb230102bedd630ba7c6b943c",
+      "bytes": 2821,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/live-time.js",
+      "passed": true,
+      "sha256": "4b1305726841b6c06b7fcf398307bd47d2b4ef053616325812575444e6756258",
+      "bytes": 947,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/live-time.test.js",
+      "passed": true,
+      "sha256": "140e694838212e0a9da5354596e35a33d4dfeca13d5af11097884b6cce4f1ef0",
+      "bytes": 5014,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/location-and-resolve-ack.test.js",
+      "passed": true,
+      "sha256": "230fa8771e4495827bc08fe0d712b514b7cb0913582708b1cd972e9be2d89d7d",
+      "bytes": 5119,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/location-context.js",
+      "passed": true,
+      "sha256": "fdf7a30071646a88c801594fe33fe0dcc9d7f9ad98acf65f2405fb6501cab8d9",
+      "bytes": 2652,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/location-details-ui.js",
+      "passed": true,
+      "sha256": "65d6b327dd0cc485997ea5e99b76b05686fd4bc40bf2b2a5c47def393a2e7e41",
+      "bytes": 4045,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/location-details.css",
+      "passed": true,
+      "sha256": "88358bc8d84d41781a1aede842cc45985d0bda7cee20a2a95b8c49994c718f11",
+      "bytes": 929,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/location-details.js",
+      "passed": true,
+      "sha256": "73aade8d3068e78ca6c95381990f4adc60dfd909311ba96652af47b9f0f43b9e",
+      "bytes": 42235,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/location-details.test.js",
+      "passed": true,
+      "sha256": "4f83535a1f5087c8a210ffce026ae2101023b4570ac9fb542c41b676f287ac2a",
+      "bytes": 7168,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/lunch-migration.test.js",
+      "passed": true,
+      "sha256": "bd28c59ce0f1610b5d9bfb7b9da0af5e6855a996fba23ba124d3b5a84b39dfeb",
+      "bytes": 1400,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/marketing-ui.js",
+      "passed": true,
+      "sha256": "f0075d6f96e1ddfebeb58c1c86acda0f3a530f712c9a2fd3c7b6ebb4c9502ed1",
+      "bytes": 9130,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/marketing.js",
+      "passed": true,
+      "sha256": "631a4987a4297c00cbf47e7123d1130e0c28528b4cf3f0e0e89d1fee806e835e",
+      "bytes": 27033,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/marketing.test.js",
+      "passed": true,
+      "sha256": "39e7caef5b1091bcf868ca99d8750343491ad5e72fce35f31cfa7d75ad44b555",
+      "bytes": 15033,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/markus-bloodlust.test.js",
+      "passed": true,
+      "sha256": "a08f5976e67b5cd1ed96f2c701dad651b756ddd359623ee223b8195b67e3d9a4",
+      "bytes": 2038,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/markus-character.test.js",
+      "passed": true,
+      "sha256": "cb6508e2cb4e11ea8984087b4d802015ad0613e536ff8fcca0a2a3b8c59efe58",
+      "bytes": 4577,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/markus-feral.test.js",
+      "passed": true,
+      "sha256": "b4bf633e0a44cc801da4d9da58be9b40b30d722ca408d6aca9d14b1194576620",
+      "bytes": 3627,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/markus-resistance.test.js",
+      "passed": true,
+      "sha256": "fa7002377d6f19252b90d6752c9891fcd9e2a6c9660187234f6e86e30d582c57",
+      "bytes": 2287,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/markus-ui.js",
+      "passed": true,
+      "sha256": "ce8826710bba1ecb531e708ce77c08d3bf29068c6656e77c7d36418f1ca0c268",
+      "bytes": 3231,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/markus.js",
+      "passed": true,
+      "sha256": "67a973d634480750d37e78dc6417f15bc6a0208bb9e510ebf237a44e75f5b1bf",
+      "bytes": 13117,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/markus.test.js",
+      "passed": true,
+      "sha256": "e472ca8b588635c59d73fd4e99bfd596d21549a32127260e348f43d73058f4dc",
+      "bytes": 9434,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/menu-dialogue.test.js",
+      "passed": true,
+      "sha256": "7c5a35719f6b022109b8f127710276e37f1dd1d4c20cdb1b4cc7fbad0df0be31",
+      "bytes": 2952,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/mystery-box.test.js",
+      "passed": true,
+      "sha256": "58cb465690002fba9379418e6fc80718bf57bd71251330d964fe03d6ff881e61",
+      "bytes": 5093,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-activities.js",
+      "passed": true,
+      "sha256": "ebfcb6b9a19593fd0004d424045b0dc44f2df7e084662f4396200df4b7be89c6",
+      "bytes": 5113,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-appearance.js",
+      "passed": true,
+      "sha256": "762aac1b9a48ab959f629ada4a52434b379131ae584ff2b26b2e1892f6d7dd2b",
+      "bytes": 5845,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-conversation-continuity.test.js",
+      "passed": true,
+      "sha256": "7be38ee9c7bf88687fbbe76b417005237d0e1d70649e072e32695b542d90d9f4",
+      "bytes": 3679,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-daily.js",
+      "passed": true,
+      "sha256": "698e6b931afaa4ca51e081904b302785d7d04851290c308d47b9a171401f4723",
+      "bytes": 16997,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-daily.test.js",
+      "passed": true,
+      "sha256": "f6e97a914c9d22b9f66fc866090134e0bc0d59cfa5d3f401f2a149f4117a6176",
+      "bytes": 3184,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-doorstep.test.js",
+      "passed": true,
+      "sha256": "5a44f7716a596c2f952463f4a64e0fa43253ac048adb2af576cb1a2025f32447",
+      "bytes": 2736,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-guests.js",
+      "passed": true,
+      "sha256": "a5f740d274c123a67fd5f4f4780487bf9e3cca5d6aab3076e6474cd2ed83b335",
+      "bytes": 14040,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-home-data.js",
+      "passed": true,
+      "sha256": "e00bd1c87783882b633d5b2ad937ec22cb214f3de6667d7a454d64badd79b79b",
+      "bytes": 12383,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-home-ui.js",
+      "passed": true,
+      "sha256": "6e846a2ca7a631e3fba6b34379fb1d5904bea399aa61258bd96c56677af3a653",
+      "bytes": 19930,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-household.js",
+      "passed": true,
+      "sha256": "b84f28a5d408303760fa067e2c004aa571bfb88d1d908507db6650eb39112414",
+      "bytes": 20161,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-household.test.js",
+      "passed": true,
+      "sha256": "d0cd95449f40680de017d92ce2d22644a3375fbd8a62b9b40980a88f118cdd81",
+      "bytes": 5739,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/nadia-integration.test.js",
+      "passed": true,
+      "sha256": "d4822d68aa4a847ab3c3d2c5a9a2f24336258c4480642104a219dd84ea91ccce",
+      "bytes": 9433,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/narration-grounding.js",
+      "passed": true,
+      "sha256": "49992299fbb4b902330a46637cd6260896ae7a15c3095f170a7bac95753dc11b",
+      "bytes": 78676,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/narration-grounding.test.js",
+      "passed": true,
+      "sha256": "d0844cf425e0d6c59d4db25c9e798ddacd79598c8ca01fda33ecb7b1db70bfae",
+      "bytes": 55249,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/navigation-runtime.js",
+      "passed": true,
+      "sha256": "4984cdb14e4f51ff72100973712e95f503558af669157cf2a665d2cdd5b307b5",
+      "bytes": 2617,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/navigation-ui.js",
+      "passed": true,
+      "sha256": "e99dea6a1824c757a0dbf715d6f6c36e2128528bbc642a8cb7c98610810595c0",
+      "bytes": 10990,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/navigation-v1.0.66.css",
+      "passed": true,
+      "sha256": "c3bb880330a2dcb735f08ea4f7e4b6ec779dd9692221101e4e3b9d2221a05edb",
+      "bytes": 10139,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/navigation.js",
+      "passed": true,
+      "sha256": "813f0be2fc09ddcf350a130bcb637e61f50fbdd313031c40bc1cf785da879208",
+      "bytes": 17360,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/navigation.test.js",
+      "passed": true,
+      "sha256": "ffa469cf1f03eda847daeea5eb5351d0ce80fa38dea2b6c0c276e6242e5c3f4a",
+      "bytes": 14580,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/needs-consequences.js",
+      "passed": true,
+      "sha256": "4d286013f748e6923fd7ce8ca7c49d5ce88789d94e9abe4b9c7e2a8582d81a26",
+      "bytes": 7801,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/needs-consequences.test.js",
+      "passed": true,
+      "sha256": "f4f90f5470825414fe495d2ece02d0b29fb14760e0076025225bf51ef70759ea",
+      "bytes": 9661,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-actions-ui.js",
+      "passed": true,
+      "sha256": "2a35795ce4249637807224b283fad0cfe0105c140b738491b932b47818ed0e3e",
+      "bytes": 6548,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-actions.js",
+      "passed": true,
+      "sha256": "a974be7cae657e6eeae3797a8887c7b1620e5b5d0b1485f19e3d8c143fd0f421",
+      "bytes": 36087,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-actions.test.js",
+      "passed": true,
+      "sha256": "d4506af41e862a768b98cf7639949cc876ce1aab77136c986aef8bc748e10156",
+      "bytes": 23766,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-followup.test.js",
+      "passed": true,
+      "sha256": "cc54c63206cc4eae485bcaa5f0a44f9edc5a40c5b8aa08ef12751dd5333f5563",
+      "bytes": 7758,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-needs.js",
+      "passed": true,
+      "sha256": "5acf07fbc8009ccd8f6bb45cebff551272f60495241422d059bfb083dd5e62e4",
+      "bytes": 983,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-social-response.test.js",
+      "passed": true,
+      "sha256": "2943409242f474286f317c82ca04ecef95264dc7c80df21d97797dfb2e39b529",
+      "bytes": 4371,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-social-routines.js",
+      "passed": true,
+      "sha256": "73fe4c23303c3875a72450c7fd4f09dd092ea2350267d503b22b8dfedd498639",
+      "bytes": 11432,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-social-routines.test.js",
+      "passed": true,
+      "sha256": "76d1a3a003437e3f6b57aaaf55bcf66492191a857da57ce8b97c5a8831d34440",
+      "bytes": 7602,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-travel.js",
+      "passed": true,
+      "sha256": "e46079e5837fca0674ec43b866337f01a861f8464ca6804caaa5ec648ac843af",
+      "bytes": 2300,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/npc-travel.test.js",
+      "passed": true,
+      "sha256": "7f231404967bfcd2cf943fdb64e65f0fae0e4d7f5a17ed2021134e464b7e561e",
+      "bytes": 1189,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/office-batch-work.test.js",
+      "passed": true,
+      "sha256": "820ae9287ab9bbc6d8e224bbc61d1f3f16d0b56e962a04ab35bac7aa0a5d5163",
+      "bytes": 11125,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/office-floor-ui.js",
+      "passed": true,
+      "sha256": "7ccec10afb7150ff0a4106fc04ec7e46fa25757ac6c9308eb309e8ef16bbffdc",
+      "bytes": 6405,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/office-floor.js",
+      "passed": true,
+      "sha256": "a50296a2617ee0fc41ab5bfc184df8bc9b8b59063e2d58bb7f3e49ed45659faf",
+      "bytes": 32763,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/office-floor.test.js",
+      "passed": true,
+      "sha256": "82f6beae32c4217ebb16daefaa9eae5ffb01375af7e82b5c68798bbe471dfd1e",
+      "bytes": 13517,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/office-layers.test.js",
+      "passed": true,
+      "sha256": "71643bbfb2f7e3d7540ba74757d6560aaaccb36b3fa9841dca66001362e5b4c4",
+      "bytes": 4308,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/office-workflow.test.js",
+      "passed": true,
+      "sha256": "f4f583f4b8c31298ed85f08e6f93880d3bbf2b7eb864a553f7cf8a4eac6d3523",
+      "bytes": 11029,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/owner-corrections.test.js",
+      "passed": true,
+      "sha256": "ec7da7b966912e88cf3a97934ad2eac3f5622b1cdffc969f2f50540dc3896ee3",
+      "bytes": 5730,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/owner-income.js",
+      "passed": true,
+      "sha256": "677843fa8e23651e6292e4f613427a2550f08a4278c91af5f9407ed8b153f20b",
+      "bytes": 814,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/personal-mail-ui.js",
+      "passed": true,
+      "sha256": "19b4a981cfe9cb47a2a53b849d786545e03c27ecad775a791dc791cac5d5b061",
+      "bytes": 2463,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/personal-mail.js",
+      "passed": true,
+      "sha256": "465edd69c9beabe0aebdddf5001e653ef02ea83501c87250786638e579f868b5",
+      "bytes": 4203,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/perspiration.js",
+      "passed": true,
+      "sha256": "1f96a4ada9cd2007b81aa3f3ad72c507e5fd52f17585342d61c7da9893ee4ef2",
+      "bytes": 11745,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/perspiration.test.js",
+      "passed": true,
+      "sha256": "baaf72a61027a7afc0de0dca720c1741fb8cd829bee97bd247f5969b4196540c",
+      "bytes": 8910,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/player-clothing.js",
+      "passed": true,
+      "sha256": "a5068f2e0694cc366ced084ca8ec99f27521272529feae152fcf0c5bea617c27",
+      "bytes": 7631,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/player-feed.js",
+      "passed": true,
+      "sha256": "4bb2ec1a4ed105effe3b9237d7b712a5f29c5877291ed2746846f81599fb418c",
+      "bytes": 2470,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/player-guide-ui.js",
+      "passed": true,
+      "sha256": "dc93d81a7e06fad4bd254b16c90031af62cc3cf968412012f81f5f842c59dadd",
+      "bytes": 9581,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/player-guide.js",
+      "passed": true,
+      "sha256": "7215822ede0a1fd89b39b3c0faeb63f5e247d5e82faeae909611518831a0700c",
+      "bytes": 26979,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/player-guide.test.js",
+      "passed": true,
+      "sha256": "8dcfe196420ab401b918d6b903adc63d6db188e952c19aa998c082019dd2224b",
+      "bytes": 7202,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/preeti-appearance.js",
+      "passed": true,
+      "sha256": "64bded6dc60c096bfa5157f3fd21b904c8b5d9dde7c49e7b08d3853d932ad06f",
+      "bytes": 10656,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/preeti-appearance.test.js",
+      "passed": true,
+      "sha256": "3b12422917273e13f152406850de63324fba34b2f233484fdcfd0e8c4fc30cfe",
+      "bytes": 5541,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/pri-appearance.js",
+      "passed": true,
+      "sha256": "d694c1315deec3b305bd2525ce09ff43d6b8103cb7358c010bc74dcb11d64f2f",
+      "bytes": 10636,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/pri-appearance.test.js",
+      "passed": true,
+      "sha256": "41a2a7860c91a5aa46eca50abd0504d01e396bdc7553b52b487075e817da219b",
+      "bytes": 5708,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/private-encounter-ui.js",
+      "passed": true,
+      "sha256": "7e2da178bebfe42ebfce51f554eaaa97be56f37e985984dc60435283bce4cabd",
+      "bytes": 1705,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/private-encounter.js",
+      "passed": true,
+      "sha256": "3b43b42797e0c2944e81b87ee7e2e89444c664ccce3e48ed9308c2f67b9e25d0",
+      "bytes": 9928,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/private-encounter.test.js",
+      "passed": true,
+      "sha256": "784e0686bc88363fe98f425e796e08499d4e976d930a47bf3ea124a7b66cbd1f",
+      "bytes": 6197,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-appearance.js",
+      "passed": true,
+      "sha256": "0b7df75e9f6649b53dafc7e7ab70d423b0d98b820d4ce4546b34636335bb89c0",
+      "bytes": 5981,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-cat-collar-timing.test.js",
+      "passed": true,
+      "sha256": "5b4d0c930ac2a63055185b56be2d793b3d29959867cc6d071601c489b245ab68",
+      "bytes": 5513,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-cat-recognition.test.js",
+      "passed": true,
+      "sha256": "d2ecc349a6e6c942c742026869468a330040e45940576e4285f534e9ee24c668",
+      "bytes": 11245,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-cat-ui.js",
+      "passed": true,
+      "sha256": "c2caa76d4a5b3ef5a822adfc797428df2110c902306014517bfdc7d9bfd681ac",
+      "bytes": 14981,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-cat.js",
+      "passed": true,
+      "sha256": "66c15df75d672d65a9091b9b55f269743338e9d295d402a9ece16b1b23489a92",
+      "bytes": 49716,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-cat.test.js",
+      "passed": true,
+      "sha256": "d217c2d8964df254f9ae561d3d4234c23aaa2b4142235e1f8b489a3dda5716ed",
+      "bytes": 15330,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-daily-ui.js",
+      "passed": true,
+      "sha256": "06163c30bb870abe58f427851ce5b869a2eb7783f7281efc4e9b78834f63dcfc",
+      "bytes": 1916,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-daily.js",
+      "passed": true,
+      "sha256": "ee0d99b98bf39a751bc1093e44ceb4bb2a9ebe6bc8c1f5833077f813d658d3fc",
+      "bytes": 21476,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-daily.test.js",
+      "passed": true,
+      "sha256": "02abc40db5776b4f3063e20905482ce599009c7c671a1b33bfc2707768b6acd1",
+      "bytes": 8602,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-flats-ui.js",
+      "passed": true,
+      "sha256": "0327f30033a1ae4dbaf48e799169291e7accecdc4ff4e54e3f99328d510dfe7b",
+      "bytes": 11208,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-flats.js",
+      "passed": true,
+      "sha256": "4b0167682256728178b72dd49b025047694824fe85b297abbd1a8d10876b0b9f",
+      "bytes": 19089,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-flats.test.js",
+      "passed": true,
+      "sha256": "1810be7c539db773875229b1dedbf6f51e728356db6a1f7c08bd42d7fd23c779",
+      "bytes": 17911,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-home-navigation.js",
+      "passed": true,
+      "sha256": "045e18852e40468b612a0d2b00f80cb8c35059ddb56e5b0494ba41f2db976c60",
+      "bytes": 8020,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-home-navigation.test.js",
+      "passed": true,
+      "sha256": "627db9cf68521db1c8f622ff394f95b64f9dd3360c0f1eb17f0a8fec4e28ffcd",
+      "bytes": 3776,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-home.js",
+      "passed": true,
+      "sha256": "bfd6998d759d7d2ad35214e83eb0403fa4878c9f79d0a12797ff6a078607d0af",
+      "bytes": 8090,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-household-ui.js",
+      "passed": true,
+      "sha256": "476f2be77fa901bf3741baf5f96d9d09e6dec3456757812988a079bdc1f7f9ac",
+      "bytes": 7047,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-household.js",
+      "passed": true,
+      "sha256": "fb70b2405170b40b4a4c2b2eb1c2d9478bd7edcd8f622ac8587770a357be8bda",
+      "bytes": 17792,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-household.test.js",
+      "passed": true,
+      "sha256": "1b075ad02d1f0a543a5e2a71689abd3ed4dabc33a9243603191d8e8103045e0a",
+      "bytes": 9952,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-media.test.js",
+      "passed": true,
+      "sha256": "0f0c291693fb2106816fe2ce5f900bd8bd4fd538872333846223a08ecb3d6233",
+      "bytes": 3425,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-ui.js",
+      "passed": true,
+      "sha256": "b0afa96f942b753b95ae6976ebc590c8e7764df27d6316418cf2721e11a78702",
+      "bytes": 5587,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-visits.test.js",
+      "passed": true,
+      "sha256": "d50c4b8600a3fdcc70fb391c7f7cacb0aca6d8a5b922febc7df449ca36337deb",
+      "bytes": 3385,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya-window-navigation.test.js",
+      "passed": true,
+      "sha256": "fcf5b59489c49226755be6b62243aadf27c5e7798b6e459cd913924e458cd1eb",
+      "bytes": 3289,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya.js",
+      "passed": true,
+      "sha256": "ac640e093814dac2f055c54f646239e287655818eeb00c0ee096e2b38a7aab86",
+      "bytes": 30731,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/priya.test.js",
+      "passed": true,
+      "sha256": "8625b207260d29102e2fc533d3ed42ea58c5e67b41e193282f8ecfc1f67d55f7",
+      "bytes": 11937,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/reading-library.js",
+      "passed": true,
+      "sha256": "10cc2ae1435c251ccb95f0b313fa78d64cbce8449c363c557dbcd1b68d0b656a",
+      "bytes": 2728,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/relationship-interactions-ui.js",
+      "passed": true,
+      "sha256": "1d8f7ee5aed0a4f1de17f0be75ecc3e7053d5de1fe8711fcdc077ccb8afc4ae6",
+      "bytes": 4003,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/relationship-interactions.js",
+      "passed": true,
+      "sha256": "74e7be8784ab5d967ffc316fc88ffd738750b83ed2cf60bb9ba2c43aaeb416b9",
+      "bytes": 15691,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/relationship-interactions.test.js",
+      "passed": true,
+      "sha256": "9e210ba85d8b402158363aef90e0e9d579abc23d8bdf087066fe3bb6599112dd",
+      "bytes": 13509,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/relationship-ui.js",
+      "passed": true,
+      "sha256": "2d4a1273a1defa7e34d810dae191ecf6ab61a87d54c01cda5188d90cd82e60dd",
+      "bytes": 2453,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/relationships.js",
+      "passed": true,
+      "sha256": "a3c9c2be6976ea2b049b70b39c32426469b9fb434c07abbbed785f9e0979bbdc",
+      "bytes": 16265,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/relationships.test.js",
+      "passed": true,
+      "sha256": "3da42acec21f02e4688cd8e9e577c363c38e4061bc7344e1f91cbb81c97c2b54",
+      "bytes": 12246,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/release-regressions.test.js",
+      "passed": true,
+      "sha256": "36445cd734f727c9feb02bf2b8b9c5428a142a90527e7ea81b913609e2a73c2d",
+      "bytes": 3580,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-arcade-ui.js",
+      "passed": true,
+      "sha256": "ced181527cd5b1736dcee8ce77f32e032629cd0e3e57fceea8e6ecf29f65e8aa",
+      "bytes": 4337,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-arcade.js",
+      "passed": true,
+      "sha256": "4f050948a8490a4e32dfb410a03eb50a4f4e06e79d1cbf9ba075412bb49960d6",
+      "bytes": 9687,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-arcade.test.js",
+      "passed": true,
+      "sha256": "646ef91e7fcaae58966a0633c586d0750bb77706a0566ca8413b7b3344b265cc",
+      "bytes": 9591,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-art.js",
+      "passed": true,
+      "sha256": "7accae69bb6e797222bf05ae8b830b81137d7004670f0cdd9e6903a0a6a52edd",
+      "bytes": 1108,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-art.test.js",
+      "passed": true,
+      "sha256": "2794ee42f42f73a28bc723e36be12a5db05779ee3810065ff8339693af0da303",
+      "bytes": 1328,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-attendant.test.js",
+      "passed": true,
+      "sha256": "82a44ad4ae0c2a50871cffe5e258bdebba807eceb7789c4eff0f7a6c015f11c1",
+      "bytes": 7110,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-aura.js",
+      "passed": true,
+      "sha256": "89c501a8fe1949af1efd87e4d2816928e8e18cbdf9676ac6932d3e3512e356ca",
+      "bytes": 2652,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-aura.test.js",
+      "passed": true,
+      "sha256": "a6c43e943d89cce6762cb781f7fb89c682b9a31e9a0fa2a9201b43a7a168c85b",
+      "bytes": 3205,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-backend-compat.test.js",
+      "passed": true,
+      "sha256": "bdac7bf4d80be90ef55eae100dc382d1c91351400e807c150457316171419ce1",
+      "bytes": 2032,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-carrier-feeding.test.js",
+      "passed": true,
+      "sha256": "ed23f10680d505e3a66dd08ca59d8be9482bf04dc3516dfbf8db78ae94c089a6",
+      "bytes": 3080,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-commerce-pricing.js",
+      "passed": true,
+      "sha256": "22926e2daa020464abc714086fccd7459db37027c54d469b0da4953cb286683c",
+      "bytes": 1832,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-commerce-pricing.test.js",
+      "passed": true,
+      "sha256": "c91ec00afbaa725b96d6cb1e7d1a815e5d88b586aeed8e3294262f1b34f9312a",
+      "bytes": 3426,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-consultation.js",
+      "passed": true,
+      "sha256": "161295ab14e341f7b8b9a8e729469edcf344bbf8157b2c9f60ab51a9604e015f",
+      "bytes": 9927,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-consultation.test.js",
+      "passed": true,
+      "sha256": "b650d0c6e46393f296477e7d12fa74d89a5835e4aed4903141926165fce93d42",
+      "bytes": 19965,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-conversion-language.js",
+      "passed": true,
+      "sha256": "7e60fa566cd3fb4958b68deb0b2f2037cd065e360e1f7c92ea8d881832419074",
+      "bytes": 4713,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-conversion-language.test.js",
+      "passed": true,
+      "sha256": "8b25f02ad936880fdfed804c3f794de5a0963057a7eb9e6f388859c4d076a85d",
+      "bytes": 1618,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-conversion-ui.js",
+      "passed": true,
+      "sha256": "0cb1a5aa26416540500c0a2287e75251911e7b7a1884270aa4e2b66d7686bb53",
+      "bytes": 8860,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-conversion.js",
+      "passed": true,
+      "sha256": "7a9bf0fd447053c63929185d09897f7375b70a3bdc1a24ba3f4507db588817d9",
+      "bytes": 25850,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-conversion.test.js",
+      "passed": true,
+      "sha256": "c49832135fe1cf3a5878516673e6c22eeb2c19dbdd1617fbb144e31c79f3f7cb",
+      "bytes": 15004,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-counter-storage.test.js",
+      "passed": true,
+      "sha256": "6dd202b531532a2f0d03e41ed612de5f816a355e6a2780aeac8552b76ab8664c",
+      "bytes": 6498,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-cursed-disclosure.js",
+      "passed": true,
+      "sha256": "b28a32f0831d212bc7793727e7d7dc3a330c5b04753b26792138b6138eebf2b7",
+      "bytes": 1806,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-cursed-disclosure.test.js",
+      "passed": true,
+      "sha256": "ce1c8f646eb6b5af71aed8fc4194ba7ad0278422df068e68700508b6c7c7ad8a",
+      "bytes": 3231,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-data-storage.js",
+      "passed": true,
+      "sha256": "c5e8cd164993102b48f53596a974165964901d3a3c7d890f9598008491f76da1",
+      "bytes": 3492,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-dialogue.js",
+      "passed": true,
+      "sha256": "312abbd6893f094822939b8b2c480f54b922febc8b37d2d667c16358cc7e6968",
+      "bytes": 30451,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-dialogue.test.js",
+      "passed": true,
+      "sha256": "6a1c42f69befc386c02f6d0c9cd2f30c0c6c37cc937672d5f6783d36f39fa008",
+      "bytes": 14113,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-discount-scope.test.js",
+      "passed": true,
+      "sha256": "781a31823a712a9c3f42b2a7deeab4591972abfc3d47022f5d66561aacaf1ecc",
+      "bytes": 3567,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-display-bank.test.js",
+      "passed": true,
+      "sha256": "0dc7b3e4fb11bb20c443616e7f348954ab7544484a19ed52bceac4613af4d822",
+      "bytes": 7824,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-display-gender.test.js",
+      "passed": true,
+      "sha256": "a98e0681b0f32ef06a91c034524dc27446687322520075e3b1298cdaa24d6c1b",
+      "bytes": 4582,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-display-ui.js",
+      "passed": true,
+      "sha256": "86f10bb6c9bfb090b9821e77fea0fe0d66f49644677d07d89fae6f90b407e690",
+      "bytes": 9075,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-display.css",
+      "passed": true,
+      "sha256": "aa1247f960287fc15305f10d915c3a302a3a7a79f12808067784e5b68a6691db",
+      "bytes": 2174,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-display.js",
+      "passed": true,
+      "sha256": "fe6d1e2e37a29a0cf06e76a77ee790624a0ccab8beacab71d1176c0cfa377017",
+      "bytes": 14557,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-display.test.js",
+      "passed": true,
+      "sha256": "d3d1230867a22b9e790973eaac2d1e23834f00b4fdd50d2eb1ca56cc961436ef",
+      "bytes": 6383,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-form-prices.test.js",
+      "passed": true,
+      "sha256": "acb3408f3139f5967d1a301d0d2779825f90740c7cdd631e9805027043afe221",
+      "bytes": 3378,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-lobby-ui.js",
+      "passed": true,
+      "sha256": "252647f8b0ede508c43def81476c9df975811cd177139edef9c92302a1db0f04",
+      "bytes": 3402,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-lobby.js",
+      "passed": true,
+      "sha256": "abed84167b781337910f96db722c612c2a229c7d451d2b55ebfa00eaaa808bbf",
+      "bytes": 9326,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-lobby.test.js",
+      "passed": true,
+      "sha256": "7501696d4e99211e77f642c621009af62e24e37c06fe687c23f2407c1bd4720b",
+      "bytes": 6952,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-merchandise.test.js",
+      "passed": true,
+      "sha256": "53db6e16b1846d97f8bf97e800dbe31626bc2c9419ff0b1e909d86f00cc060ea",
+      "bytes": 8112,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-open-dialogue.test.js",
+      "passed": true,
+      "sha256": "638f70e8a49f89ab3f5760f17d4809233b192501f1305fc2986bc92b9ac16064",
+      "bytes": 10714,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-physiology.js",
+      "passed": true,
+      "sha256": "f50777146b1835b89a8ded20ca9993870a72e5e291a50362253165f629877352",
+      "bytes": 1804,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-pricing.js",
+      "passed": true,
+      "sha256": "ecfec8aede2ad24aee0816c29fba69aa26ef78ca038d52f652d584baf953d8df",
+      "bytes": 13561,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-pricing.test.js",
+      "passed": true,
+      "sha256": "ae6da196495a9030e669aeff06b781c26002777138a3a0e3bbe2932a9cc3d0cb",
+      "bytes": 5266,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-public-floor.test.js",
+      "passed": true,
+      "sha256": "552b86cc480cb901baa7491c90f47a08cc70a4c8d9ba480db4a39422cc29f363",
+      "bytes": 2368,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-removal-language.js",
+      "passed": true,
+      "sha256": "df42e28abfc156859e2033df2e8cefc52bcc75eb3a2caffcae9df9032c5b28b8",
+      "bytes": 11235,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-removal-ui.js",
+      "passed": true,
+      "sha256": "b90239549208087c6f01ca02e0126b642337e437370d366167d439fb577a17f8",
+      "bytes": 4934,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-removal.js",
+      "passed": true,
+      "sha256": "8d9c5aac6cb346f010b6d0bdd9ac2670e820af6e092872ea726ff9131b9c93ce",
+      "bytes": 22502,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-removal.test.js",
+      "passed": true,
+      "sha256": "da5b01625a17a8cc85cdf532cb773f6c2557ec2ef8d0e2a73e49e8302b98f934",
+      "bytes": 13148,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-retail-ui.js",
+      "passed": true,
+      "sha256": "adc00d8d60f175d9db6ddfc912d22565d827e2c757b237ec22679f29756f179d",
+      "bytes": 5911,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-retail.js",
+      "passed": true,
+      "sha256": "b0f8cc0ff01258c75d7660a9b56c2f5e8b1111dbb00ecffc9e9e64ac3ef64932",
+      "bytes": 14194,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-retail.test.js",
+      "passed": true,
+      "sha256": "97ed07989f75eca900d9a373c8ab7f035c9842d348c86ff23cc9d9e945c143c4",
+      "bytes": 4837,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-room-f-art.js",
+      "passed": true,
+      "sha256": "ea0b3d634cf558edc7243156113b7e5ca7010a7168bb2afa20d8ab7e0d297f67",
+      "bytes": 3335,
+      "attempts": 2
+    },
+    {
+      "path": "rebuild/hub/repository-room-f-art.test.js",
+      "passed": true,
+      "sha256": "2adc6788adf3e15b03304e886f935a049f8ee24f63b6146ed0769c22542b79f8",
+      "bytes": 3048,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-room-f-fixtures-ui.js",
+      "passed": true,
+      "sha256": "0a69b7f9d5af049cf1f27febd22bd2b829a465bd02cdf810c8f4d76a2a16c4f1",
+      "bytes": 2124,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-room-f-fixtures.js",
+      "passed": true,
+      "sha256": "ffb11cafe1d3720d1f1a81ee6700ed4607d6f3398d1c759acb94c5aabfbdafac",
+      "bytes": 10050,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-room-f-fixtures.test.js",
+      "passed": true,
+      "sha256": "6652f6d8156885d1d2cff7661dcad13e83d07534feaa94bf7eff3f35969c5afb",
+      "bytes": 6590,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-room-g-fixtures-ui.js",
+      "passed": true,
+      "sha256": "167f4bec14d68539a45fb3ab863e0853df18c75e0f86a25374170f80de1d89c3",
+      "bytes": 2117,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-room-g-fixtures.js",
+      "passed": true,
+      "sha256": "6b19be6a0b613d662a41d09fafc48a9e404b017191b407c828ad1c29b82851a2",
+      "bytes": 3050,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-room-g.test.js",
+      "passed": true,
+      "sha256": "e5b0bd47638efdec9f09c5a3fa800b005bd5a3c59f16100c5af703c9c1cc3a94",
+      "bytes": 13562,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-security-services.test.js",
+      "passed": true,
+      "sha256": "d60b96428c89fdb693e77807d28c904fdbbc9fe9ef9806d8b050e4c0771c8873",
+      "bytes": 4782,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-security-ui.js",
+      "passed": true,
+      "sha256": "fe22dd62f58c77541086206b51abb56c2b1c9257e148e188b3516000cb7ca14a",
+      "bytes": 7811,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-security.js",
+      "passed": true,
+      "sha256": "b2496638ec3d9c0f15bf09f3085676f6067ab4850f5aacd0b59082b7bceded09",
+      "bytes": 16012,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-security.test.js",
+      "passed": true,
+      "sha256": "a57d0d3b0ca16d396415526a8a407de71bbe75f168b99fc227749eccb010ff3c",
+      "bytes": 13356,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-service-fees.test.js",
+      "passed": true,
+      "sha256": "e56e7799e9c96a0d4b5a990fd85230520ffd29e73b6d5b3c770a2dea0e2dc171",
+      "bytes": 12029,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-social-boundaries.js",
+      "passed": true,
+      "sha256": "50e28b00ab2d4b46b9e02bb726c2099137ae5c0442e02421a7fa7175873b839e",
+      "bytes": 11918,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-social-boundaries.test.js",
+      "passed": true,
+      "sha256": "7a68961cb4ae2c6605a6bc29450f2de846d6acafbcc27e35694117e0080fa8bf",
+      "bytes": 7664,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-specialists.js",
+      "passed": true,
+      "sha256": "7dd8eac316ec1ad1500e4c9f8a9f96b00b2b04fd70ffa859dd706ab3d32d0b4f",
+      "bytes": 29864,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-specialists.test.js",
+      "passed": true,
+      "sha256": "cb69f7a9e9b393916c3c5d6842a6c1f054339f27d72e2e024c087dedf7cd7771",
+      "bytes": 16235,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-stock-context.test.js",
+      "passed": true,
+      "sha256": "cb118aaee83e856887bff223d51038a2574b794da4039c28d7f68f45af202034",
+      "bytes": 4003,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-vault-ui.js",
+      "passed": true,
+      "sha256": "028f702dff357ce9fe2ec7bb622623a3711b3370b4922e6ffffb8c67ac51466d",
+      "bytes": 4214,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-vault.js",
+      "passed": true,
+      "sha256": "9d2e68ed6e04fffef2b0eb8d50d771c8cc145b42413b7a4390ca0dcb3391440c",
+      "bytes": 10120,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/repository-vault.test.js",
+      "passed": true,
+      "sha256": "91a4c8f25f1213f9d004631c9588d692ab1f4f311e6ff9b0e9d3564c0dab54a6",
+      "bytes": 13520,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/residential-display-stand-deployment.test.js",
+      "passed": true,
+      "sha256": "a1e6bcd2c22f129a1dbfa8b67ccef0089e0bac18c8e3e58cb1b408f30e5850ab",
+      "bytes": 12903,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/residential-display-stands-ui.js",
+      "passed": true,
+      "sha256": "c0506a2c603f298fd3a81e64e94b1248a2aeb22d405ffdd8546345e86cadad1e",
+      "bytes": 6351,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/residential-display-stands.js",
+      "passed": true,
+      "sha256": "ed54418520ad557b5e65e00341fe31065525af51c1335025a450ebea00102fba",
+      "bytes": 16515,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/residential-display-stands.test.js",
+      "passed": true,
+      "sha256": "38932e81033b23038e04f189b466905f0a49c03d4662e1c74a78a8c6464c359e",
+      "bytes": 6017,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/resistance-availability.js",
+      "passed": true,
+      "sha256": "f479aaaa9c9c0e57c77962e1a538957ae63329219532c14fc8ad7d5016ee0781",
+      "bytes": 1581,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/resistance-availability.test.js",
+      "passed": true,
+      "sha256": "9a13c511f3c1806f33eff9e191df744fd67dfacdf8bb8a0a5b810e634cd44aa5",
+      "bytes": 5029,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/resistance-needs.test.js",
+      "passed": true,
+      "sha256": "ff9212e6dbd18b59ff64cf35b4c1308614a859c5f832b789cd028baf0059e33e",
+      "bytes": 10414,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-appearance.js",
+      "passed": true,
+      "sha256": "19c0a794119fbe62080cf636bb1acd6da4565160ad6d0f6360eb20bdce7d42bd",
+      "bytes": 6258,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-daily.js",
+      "passed": true,
+      "sha256": "26580dca8bbd103f3dc189a7f78d3c131ec2d74d4b28d3c1c27134e6a2c187e1",
+      "bytes": 8613,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-daily.test.js",
+      "passed": true,
+      "sha256": "6785ce8a50e95f6b2fcd451859141aca2b26cdcc5aff09bddabda84f6c452f93",
+      "bytes": 2353,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-home-data.js",
+      "passed": true,
+      "sha256": "919bd7a076232223b89681476b1ce9d202f998ffc2bc62e95631625577d63ef0",
+      "bytes": 14211,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-home-ui.js",
+      "passed": true,
+      "sha256": "a8b536d04e72947119863057ff832fba2ebbccf61fb3c8d0f17ad73fc447a817",
+      "bytes": 13385,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-home.js",
+      "passed": true,
+      "sha256": "cb5efc38ad5e10de4ac8c237a7e1794a9237981196a91e1bdb70abe0a2f5d7f6",
+      "bytes": 24224,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-home.test.js",
+      "passed": true,
+      "sha256": "7b1be7b63c552a691674d842ec88e66ca9ac5f4a99abc1d0ea4a5548f3679343",
+      "bytes": 6577,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-office.js",
+      "passed": true,
+      "sha256": "aec29a9971fe1c63c433423ae11e8785809208f62db9615a01f034e7b7bac7a7",
+      "bytes": 15304,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-office.test.js",
+      "passed": true,
+      "sha256": "26d80aa7815c66cbb80cbbc9d64c3172d95bc73ce9a99a40ef8e22233abd0e66",
+      "bytes": 9957,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-report-ui.test.js",
+      "passed": true,
+      "sha256": "f725bc238420bc2b11655392c277a1fae41bd9b2a1e1b5a27f01152d8520fe74",
+      "bytes": 3318,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard-ui.js",
+      "passed": true,
+      "sha256": "62c8befe4cf0a9554933c88c2448567b9afc4c2612d55b07a9c9114fdd4aa425",
+      "bytes": 16345,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard.js",
+      "passed": true,
+      "sha256": "c2c80e24464865715dfbbf7d470ab36481d963461675db237a541c47fba8abbf",
+      "bytes": 32355,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/richard.test.js",
+      "passed": true,
+      "sha256": "fa73d6e4a30dd3773711cecf030bf9f8d8c0118ab31f53f47c647ea4c75814ea",
+      "bytes": 12094,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/roleplay-footwear.test.js",
+      "passed": true,
+      "sha256": "e47dfb47fd99471a7c068e6a4abe5446b41b8885b275bdf973d0a4f2f96e2c46",
+      "bytes": 4757,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/roleplay-input.js",
+      "passed": true,
+      "sha256": "19b6d0ed66df892e592149ee4fd2e88aa95c01548d67e8848e88b9f6793069c2",
+      "bytes": 905,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/room-art-ui.js",
+      "passed": true,
+      "sha256": "c17e50f843d2601998ed00019f85f3f0604e9ab65228291e54a87bd5f5c99d81",
+      "bytes": 1067,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/room-summary.js",
+      "passed": true,
+      "sha256": "0940d3cd26c0e3a4b509eea445ca54c5ff463682aafa6b8c404bb98a24c72a2b",
+      "bytes": 588,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/save-quota.test.js",
+      "passed": true,
+      "sha256": "357069ea256a7a13cc76951fa4d29ddde444ff2c46812902e1f9c4cf8d640c0f",
+      "bytes": 6636,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/scene-presence.js",
+      "passed": true,
+      "sha256": "736af403bc18ecc5d6a192e4af7af895e9acd66843f5b0163155a5ca36e30c6d",
+      "bytes": 8001,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/scene-tone.test.js",
+      "passed": true,
+      "sha256": "a54f29a36e95af5f3862f38f2cb0db122aa798157612a34c17a950a1ddbb77e5",
+      "bytes": 1672,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/served-items-ui.js",
+      "passed": true,
+      "sha256": "ccd0d0dba576f803cb6b8d320fc0de546185c9a95f3a59f54fdb68b0fad64e9c",
+      "bytes": 2733,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/served-items.js",
+      "passed": true,
+      "sha256": "deca03a80c901b01d8f62289e043d09d7754680868175397e82871b8a78ccb28",
+      "bytes": 8586,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/served-items.test.js",
+      "passed": true,
+      "sha256": "72673641c7d9892201ca00841bcb2a106d31a62bda881f58146e570139614685",
+      "bytes": 4860,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/service-presence.test.js",
+      "passed": true,
+      "sha256": "ca74da342f2cfe3f90bbcbeb92b5b98af86d89932f7ebb5a7607048a585bff95",
+      "bytes": 2336,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/shared-activities-ui.js",
+      "passed": true,
+      "sha256": "f1ddf489df31f45e99123ffe74bd5bc83eef7baf7ba0f7f2e6f75631f9e67caa",
+      "bytes": 5580,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/shared-activities.js",
+      "passed": true,
+      "sha256": "b9f3c44a259c0142abba96e387d2a01332d2debdab0b80c5aee594755b6a9167",
+      "bytes": 5538,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/shared-activities.test.js",
+      "passed": true,
+      "sha256": "79117c38a7bba56d6cd5121e4852161a7485a47a393e936e7662b4a202a6c4eb",
+      "bytes": 2775,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/shared-home-activities.js",
+      "passed": true,
+      "sha256": "1101c39cb8b94f4a3ed18223fa513d5b31315ea8df4bed86fbb6fc4d8bb7ac3c",
+      "bytes": 14810,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/shared-home-activities.test.js",
+      "passed": true,
+      "sha256": "c92a1a4a06b04794b06ef048b113816913473209d413fed60f544a79dc96d7f5",
+      "bytes": 8838,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/sleeping-contact.js",
+      "passed": true,
+      "sha256": "4e2802215a62bbd7d5e245f2e8647f3865749e6402d0e344cef7843abc5cbabe",
+      "bytes": 5867,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/sleeping-contact.test.js",
+      "passed": true,
+      "sha256": "53ec0b23b6650b3adf04017867f2b2f83953f6e10b61bd2aa5b23b4b452a91bc",
+      "bytes": 7700,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/social-ui.js",
+      "passed": true,
+      "sha256": "d74a7393d41d114071364181531227d6a5ed51f049c6210a75f33a51b146536c",
+      "bytes": 13861,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/stand-warning-knowledge.test.js",
+      "passed": true,
+      "sha256": "a36fd6e4e285d846bb8ee440f1c0dfffd71fee6d8a50e9f85f8dc98367c10366",
+      "bytes": 6164,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/technology-center-ui.js",
+      "passed": true,
+      "sha256": "9446e726f0030044a64b10613b916a082626935c2aaec44250b5d157f140258e",
+      "bytes": 8576,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/technology-center.js",
+      "passed": true,
+      "sha256": "b85da5b5aa60fcec1690401089971630b18abb16ac469f9d5252c6291653333e",
+      "bytes": 18509,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/technology-center.test.js",
+      "passed": true,
+      "sha256": "5bb25c243a264351f9a1214add304b3cd9421cbc98a887e984bca1ad99b8d16b",
+      "bytes": 10746,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/technology-products.js",
+      "passed": true,
+      "sha256": "f57c44644e5eb28e957eb67752214bf40fd0574834a31347bb6605385f29fc1e",
+      "bytes": 1322,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/text-actions-ui.js",
+      "passed": true,
+      "sha256": "bbb9ef31245dd68d50b31f1547f7191fd6c041e34bcf812fc967cda8b6b4c4ad",
+      "bytes": 24640,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/text-actions.js",
+      "passed": true,
+      "sha256": "767e3565a1ae4de86ee694f52f721561317999b09b549e4c15ffb074d8b03d7e",
+      "bytes": 6279,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/text-actions.test.js",
+      "passed": true,
+      "sha256": "4e172948abe536b728fd9fedfc9f75dcae590511c1cd3684a7e5edb33e6aef30",
+      "bytes": 2277,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-appearance.js",
+      "passed": true,
+      "sha256": "7b731e9dfa3ad734c6cad5f8c7ff45b348e789d908d61a624874d1bfdb6aac6c",
+      "bytes": 6172,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-evening.js",
+      "passed": true,
+      "sha256": "5990c87576d1c0835fceb14710535c7b85f9372b0c82ca1232dfac04e2ac33e0",
+      "bytes": 1928,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-evening.test.js",
+      "passed": true,
+      "sha256": "885426ade6bdfa0970cf8e5db64b05786d33fcbd24371eb5db3affac20e76560",
+      "bytes": 1427,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-return.js",
+      "passed": true,
+      "sha256": "80d8b3fc9a93b803dcaace5a0d99dc9882150a0c940c22c48fc598a111e7f152",
+      "bytes": 4216,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-return.test.js",
+      "passed": true,
+      "sha256": "c80cd0e994f7899b731a23cdff69fd9c0b1a2d16319cbbaedc92fb623f5be5d4",
+      "bytes": 2239,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-routine.js",
+      "passed": true,
+      "sha256": "ee1b6a247d93543bfe195abb0b27a2c42b69f220242dae6b3593090115ca47fc",
+      "bytes": 12750,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-routine.test.js",
+      "passed": true,
+      "sha256": "0165d0efb4514a0a56ce8fef10aacd737eee85f5c13a5275914e5a1503a616b6",
+      "bytes": 5719,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-social.test.js",
+      "passed": true,
+      "sha256": "6a9e2869b6f5d7f5a5501b6cde3169fca9ca7b0f1e539ec88394cd9dfc066d20",
+      "bytes": 4890,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-speech.test.js",
+      "passed": true,
+      "sha256": "89352cd8ff1b74a306530641b2b81b8ffdbf0447eb61190bea20b582bfa33b9b",
+      "bytes": 773,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits-ui.js",
+      "passed": true,
+      "sha256": "08cbe662468e840dc7716d57605bc597158130a570dada8b554109982c24ecc1",
+      "bytes": 4045,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits.js",
+      "passed": true,
+      "sha256": "53faea1a8e403767a46da89f98f27f01bb5c7a86009930a22202cc75d0e7bb13",
+      "bytes": 53310,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/tits.test.js",
+      "passed": true,
+      "sha256": "11680bcdf372fcdbc328dff308d2cd3639ccdb0a21d5cef8c970c45e075a9705",
+      "bytes": 15287,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/transformation-experience.test.js",
+      "passed": true,
+      "sha256": "242a19edb1bf91bc1c94875a40b5a293b5e98cf5046d243013ed85fa3377aa54",
+      "bytes": 8598,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/transformation-history-ui.js",
+      "passed": true,
+      "sha256": "60bcb351f4f23b6e9df37761ba72339ad419965a4d27e75d4ce60718914492af",
+      "bytes": 611,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/transformation-history.js",
+      "passed": true,
+      "sha256": "6b6d3201567bfabfbf28b0ec925fb88dea3c93f25d7b3733c677e4116cb185f1",
+      "bytes": 4035,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/transformation-history.test.js",
+      "passed": true,
+      "sha256": "1a38d95f542d480ea067766f32e3fe8f4d005e89c3a60ea85f108653f0d4ffd7",
+      "bytes": 1611,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/travel-modes.js",
+      "passed": true,
+      "sha256": "bd248a9097a9377788cf59ab20282a6245d7ce0f2f37d62cc3e8afad474ce538",
+      "bytes": 2392,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/travel-stage-narration.test.js",
+      "passed": true,
+      "sha256": "74c162d9ee1a47aaa603d2ef44146a216b282a39d8f0117b10961b31a3a95632",
+      "bytes": 8927,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/werewolf-appearance.js",
+      "passed": true,
+      "sha256": "689b81b57b9c5c5f42aad625975f328f46d1ed832abd895574cf4935de282c98",
+      "bytes": 6814,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/werewolf-form.js",
+      "passed": true,
+      "sha256": "e5ed6caa20a7d659824d582dee2ac09e638632b056afc8e3ee5e99a1992eca36",
+      "bytes": 7241,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/werewolf-spire.test.js",
+      "passed": true,
+      "sha256": "999769563e697dce6e4cfac577bf08707927b7b9f1de43f000b79963b52d2dcf",
+      "bytes": 4103,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/work-dashboard-ui.js",
+      "passed": true,
+      "sha256": "b267f97c48573cb3b646d047294b671751f0c2dbc2e6a2d1de1d4690bd4771ec",
+      "bytes": 3928,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/workplace-schedule.js",
+      "passed": true,
+      "sha256": "93504e7a25c8c704f85ec8ad4df6a1897950252b286b1b4907550ae4cab5d08d",
+      "bytes": 769,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/workplace-schedule.test.js",
+      "passed": true,
+      "sha256": "2060d8e787b79ad42f0f1958d0e3d8925476da1a50409ad93560519795df5bf2",
+      "bytes": 2468,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/world-clock.js",
+      "passed": true,
+      "sha256": "b58178e29eb14a172d874ddb80d2f4d36f9265c50475f0da0a8502dcf6c8718f",
+      "bytes": 3015,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/world-clock.test.js",
+      "passed": true,
+      "sha256": "dcdfe1d4334367ee0960113718ddf05c9f33072ebf238d4b355a427c516fec80",
+      "bytes": 4777,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/world-objects.js",
+      "passed": true,
+      "sha256": "c490ec7f8323a57620ccae718ec5a02e196e61695c17e6d1e97708a241f437e7",
+      "bytes": 3392,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/world-objects.test.js",
+      "passed": true,
+      "sha256": "655c99e1117f9c65cd1c5f5ffe005a12e97a78806d762693b73dcf20498ef0bd",
+      "bytes": 7803,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/title-screen/illustrated.html",
+      "passed": true,
+      "sha256": "e3aae78c588a6e7559a887e6159c9a8e99926c71eb4749be144e5ae9ab2537b2",
+      "bytes": 3993261,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/title-screen/index.html",
+      "passed": true,
+      "sha256": "9cf40b043be49e562d70472171a09363e8745a7df4f7a10116ce19e58a8527dd",
+      "bytes": 6241,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/title-screen/src/slot-store.js",
+      "passed": true,
+      "sha256": "1f924197931fa368d0c1bf33dd0e97bd28c1c16922f3182722544faa9b9b6e5a",
+      "bytes": 1150,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/title-screen/src/title-screen.js",
+      "passed": true,
+      "sha256": "7b2a9d7ae415f7af64af25ebd19b684e09fe21d063624d0879acea5e915b1b21",
+      "bytes": 2518,
+      "attempts": 1
+    },
+    {
+      "path": "services/ai/core.mjs",
+      "passed": true,
+      "sha256": "be275ac8557c8a2c057cb8fec447f4c82c6a5fc60cfc45baf2426b6dba172b5d",
+      "bytes": 48176,
+      "attempts": 1
+    },
+    {
+      "path": "services/ai/deploy-worker.mjs",
+      "passed": true,
+      "sha256": "e7f00d7f92872fb3043e243b45ad2840769eb54258466ccfe33ac4fd691f41da",
+      "bytes": 54255,
+      "attempts": 1
+    },
+    {
+      "path": "services/ai/test.mjs",
+      "passed": true,
+      "sha256": "7394a3dac82bcf5450a3dc355bd8b2684a36d1ba12c087fc20c07ed316943792",
+      "bytes": 59622,
+      "attempts": 1
+    },
+    {
+      "path": "services/ai/worker.mjs",
+      "passed": true,
+      "sha256": "6a11ceaf73ae147878e0f473bbab893caf0a67b58dbae7a03090ae56b6cbae31",
+      "bytes": 6244,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/night/f.jpg",
+      "passed": true,
+      "sha256": "14015926f3d924d6531ae2512ab7db494ce6d6f5621d70b0f85a0cf6d1c5a8a8",
+      "bytes": 232115,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/night/e.jpg",
+      "passed": true,
+      "sha256": "59f2b11b638c810f31905b4efe2cd4270d67f4bfc3260d3ef5c8864296e38b90",
+      "bytes": 296371,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/night/b.jpg",
+      "passed": true,
+      "sha256": "3c1dba37ee2d7d1f21cde38c94c2174a543c378e22e39df8c901c33fbe02b529",
+      "bytes": 360340,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/night/a.jpg",
+      "passed": true,
+      "sha256": "a4a972d197249d5b9bb68853572360051db91fb2e056a59a7eb48ae241adde9d",
+      "bytes": 353168,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/night/d.jpg",
+      "passed": true,
+      "sha256": "36226c981c45820f3227e4c6af95c7501d09e3f2d4c40e89f00a24afdb6444ab",
+      "bytes": 378733,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/night/outside.jpg",
+      "passed": true,
+      "sha256": "f4946a1aef43bdc567a9d287e263e4c5ff7bb091e6c927818d0b9af3cb7da1f8",
+      "bytes": 425996,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/night/g.jpg",
+      "passed": true,
+      "sha256": "4d3e040f4b57f5f1474f2cd6f8cab248ced87949e769f4aa670f3552cd0fa7b9",
+      "bytes": 305820,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/night/c.jpg",
+      "passed": true,
+      "sha256": "820e83e299a6d4be73d654f54a244e1dba8ccc39799e3dea0a805032ba7f15b7",
+      "bytes": 288256,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/day/f.jpg",
+      "passed": true,
+      "sha256": "24ca5e848449422bd2be2f6718c1efc36efb257cf04f5bf142556eaa2405748a",
+      "bytes": 261658,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/day/e.jpg",
+      "passed": true,
+      "sha256": "1e075dedbd0d244d2c7edd56dca44c9ae48cbed9a532cfcece836ebe07d9b597",
+      "bytes": 292387,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/day/b.jpg",
+      "passed": true,
+      "sha256": "4b7492ebd4aca3d80803c5669f66c3347af69065d75ed0a0c9d46f9e1ff386dd",
+      "bytes": 368108,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/day/a.jpg",
+      "passed": true,
+      "sha256": "52c80161389787531341821c7b003686a2f8152cd06787250019c7990e08b482",
+      "bytes": 388590,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/day/d.jpg",
+      "passed": true,
+      "sha256": "ae1f9481b87054c1efeb79ded01881f9233456a534bc8d411df7f53eaadccbc2",
+      "bytes": 389861,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/day/outside.jpg",
+      "passed": true,
+      "sha256": "03377081e037b85fdf19ee36d9c8d8dc29c40cb80706844bf9be9f6ca897246e",
+      "bytes": 430784,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/day/g.jpg",
+      "passed": true,
+      "sha256": "d798fbf678e811453a0be56453e0a7bd82d08ca43e655449e93f2f15854380e0",
+      "bytes": 310220,
+      "attempts": 1
+    },
+    {
+      "path": "rebuild/hub/assets/form-repository/v1/day/c.jpg",
+      "passed": true,
+      "sha256": "7c592cc2ff321872d265133b67b23cb7606703c014e86d8f301ac6b42e03fe8d",
+      "bytes": 307189,
+      "attempts": 1
+    },
+    {
+      "path": "docs/EPI-CENTER-WORLD-BIBLE.md",
+      "passed": true,
+      "sha256": "10f866ca9d6cc8b63e49e2059732c0e1e9544189729e6c7454ee0323d81f7197",
+      "bytes": 145759,
+      "attempts": 1
+    },
+    {
+      "path": "docs/bible/v1.0.142-world-bible.md",
+      "passed": true,
+      "sha256": "10f866ca9d6cc8b63e49e2059732c0e1e9544189729e6c7454ee0323d81f7197",
+      "bytes": 145759,
+      "attempts": 1
+    },
+    {
+      "path": "docs/bible/v1.0.141-world-bible.md",
+      "passed": true,
+      "sha256": "8f1838c871b6aad8b8da0de8aa49fe92ad38adea9c72d668cd04a8ec4cf64639",
+      "bytes": 144741,
+      "attempts": 1
+    },
+    {
+      "path": "docs/releases/v1.0.142-bible-integrity.json",
+      "passed": true,
+      "sha256": "e65c0b45e3d4ceaa6c4eacc96bcd3c7ea198188c2071f16c8127141eb797260c",
+      "bytes": 225,
+      "attempts": 1
+    }
+  ],
+  "initialFailures": [
+    {
+      "path": "rebuild/hub/repository-room-f-art.js",
+      "attempt": 1,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "newPaidRequests": 0,
+  "ownerSavesUsed": false
+}

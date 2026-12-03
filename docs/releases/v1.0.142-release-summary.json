@@ -1,10 +1,10 @@
 {
   "version": "1.0.142",
   "dateUTC": "2026-12-03T13:34:48.848987+00:00",
-  "status": "Verified local release candidate; not published",
+  "status": "Published and publicly verified",
   "baselinePublicClient": "1.0.141",
   "baselineMain": "70dcab9269605b339c6637ef4cbfbc784f163e38",
-  "clientPublished": false,
+  "clientPublished": true,
   "backendAlreadyDeployed": true,
   "backendChangedByThisCandidate": false,
   "backendFilesMatchDeployedCommit": true,
@@ -228,10 +228,39 @@
   "weekendGuide": "https://chatgpt.com/space/page_0261635670548191ae9251db89152461",
   "portableGuide": "docs/INDEPENDENT-AI-WEEKEND-SETUP.md",
   "limits": [
-    "No published-client deployment or public-byte smoke test is claimed for this local candidate.",
+    "Public runtime, old/new frozen canon and fifteen browser suites are verified. Raw dialogue remains probabilistic; no arbitrary-model or future-feature completion guarantee.",
     "No promise of every arbitrary AI reply being factual or every future game feature complete.",
     "Existing Aiko production stock/economy/task-source limitations and deferred form/quest work retain actual gates and decisions.",
     "Existing Repository artwork remains review drafts; decoded sizes/header wiring do not create new final-layout approval."
   ],
-  "workflowCorrection": "Initial helper gate for the latest paid retest omitted numeric fields; wrapper incorrectly continued. Actual test driver independently reserved under standing authorization and unchanged cost/call ceilings. Gate bookkeeping was corrected and original rejection retained."
+  "workflowCorrection": "Initial helper gate for the latest paid retest omitted numeric fields; wrapper incorrectly continued. Actual test driver independently reserved under standing authorization and unchanged cost/call ceilings. Gate bookkeeping was corrected and original rejection retained.",
+  "runtimeCommit": "921f70fc25fb8987122a01722c9b512583b21f56",
+  "initialPublicationCommit": "921f70fc25fb8987122a01722c9b512583b21f56",
+  "publicUrl": "https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.142",
+  "pagesRun": 47119169501,
+  "publicRuntimeFilesMatched": 684,
+  "publicBrowserSuites": 15,
+  "publicationPaidRequests": 0,
+  "publicVerification": "docs/verification/release-1.0.142/public-browser-summary.json",
+  "publicByteEvidence": "docs/verification/release-1.0.142/public-files.json",
+  "publicationDateUTC": "2026-12-03T13:58:35.869029+00:00",
+  "workerSourceChanged": false,
+  "deploymentChecks": [
+    {
+      "name": "Workers Builds: epi-center-ai",
+      "conclusion": "success"
+    },
+    {
+      "name": "deploy",
+      "conclusion": "success"
+    },
+    {
+      "name": "report-build-status",
+      "conclusion": "success"
+    },
+    {
+      "name": "build",
+      "conclusion": "success"
+    }
+  ]
 }

@@ -1,0 +1,31 @@
+{
+  "runtimeCommit": "921f70fc25fb8987122a01722c9b512583b21f56",
+  "pagesRun": 47119169501,
+  "pagesBuild": {
+    "status": "built",
+    "commit": "921f70fc25fb8987122a01722c9b512583b21f56",
+    "created_at": "2026-12-03T13:46:03Z",
+    "updated_at": "2026-12-03T13:47:24Z"
+  },
+  "checks": [
+    {
+      "name": "Workers Builds: epi-center-ai",
+      "conclusion": "success"
+    },
+    {
+      "name": "deploy",
+      "conclusion": "success"
+    },
+    {
+      "name": "report-build-status",
+      "conclusion": "success"
+    },
+    {
+      "name": "build",
+      "conclusion": "success"
+    }
+  ],
+  "sourceCodeChangedAfterTests": false,
+  "ownerSavesUsed": false,
+  "publicationPaidRequests": 0
+}
