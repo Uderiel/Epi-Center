@@ -91,14 +91,14 @@ Test-suite updates:
 
 ### Owner-approved follow-ups (6 December 2026)
 
-- **D62 starting clothing — approved and implemented.** A newly created character receives one plain gray everyday outfit: crew-neck short-sleeve top, briefs (style follows starting gender), trousers, crew socks and basic everyday shoes. It is owned by the player, worn, removable, and issued exactly once at creation (`rebuild/hub/starter-outfit.js`). Existing saves are not changed.
-- **Priya's cat forms (Pri and Preeti) — corrected per owner.** Owner confirmed feline front limbs are forelegs, not arms. Legs now read 4 (two forelegs, two hind legs) and feet 4 paws (five toes on each front paw including the dewclaw, four on each hind). Arms, hands and fingers are recorded as not applicable. Kibbles and Dart still record forelegs under "arms"; this needs owner direction.
+- **D62 starting clothing — approved and implemented (owner revision, 6 Dec 20:39).** A newly created character receives an owned, worn and removable outfit, issued exactly once at creation (`rebuild/hub/starter-outfit.js`): gray T-shirt, black pants, white crew socks and white tennis shoes, plus white cotton briefs (male) or a white cotton bra and panties (female). Existing saves are not changed.
+- **Quadruped limbs — corrected per owner for Pri, Preeti, Kibbles (all variants) and Dart.** Owner confirmed front limbs are forelegs, not arms. Legs now read 4 (two forelegs, two hind legs) and feet 4 paws (five toes on each front paw including the dewclaw, four on each hind; cat claws retractile, dog claws non-retractile). Arms, hands and fingers are recorded as not applicable. Body awareness maps "front paws" questions to the paw record for these bodies (`current-appearance.js`).
 - **Form stock (D23/D25):** no forms were invented. Lee now tells players honestly that none are for sale.
 
 ### Regression after fixes
 
-- **Native suite:** 3,753 checks pass, including 7 new audit cases.
-- **Browser suites:** 118 of 138 pass, up from 110. All 20 remaining failures were failing before these fixes, and no suite that passed before now fails.
+- **Native suite:** 3,753 checks pass, including the new audit cases.
+- **Browser suites:** 118 of 138 pass, up from 110. All 20 remaining failures were failing before these fixes, and no suite that passed before now fails. This was re-confirmed after the owner-approved outfit and quadruped-limb revisions.
 - **Remaining 20 failures:**
   - **Stale tests** needing selector or fixture updates: burkes-foundation, cat-narrative-frame, footwear-regressions, npc-followup, priya-cat, remote-help-presence, transformation-experience, lee-repository (aura timing), priya (old version URL), pri-appearance and preeti-appearance (now past the AI overflow; they stop on the compact cat "Revert" button, which is hidden while a contact choice is pending).
   - **Need a live AI session or Windows:** real-repair-smoke, restoration.
