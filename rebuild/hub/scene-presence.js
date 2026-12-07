@@ -33,6 +33,7 @@ function speak(s,text,directedTo=null){
   directedTo=recipient;spoken=address[2].trim();if(!spoken)return null;
  }
  const heard=listeners(s);
+ if(!directedTo){const vocative=spoken.match(/^([A-Z][A-Za-z'’.-]*(?: [A-Z][A-Za-z'’.-]*)?)\s*,\s+\S/);if(vocative){const entity=R.entity(vocative[1]),named=entity==='form:erin'&&extraActors.has('erin')?'npc:erin':entity;if(named.startsWith('npc:')&&defs[named.slice(4)]&&heard.some(x=>x.id===named))directedTo=named;}}
  if(directedTo&&!heard.some(x=>x.id===directedTo))throw Error('That recipient is no longer in your room or tile.');
  s.world||={};s.hub||={};const events=s.world.localSpeech||=[];
  const e={id:(s.hub.speechSequence=(s.hub.speechSequence||0)+1),at:s.worldClock?.minutes||0,space:player(s),playerId:R.player(s),presentationKey:JSON.stringify([s.activeForm||null,s.erinRestoration?.stage||0,s.appearance?.face||null]),speaker:L?.policy(s)?.name||s.name,text:spoken,directedTo,listeners:heard.map(x=>x.id)};

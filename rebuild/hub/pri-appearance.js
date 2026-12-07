@@ -14,10 +14,10 @@
     "face": "A feline muzzle, whiskers and alert ears",
     "eyes": "Feline eyes and close-range low-light awareness",
     "voice": "Purrs, meows and hisses; no intelligible human speech",
-    "hands": "Forepaws with pads and retractile claws; no human fingers",
-    "arms": "Feline forelegs",
-    "legs": "Four feline legs",
-    "footSize": "Soft paw pads",
+    "hands": "None; the forepaws are recorded under feet",
+    "arms": "None; the front limbs are feline forelegs, recorded under legs",
+    "legs": "Four feline legs: two forelegs and two hind legs",
+    "footSize": "Four soft paws: five toes on each front paw, including the dewclaw, and four on each hind paw",
     "skin": "Fur-covered feline body",
     "tail": "A balancing feline tail",
     "chest": "Fur-covered feline chest",
@@ -35,7 +35,7 @@
     },
     "footSize": {
       "presence": "Present",
-      "count": "2",
+      "count": "4",
       "type": "Paws",
       "sizeMode": "Physical measurement",
       "sizingSystem": "Not specified",
@@ -45,8 +45,8 @@
       "width": "Medium",
       "arch": "Not applicable",
       "sole": "Paw pads",
-      "digits": "4",
-      "nails": "Claws",
+      "digits": "Custom",
+      "nails": "Custom",
       "covering": "Fur",
       "material": "Custom",
       "surfaceColour": "Custom",
@@ -54,10 +54,12 @@
       "markings": "None",
       "materialCustom": "Fur-covered biological tissue",
       "surfaceColourCustom": "White fur; pink or dark paw pads",
-      "textureCustom": "Soft paw pads with short surrounding fur"
+      "textureCustom": "Soft paw pads with short surrounding fur",
+      "digitsCustom": "Five toes on each front paw, including the dewclaw; four on each hind paw",
+      "nailsCustom": "Curved retractile feline claws"
     },
     "legs": {
-      "count": "2",
+      "count": "4",
       "type": "Digitigrade legs",
       "length": "Average",
       "build": "Custom",
@@ -68,7 +70,7 @@
       "groomingCustom": "Natural short coat",
       "materialCustom": "Fur-covered biological tissue",
       "surfaceColourCustom": "Black-and-white fur; dark exposed pads",
-      "buildCustom": "Lean feline hindlimbs"
+      "buildCustom": "Lean feline legs: two forelegs and two hind legs"
     },
     "hips": {
       "width": "Medium",
@@ -134,44 +136,34 @@
       "surfaceColourCustom": "Black-and-white fur; dark exposed pads"
     },
     "arms": {
-      "count": "2",
-      "type": "Custom",
-      "length": "Average",
-      "muscle": "Slight",
-      "material": "Custom",
-      "surfaceColour": "Custom",
-      "grooming": "Custom",
-      "typeCustom": "Feline forelegs",
-      "groomingCustom": "Natural short coat",
-      "materialCustom": "Fur-covered biological tissue",
-      "surfaceColourCustom": "Black-and-white fur; dark exposed pads"
+      "count": "0",
+      "type": "Not applicable",
+      "length": "Not specified",
+      "muscle": "Not specified",
+      "material": "Not specified",
+      "surfaceColour": "Not specified",
+      "grooming": "Not specified"
     },
     "hands": {
-      "count": "2",
-      "type": "Paws",
-      "size": "Average",
-      "width": "Average",
-      "material": "Custom",
-      "surfaceColour": "Custom",
-      "materialCustom": "Fur-covered biological tissue",
-      "surfaceColourCustom": "Black-and-white fur; dark exposed pads"
+      "count": "0",
+      "type": "Not applicable",
+      "size": "Not specified",
+      "width": "Not specified",
+      "material": "Not specified",
+      "surfaceColour": "Not specified"
     },
     "fingers": {
-      "count": "5",
-      "length": "Short",
-      "thickness": "Average",
-      "nails": "Claws",
-      "nailLength": "Short",
-      "nailShape": "Custom",
-      "nailColour": "Custom",
+      "count": "Not applicable",
+      "length": "Not specified",
+      "thickness": "Not specified",
+      "nails": "Not applicable",
+      "nailLength": "Not specified",
+      "nailShape": "Not specified",
+      "nailColour": "Not specified",
       "nailMaterial": "Custom",
-      "material": "Custom",
-      "surfaceColour": "Custom",
-      "nailShapeCustom": "Curved retractile feline claws; five forepaw digits include the dewclaw",
-      "nailColourCustom": "Pale translucent",
-      "nailMaterialCustom": "Feline claw keratin",
-      "materialCustom": "Fur-covered biological tissue",
-      "surfaceColourCustom": "Black-and-white fur; dark exposed pads"
+      "material": "Not specified",
+      "surfaceColour": "Not specified",
+      "nailMaterialCustom": "Not applicable; claws are recorded under feet"
     },
     "voice": {
       "neck": "Average",
@@ -315,6 +307,12 @@
       "surfaceColourCustom": "Black fur"
     }
   },
-  "portrait": {"src": "assets/character-art-review/pri-v1.png", "version": "pri-approved-1", "width": 1536, "height": 1024, "alt": "Pri · approved male cat full-body portrait"}
+  "portrait": {
+    "src": "assets/character-art-review/pri-v1.png",
+    "version": "pri-approved-1",
+    "width": 1536,
+    "height": 1024,
+    "alt": "Pri · approved male cat full-body portrait"
+  }
 });
 });
