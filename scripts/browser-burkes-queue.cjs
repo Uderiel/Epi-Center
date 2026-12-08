@@ -1,7 +1,7 @@
 const {chromium}=require('playwright'),assert=require('node:assert/strict');
 (async()=>{const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']});try{
  const p=await browser.newPage({viewport:{width:1100,height:850}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
- const expose=()=>p.evaluate(()=>{const dock=document.querySelector('#accessibleRooms');if(dock){dock.open=true;dock.classList.add('dock-front');}for(const d of document.querySelectorAll('details'))d.open=true;});
+ const expose=()=>p.evaluate(()=>{const dock=document.querySelector('#accessibleRooms');if(dock){dock.open=true;dock.classList.add('dock-front');}for(const d of document.querySelectorAll('details:not(#internalResistance)'))d.open=true;});
  async function click(selector){await expose();await p.locator(selector).first().click();}
  async function b(action,id){await click('[data-burkes="'+action+'"]'+(id?'[data-burkes-id="'+id+'"]':''));}
  async function r(action,id){await click('[data-burkes-retail="'+action+'"]'+(id!==undefined?'[data-retail-id="'+id+'"]':''));}

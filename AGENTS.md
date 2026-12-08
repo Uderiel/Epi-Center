@@ -1,4 +1,20 @@
-## Current public release — v1.0.142 on 3 December 2026
+## Current release — v1.0.143 on 8 December 2026
+
+v1.0.143 fixes the issues found in an independent audit of v1.0.142 (`docs/audits/INDEPENDENT-AUDIT-2026-12-06.md`) and ships owner-approved changes. Scope: `docs/releases/v1.0.143-synopsis.md`. Evidence: `docs/releases/v1.0.143-release-summary.json`. Frozen World Bibles 142, 141 and 143 are integrity-protected; do not rewrite them to add deployment status. The Worker source is unchanged (`70dcab9`).
+
+Binding outcomes of this release (do not regress):
+
+- Typed movement, entry and look-around actions run as Location actions even while an NPC such as Eve is selected; the selected recipient is restored afterwards.
+- A leading present-NPC name ("Lee, …") directs speech to that NPC (`scene-presence.js`).
+- Repository rooms resolve by letter, "room X", name parts and aliases; "enter"/"go in" work at doors.
+- With AI off, Lee answers stock (honestly none), prices, services, fees and budget.
+- NPC appearance context must stay valid JSON (`npcAppearance`); oversized scenes are compacted, never silently truncated.
+- **D62 player side resolved (owner, 2026-12-06):** new characters spawn in an owned, worn, removable outfit issued once (`starter-outfit.js`): gray T-shirt, black pants, white crew socks, white tennis shoes, plus white cotton briefs (male) or a white cotton bra and panties (female). Existing saves are unchanged. NPC garment records remain open.
+- **Quadruped limbs (owner, 2026-12-06):** feline and canine front limbs are forelegs, not arms. Pri, Preeti, Kibbles and Dart record four legs, four paws (five front toes including the dewclaw, four hind) and no arms, hands or fingers. Apply the same rule to future quadrupeds.
+- The release gate must run all `scripts/browser-*.cjs` suites, not only a subset. 20 suites still fail for reasons that predate v1.0.143; see the audit for triage.
+
+### Historical: v1.0.142 public release on 3 December 2026
+
 
 Runtime921f70f is published frommain/Pages and publicly verified:3,746native/292suites,15public browsers,684matchedfiles. Current record:docs/releases/v1.0.142-release-summary.json. WorldBible142and141frozen integrity preserved;do not rewrite them to add deployment status. Existing Worker source equals70dcab9;publication creates no model/auth/billing change. Owner requested the current tested batch published,not new feature expansion. Independent-AI weekend guide:docs/INDEPENDENT-AI-WEEKEND-SETUP.md and the saved private Page. Historical candidate/local-only headers below are superseded. No new approval question or attachments navigation is needed to open the game.
 

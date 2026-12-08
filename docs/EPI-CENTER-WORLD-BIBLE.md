@@ -1,9 +1,22 @@
-## Current client candidate v1.0.142
+## Current client release v1.0.143
+
+This release carries the independent-audit repairs and two owner-approved canon changes. Scope: releases/v1.0.143-synopsis.md and audits/INDEPENDENT-AUDIT-2026-12-06.md.
+
+- **Starting clothing (D62, player side).** A newly created character spawns wearing an owned, removable outfit issued once: gray T-shirt, black pants, white crew socks and white tennis shoes, plus white cotton briefs (male) or a white cotton bra and panties (female). Existing saves are not changed. NPC garment records remain open.
+- **Quadruped anatomy.** Feline and canine front limbs are forelegs, not arms. Pri, Preeti, Kibbles (all variants) and Dart have four legs (two forelegs, two hind legs) and four paws: five toes on each front paw including the dewclaw, four on each hind paw. Cat claws are retractile and dog claws are not. They have no arms, hands or fingers. Questions about front paws are answered from the paw record.
+- **Interaction rules.**
+  - Speech that begins with a present NPC's name is addressed to that NPC.
+  - Typed movement and look-around actions still act while an NPC is selected.
+  - Lee states the actual form stock (none yet), the approved price ladder, register-goods prices, the services list and the approved removal/conversion fees.
+
+Deployment status is recorded in CURRENT-STATUS.md and the release summary, not in this frozen canon.
+
+## Client release v1.0.142 — historical
 
 This candidate carries the approved Repository storage/security, Room F optional-restoration removal, Room G mastered-unworn-form conversion, biomechanical outcomes, stands/chips and existing gated casino/Aiko components, together with the owner-requested interface, save/navigation and AI integration repairs. Current component scope and deferred systems are recorded in releases/v1.0.142-synopsis.md and the source-backed snapshot. Short room summaries preserve full examination; resistance highlights reflect actual availability. Eve disregards panic/bad-event reports and offers no invented rescue/security dispatch. Accepted-cat home directions use real roads and the existing open-window/fire-escape connection. Paid model failures and authored fallback are not counted as correct generated speech. This is release preparation, not deployment or a completed-whole-game statement; later deployment evidence belongs in status/handoff rather than modifying this frozen canon.
 
 <!-- current-release-profiles:begin -->
-## Source-backed profiles for v1.0.142
+## Source-backed profiles for v1.0.143
 
 | Entity | Rarity | Endurance | Fitness | Intuition | Reflexes | Willpower | Reasoning | Stability | Presence | Insight | Influence | Total |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

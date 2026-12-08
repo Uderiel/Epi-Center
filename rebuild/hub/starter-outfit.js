@@ -1,0 +1,9 @@
+/* D62 owner-approved starting outfit (2026-12-06): gray T-shirt, black pants, white cotton underwear (briefs for male; bra and panties for female), white crew socks and white tennis shoes. Owned, worn and removable; issued once at character creation, never to existing saves. */
+(function(r,f){const n=typeof module==='object'&&module.exports,a=f(...(n?['./player-clothing','./equipment-regions'].map(require):[r.EpiPlayerClothing,r.EpiEquipmentRegions]));if(n)module.exports=a;else r.EpiStarterOutfit=a;})(globalThis,function(Clothing,Regions){
+'use strict';
+function style(s){return /female/i.test(String(s.appearance?.gender||''))?'female':'male';}
+function piece(category,slot,cut,color,name,style){return {category,style,cut,color,price:0,slot,name,starter:true};}
+function pieces(s){const st=style(s),underwear=st==='female'?[piece('bra','bra','Simple cotton bra','white','White cotton bra',st),piece('underwear','underwear','Simple cotton panties','white','White cotton panties',st)]:[piece('underwear','underwear','Simple cotton briefs','white','White cotton briefs',st)];return [piece('tops','top','Crew neck · short sleeve','gray','Gray T-shirt',st),...underwear,piece('trousers','bottom','Simple pants','black','Black pants',st),piece('socks','socks','Crew socks','white','White crew socks',st),piece('shoes','shoes','Simple tennis shoes','white','White tennis shoes',st)];}
+function apply(s){if(!s?.pendingStarterOutfit)return [];delete s.pendingStarterOutfit;if(s.starterOutfit)return [];s.equipment||={};const issued=[];for(const variant of pieces(s)){const slot=Regions.slot(variant);if(s.equipment[slot])continue;const item=Clothing.issue(s,variant,{source:'starter-outfit',price:0});item.location='equipped';item.condition='clean';item.equippedAt=s.worldClock?.minutes||0;s.equipment[slot]=item.id;issued.push(item.id);}s.starterOutfit={issuedAt:new Date().toISOString(),items:issued};return issued;}
+return Object.freeze({apply,pieces});
+});

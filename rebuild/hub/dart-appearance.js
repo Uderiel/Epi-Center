@@ -13,7 +13,7 @@
     },
     "footSize": {
       "presence": "Present",
-      "count": "2",
+      "count": "4",
       "type": "Paws",
       "sizeMode": "Physical measurement",
       "sizingSystem": "Not specified",
@@ -23,8 +23,8 @@
       "width": "Medium",
       "arch": "Not applicable",
       "sole": "Paw pads",
-      "digits": "4",
-      "nails": "Claws",
+      "digits": "Custom",
+      "nails": "Custom",
       "covering": "Fur",
       "material": "Custom",
       "surfaceColour": "Custom",
@@ -32,19 +32,22 @@
       "markings": "None",
       "materialCustom": "Fur-covered biological tissue",
       "surfaceColourCustom": "Black-and-rust fur; dark paw pads",
-      "textureCustom": "Firm paw pads with short surrounding fur"
+      "textureCustom": "Firm paw pads with short surrounding fur",
+      "digitsCustom": "Five toes on each front paw, including the dewclaw; four on each hind paw",
+      "nailsCustom": "Curved non-retractile canine claws"
     },
     "legs": {
-      "count": "2",
+      "count": "4",
       "type": "Digitigrade legs",
       "length": "Average",
-      "build": "Muscular",
+      "build": "Custom",
       "covering": "Fur",
       "grooming": "Custom",
       "material": "Custom",
       "surfaceColour": "Not specified",
       "groomingCustom": "Natural short coat",
-      "materialCustom": "Fur-covered biological tissue"
+      "materialCustom": "Fur-covered biological tissue",
+      "buildCustom": "Muscular canine legs: two forelegs and two hind legs"
     },
     "hips": {
       "width": "Medium",
@@ -105,41 +108,34 @@
       "materialCustom": "Fur-covered biological tissue"
     },
     "arms": {
-      "count": "2",
-      "type": "Custom",
-      "length": "Average",
-      "muscle": "Slight",
-      "material": "Custom",
+      "count": "0",
+      "type": "Not applicable",
+      "length": "Not specified",
+      "muscle": "Not specified",
+      "material": "Not specified",
       "surfaceColour": "Not specified",
-      "grooming": "Custom",
-      "typeCustom": "Canine forelegs",
-      "groomingCustom": "Natural short coat",
-      "materialCustom": "Fur-covered biological tissue"
+      "grooming": "Not specified"
     },
     "hands": {
-      "count": "2",
-      "type": "Paws",
-      "size": "Average",
-      "width": "Average",
-      "material": "Custom",
-      "surfaceColour": "Not specified",
-      "materialCustom": "Fur-covered biological tissue"
+      "count": "0",
+      "type": "Not applicable",
+      "size": "Not specified",
+      "width": "Not specified",
+      "material": "Not specified",
+      "surfaceColour": "Not specified"
     },
     "fingers": {
-      "count": "5",
-      "length": "Short",
-      "thickness": "Average",
-      "nails": "Claws",
-      "nailLength": "Short",
-      "nailShape": "Custom",
-      "nailColour": "Custom",
+      "count": "Not applicable",
+      "length": "Not specified",
+      "thickness": "Not specified",
+      "nails": "Not applicable",
+      "nailLength": "Not specified",
+      "nailShape": "Not specified",
+      "nailColour": "Not specified",
       "nailMaterial": "Custom",
-      "material": "Custom",
+      "material": "Not specified",
       "surfaceColour": "Not specified",
-      "nailShapeCustom": "Curved canine claws; five digits include the forepaw dewclaw",
-      "nailColourCustom": "Dark",
-      "nailMaterialCustom": "Canine claw keratin",
-      "materialCustom": "Fur-covered biological tissue"
+      "nailMaterialCustom": "Not applicable; claws are recorded under feet"
     },
     "voice": {
       "neck": "Average",

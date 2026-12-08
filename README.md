@@ -1,3 +1,16 @@
+## v1.0.143 — independent audit fixes and starter outfit
+
+[Play v1.0.143](https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.143).
+
+This release fixes text routing (movement while an NPC is selected, speech addressed by name, Repository rooms and entry), adds Lee's counter answers, repairs AI appearance and context size, adds the owner-approved starting outfit and four-legged quadruped records, and corrects the version labels.
+
+- Verification: 3,753 native checks pass, and 118 of 138 browser suites pass; the 20 failures predate this release.
+- Saves: existing saves continue without a reset.
+- Backend: unchanged.
+- Scope: [release synopsis](docs/releases/v1.0.143-synopsis.md). Audit: [independent audit](docs/audits/INDEPENDENT-AUDIT-2026-12-06.md).
+
+Earlier entries below are historical.
+
 ## v1.0.142 published and publicly verified
 
 [Play v1.0.142](https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.142). The tested current Repository and repair batch is live. Verification passes3,746native checks/292suites,15public browser suites and684public file comparisons. Existing saves continue;no reset is required. Backendsource/model/auth/billing are unchanged. Scope and deferred limits:[release synopsis](docs/releases/v1.0.142-synopsis.md). Evidence:[release summary](docs/releases/v1.0.142-release-summary.json). Earlier candidate statements below are historical.
