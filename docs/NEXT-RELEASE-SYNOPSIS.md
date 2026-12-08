@@ -1,3 +1,16 @@
+## v1.0.143 — compared with public v1.0.142
+
+See `releases/v1.0.143-synopsis.md` for the item-by-item scope and verification limits. In brief:
+
+- text-routing repairs (NPC-selected movement, leading-name speech, Repository rooms and entry, Repository look-around, inventory and clothing commands);
+- Lee's native counter answers;
+- AI appearance and context-size repairs;
+- version-label correction;
+- the owner-approved D62 starting outfit;
+- owner-approved four-legged quadruped records.
+
+There are no Worker, model, authentication or billing changes. Deferred systems remain open.
+
 ## v1.0.142 published and publicly verified — 3 December 2026
 
 The Form Repository and the verified current repair batch are live from runtime commit921f70fc25fb8987122a01722c9b512583b21f56. GitHubPages run47119169501 and the existing Worker build succeeded. All684checked public runtime/art/canon files match the tested bytes,including the new frozen142Bible and preserved141copy. All15public browser suites pass with synthetic saves. No owner save reset or new paid request was used for publication. Backendsource is identical to70dcab9;auth,billing,model settings and existing bindings are unchanged.

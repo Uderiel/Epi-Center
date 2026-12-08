@@ -1,3 +1,21 @@
+## v1.0.143 release — 8 December 2026
+
+v1.0.143 is a client-only release fixing the issues found in an independent audit of v1.0.142 (`audits/INDEPENDENT-AUDIT-2026-12-06.md`), plus two owner-approved changes.
+
+- **Player-facing fixes:**
+  - typed movement works while an NPC such as Eve is selected;
+  - leading-name speech reaches the named NPC;
+  - Repository rooms and entry resolve from natural phrases;
+  - Lee gives native counter answers for stock, prices, services, fees and budget;
+  - "look around" describes the current Repository room;
+  - "check my inventory" and "what am I wearing" work by text;
+  - NPCs receive valid appearance JSON, and oversized scenes are compacted, which restores Priya's remarks while the player is a cat;
+  - stale version labels are corrected.
+- **Owner-approved D62 starting outfit:** gray T-shirt, black pants, white crew socks, white tennis shoes, plus white cotton briefs (male) or a white cotton bra and panties (female). The outfit is owned, worn, removable and issued once at creation; existing saves are unchanged.
+- **Owner-approved quadruped limbs:** Pri, Preeti, Kibbles and Dart record four legs and four paws, with no arms or hands.
+
+Verification: 3,753 native checks pass. All 138 browser suites were run: 118 pass, and the 20 failures predate this release. Scope: `releases/v1.0.143-synopsis.md`. Evidence: `releases/v1.0.143-release-summary.json`. Deployment status is recorded below this entry once verified. The Worker is unchanged (`70dcab9`).
+
 ## v1.0.142 published and publicly verified — 3 December 2026
 
 The Form Repository and the verified current repair batch are live from runtime commit921f70fc25fb8987122a01722c9b512583b21f56. GitHubPages run47119169501 and the existing Worker build succeeded. All684checked public runtime/art/canon files match the tested bytes,including the new frozen142Bible and preserved141copy. All15public browser suites pass with synthetic saves. No owner save reset or new paid request was used for publication. Backendsource is identical to70dcab9;auth,billing,model settings and existing bindings are unchanged.

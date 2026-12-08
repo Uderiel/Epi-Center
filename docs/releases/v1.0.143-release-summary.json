@@ -1,0 +1,66 @@
+{
+  "version": "1.0.143",
+  "date": "2026-12-08",
+  "type": "client-only release",
+  "scope": "docs/releases/v1.0.143-synopsis.md",
+  "audit": "docs/audits/INDEPENDENT-AUDIT-2026-12-06.md",
+  "worker": {
+    "sourceUnchangedFrom": "70dcab9",
+    "modelAuthBillingChanged": false
+  },
+  "bible": {
+    "version": "1.0.143",
+    "canonical": "docs/EPI-CENTER-WORLD-BIBLE.md",
+    "frozen": "docs/bible/v1.0.143-world-bible.md",
+    "bytes": 147151,
+    "sha256": "e1f58e345c5b6dc4d6ce0e34f5e316bace1bbf840644b8e43b6c1f4b3f6a1755"
+  },
+  "verification": {
+    "native": {
+      "command": "node scripts/verify-development.cjs",
+      "namedCases": 3753,
+      "result": "pass",
+      "record": "docs/releases/v1.0.143-tests.json"
+    },
+    "browserLocal": {
+      "suitesRun": 138,
+      "passed": 118,
+      "failed": 20,
+      "failedSuites": [
+        "browser-ai-context-inspection",
+        "browser-ai-integration",
+        "browser-burkes-foundation",
+        "browser-cat-narrative-frame",
+        "browser-charity-household",
+        "browser-continuous-dialogue",
+        "browser-footwear-regressions",
+        "browser-layla-expression",
+        "browser-lee-repository",
+        "browser-npc-followup",
+        "browser-preeti-appearance",
+        "browser-pri-appearance",
+        "browser-priya",
+        "browser-priya-cat",
+        "browser-real-repair-smoke",
+        "browser-remote-help-presence",
+        "browser-restoration",
+        "browser-tits",
+        "browser-transformation-experience",
+        "browser-virus-audit"
+      ],
+      "newFailuresVsV1_0_142Baseline": [],
+      "note": "All failures predate this release; triage in the audit document. Earlier releases gated on 15 suites only."
+    }
+  },
+  "ownerApprovals": [
+    "D62 starting outfit (2026-12-06, revised 20:39): gray T-shirt, black pants, white crew socks, white tennis shoes, white cotton briefs (male) or white cotton bra and panties (female)",
+    "Quadruped forelegs are legs, not arms: Pri, Preeti, Kibbles, Dart (2026-12-06)",
+    "Publish as v1.0.143 release (2026-12-08)"
+  ],
+  "ownerSavesUsed": false,
+  "paidRequests": 0,
+  "deployment": {
+    "status": "pending",
+    "note": "Updated after merge and public verification."
+  }
+}
