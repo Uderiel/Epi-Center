@@ -60,7 +60,21 @@
   "ownerSavesUsed": false,
   "paidRequests": 0,
   "deployment": {
-    "status": "pending",
-    "note": "Updated after merge and public verification."
+    "status": "published",
+    "mergeCommit": "c072666444f994eb4a840173888192697921e373",
+    "runtimeTreeEqualsTestedCommit": "603fc71",
+    "checkRuns": {
+      "build": "success",
+      "deploy": "success",
+      "report-build-status": "success",
+      "Workers Builds: epi-center-ai": "success"
+    },
+    "deployedAtUTC": "2026-12-08T09:14:20Z",
+    "publicChecks": [
+      "title screen serves v1.0.143 label",
+      "rebuild/hub/starter-outfit.js is served with the approved garments",
+      "docs/releases/v1.0.143-bible-integrity.json is served with sha256 e1f58e34\u20261755 and 147151 bytes"
+    ],
+    "limits": "The release environment's shell could not reach github.io, so the full byte-for-byte public file comparison used in earlier releases was not run; public spot checks used a page fetcher. The merged tree is identical to the tested commit. Live AI dialogue requires the owner's access code and was not play-tested."
   }
 }

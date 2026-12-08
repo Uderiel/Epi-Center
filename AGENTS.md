@@ -1,6 +1,6 @@
 ## Current release — v1.0.143 on 8 December 2026
 
-v1.0.143 fixes the issues found in an independent audit of v1.0.142 (`docs/audits/INDEPENDENT-AUDIT-2026-12-06.md`) and ships owner-approved changes. Scope: `docs/releases/v1.0.143-synopsis.md`. Evidence: `docs/releases/v1.0.143-release-summary.json`. Frozen World Bibles 142, 141 and 143 are integrity-protected; do not rewrite them to add deployment status. The Worker source is unchanged (`70dcab9`).
+v1.0.143 fixes the issues found in an independent audit of v1.0.142 (`docs/audits/INDEPENDENT-AUDIT-2026-12-06.md`) and ships owner-approved changes. Scope: `docs/releases/v1.0.143-synopsis.md`. Evidence: `docs/releases/v1.0.143-release-summary.json`. Frozen World Bibles 142, 141 and 143 are integrity-protected; do not rewrite them to add deployment status. The Worker source is unchanged (`70dcab9`). **Published 2026-12-08** as merge commit `c072666`; deployment record is in the release summary.
 
 Binding outcomes of this release (do not regress):
 

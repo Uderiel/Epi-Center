@@ -1,3 +1,15 @@
+## v1.0.143 published — 8 December 2026
+
+Merge commit `c072666` is live on GitHub Pages. Its tree is identical to the tested commit `603fc71`. The build, deploy, report and Workers check runs all succeeded at 09:14 UTC.
+
+Public spot checks passed:
+
+- the title screen shows v1.0.143;
+- the new `starter-outfit.js` is served;
+- the v1.0.143 Bible integrity manifest is served with the frozen hash.
+
+Limits: the full byte-for-byte public file comparison could not be run from this environment, and live AI dialogue was not play-tested. Evidence: `releases/v1.0.143-release-summary.json`.
+
 ## v1.0.143 release — 8 December 2026
 
 v1.0.143 is a client-only release fixing the issues found in an independent audit of v1.0.142 (`audits/INDEPENDENT-AUDIT-2026-12-06.md`), plus two owner-approved changes.
