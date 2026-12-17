@@ -1,3 +1,13 @@
+## v1.0.144 — Pet Boutique · published 17 December 2026
+
+[Play v1.0.144](https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.144)
+
+The Pet Boutique is live with 47 starting animals, supplier restocks, staff, sales, boarding, grooming, treatment and private habitat services. The storefront and all eight rooms use daytime and nighttime artwork selected by the game clock.
+
+GitHub Pages [deployed the client](https://github.com/Uderiel/Epi-Center/actions/runs/50096779331) from `4114e6ad10d042f823d15b61f1cabce6173b5744`. All 642 checked public files matched the release manifest, including all 18 new location images and the canonical and frozen World Bible. The live site passed 36 room and storefront viewer checks and 36 startup, navigation and reload checks across desktop and phone.
+
+Local verification passed 4,671 native checks in 361 suites. The wider 138-suite browser matrix from v1.0.143 was not repeated. No paid AI test ran. This client release leaves the worker unchanged. Earlier candidate notes below describe predeployment status.
+
 ## v1.0.143 — independent audit fixes and starter outfit
 
 [Play v1.0.143](https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.143).

@@ -1,8 +1,8 @@
 {
   "version": "1.0.144",
   "baseline": "879b795b1e2ebd6794566f063aed737684fcfa26",
-  "state": "Predeployment verification for the approved v1.0.144 client. See publication record for live status.",
-  "published": false,
+  "state": "Published and checked on GitHub Pages",
+  "published": true,
   "scope": "docs/releases/v1.0.144-synopsis.md",
   "clientManifest": "docs/releases/v1.0.144-client-manifest.json",
   "clientFiles": 642,
@@ -547,7 +547,26 @@
         }
       ]
     },
-    "scope": "Final client native, image and in-game room checks. Selected release and supplier walkthroughs on the preceding build before adding artwork. Full browser matrix not repeated."
+    "scope": "Final client native, image and in-game room checks. Selected release and supplier walkthroughs on the preceding build before adding artwork. Full browser matrix not repeated.",
+    "deployment": {
+      "commit": "4114e6ad10d042f823d15b61f1cabce6173b5744",
+      "run": 50096779331,
+      "title": "https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.144",
+      "matched": 642,
+      "artworkBrowser": 36,
+      "smoke": 36,
+      "errors": 0,
+      "newPaidRequests": 0,
+      "ownerSavesUsed": false,
+      "build": {
+        "commit": "4114e6ad10d042f823d15b61f1cabce6173b5744",
+        "error": {
+          "message": null
+        },
+        "status": "built",
+        "updated_at": "2026-12-17T16:09:45Z"
+      }
+    }
   },
   "limits": [
     "Disposable test saves and local browser sessions. No public site checks or new live provider calls.",

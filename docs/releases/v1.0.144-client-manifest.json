@@ -1,8 +1,8 @@
 {
   "version": "1.0.144",
   "baseline": "879b795b1e2ebd6794566f063aed737684fcfa26",
-  "local": true,
-  "published": false,
+  "local": false,
+  "published": true,
   "workerUnchanged": true,
   "files": 642,
   "new": 121,
@@ -856,5 +856,6 @@
     "rebuild/hub/technology-products.js",
     "rebuild/hub/tits.js",
     "rebuild/title-screen/index.html"
-  ]
+  ],
+  "runtimeCommit": "4114e6ad10d042f823d15b61f1cabce6173b5744"
 }
