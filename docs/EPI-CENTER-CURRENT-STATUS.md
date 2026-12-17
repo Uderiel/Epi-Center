@@ -1,3 +1,30 @@
+## v1.0.144 release · Pet Boutique day and night artwork
+
+The storefront and Rooms A–H now have 18 approved 1100 × 733 images. The location header and full-size viewer select the current room. Day begins at 07:00 and night begins at 19:00. Room H illustrates one woodland configuration. The illustration does not change room access, inventory, animal presence or any service rule.
+
+Final local checks passed 4,671 named cases in 361 native suites, all 18 artwork exports and 36 in-game desktop and phone views with the full-size viewer. The 15 browser suites and 58 focused checks below preceded artwork integration. The client comparison now covers 642 files. The release keeps the v1.0.143 AI worker unchanged. Earlier counts and status entries below are historical.
+
+## v1.0.144 local publication candidate · adult supplier intake
+
+This checkpoint supersedes the earlier proposal to review adult stock. The approved change is implemented. The 47 starting animals and earlier purchases retain their profiles. Fifteen of the eighteen stock types have an eligible initial Room H partner for a suitable adult form. The other three can now become available through a funded delivery following a vacancy. This does not guarantee a partner for every form at every visit.
+
+Painted turtles arrive at 96 months, koi at 60 months and neon tetras at 18 months. I selected alternating female and male deliveries by species, starting with females, with six tetras per single-sex shoal. Existing purchase prices and Room G effects are unchanged. New animals get distinct names, profiles and receipt-linked identities. Reloading the game or presenting a receipt twice does not add extra animals.
+
+The tested local candidate combines the Boutique work with public v1.0.143 at `879b795b1e2ebd6794566f063aed737684fcfa26`. It includes a correction to quoted payment routing at the Form Repository. The v1.0.142 authoring tree alone would omit published changes. This candidate is ready under the checks below. No publication or deployment has occurred.
+
+- 4,661 named native checks in 360 suites passed. Syntax, script references, worker source comparison and the frozen World Bible passed verification.
+- All 15 selected browser suites passed after corrections and retries. Separately, desktop and phone passed 36 smoke checks, 10 purchase and delivery checks and 12 eligibility checks.
+- The delivery walkthrough used a disposable save, the actual register, handover, freight clock, staff receipt and reload. The test supplied the matching adult form. Paid generation, deployed-site tests and the prior 138-suite browser matrix were outside this run. That matrix recorded 20 failures on v1.0.143.
+- Release evidence in the candidate includes `docs/releases/v1.0.144-release-summary.json`, `v1.0.144-tests.json`, `v1.0.144-client-manifest.json` and `v1.0.144-bible-integrity.json`.
+
+## Local candidate v1.0.144 · Pet Boutique
+
+This candidate retains v1.0.143 as its published baseline. It adds the local Boutique work including staff and portraits, retail equipment, habitat care, registration and the adoption gallery, boarding, grooming, laundry, clinical visits, the care bot, Room H appointments, offspring and voluntary sales. Related changes include schedules, dialogue, inventory, freight, custody, the Technology Center catalogue and supporting civilian and household systems. No new combat attributes or treatment rates apply to supplier arrivals.
+
+Supplier deliveries for completed sales can now bring adult painted turtles, neon tetra shoals and koi. New groups alternate confirmed sex within each species, starting with females. A shoal stays together as six fish of the same sex. New names, profile details, intake ages and ownership persist through saves. Existing stock and purchased pets retain their records. Partner selection and clinical checks apply to the new arrivals. No replenishment is triggered by viewing a profile.
+
+The initial 47 animals are unchanged. The new adults only arrive through funded freight for a vacancy. Existing shop limits, prices, habitat requirements and appointment checks still apply. This is a local release candidate. Publication, deployment verification and live-provider acceptance are separate.
+
 ## v1.0.140 published and publicly verified
 
 [Play v1.0.140](https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.140). Runtime commit `200df83ace5b892ad7f709f73d968d29edcce129` is published on main and rebuild/1.0-foundations; GitHub Pages run45375274451 succeeded. All276 compared public runtime, portrait, repair/canon and changelog files match the release. Current and frozen World Bible match SHA256`3913b78f91a0a5b347a2f61cc3810739ceaebc217b6f9e8587c89d9f3e137803`. Final verification passes2,493 cases/177 suites, plus19 local and19 public browser suites with136 checks each.

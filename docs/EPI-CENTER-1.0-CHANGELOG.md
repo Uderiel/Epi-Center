@@ -1,3 +1,42 @@
+## v1.0.144 release · Pet Boutique day and night artwork
+
+The storefront and Rooms A–H now have 18 approved 1100 × 733 images. The location header and full-size viewer select the current room. Day begins at 07:00 and night begins at 19:00. Room H illustrates one woodland configuration. The illustration does not change room access, inventory, animal presence or any service rule.
+
+Final local checks passed 4,671 named cases in 361 native suites, all 18 artwork exports and 36 in-game desktop and phone views with the full-size viewer. The 15 browser suites and 58 focused checks below preceded artwork integration. The client comparison now covers 642 files. The release keeps the v1.0.143 AI worker unchanged. Earlier counts and status entries below are historical.
+
+## v1.0.144 local publication candidate · adult supplier intake
+
+This checkpoint supersedes the earlier proposal to review adult stock. The approved change is implemented. The 47 starting animals and earlier purchases retain their profiles. Fifteen of the eighteen stock types have an eligible initial Room H partner for a suitable adult form. The other three can now become available through a funded delivery following a vacancy. This does not guarantee a partner for every form at every visit.
+
+Painted turtles arrive at 96 months, koi at 60 months and neon tetras at 18 months. I selected alternating female and male deliveries by species, starting with females, with six tetras per single-sex shoal. Existing purchase prices and Room G effects are unchanged. New animals get distinct names, profiles and receipt-linked identities. Reloading the game or presenting a receipt twice does not add extra animals.
+
+The tested local candidate combines the Boutique work with public v1.0.143 at `879b795b1e2ebd6794566f063aed737684fcfa26`. It includes a correction to quoted payment routing at the Form Repository. The v1.0.142 authoring tree alone would omit published changes. This candidate is ready under the checks below. No publication or deployment has occurred.
+
+- 4,661 named native checks in 360 suites passed. Syntax, script references, worker source comparison and the frozen World Bible passed verification.
+- All 15 selected browser suites passed after corrections and retries. Separately, desktop and phone passed 36 smoke checks, 10 purchase and delivery checks and 12 eligibility checks.
+- The delivery walkthrough used a disposable save, the actual register, handover, freight clock, staff receipt and reload. The test supplied the matching adult form. Paid generation, deployed-site tests and the prior 138-suite browser matrix were outside this run. That matrix recorded 20 failures on v1.0.143.
+- Release evidence in the candidate includes `docs/releases/v1.0.144-release-summary.json`, `v1.0.144-tests.json`, `v1.0.144-client-manifest.json` and `v1.0.144-bible-integrity.json`.
+
+### Changes since public v1.0.143
+
+- Room A has 47 starting animals, 11 categories, 18 stock types, individual records, display rotations, compatible habitats and a separately priced pond kit.
+- Rooms B and C handle registration, paid handover, cancellation, custody, the adoption gallery, seller offers and funded supplier intake. Companion groups travel together. The new adult arrivals replace vacancies without rewriting older records.
+- Room D connects the customer and staff routes. Room E supports guest boarding, meals, exercise, routine kennel care and nurse escalation.
+- Room F provides grooming, cleanup and linen rotation. Room G supplies Trixie’s procedures, timed effects, sedation and monitored recovery.
+- Room H uses the current animal or form, compatible adult partners and actual active treatment effects. Appointments, offspring and voluntary transfers retain persistent animal identities.
+- Sal, Terrence, Trixie and the nurse bot have their local portraits and service roles. Related work covers staff schedules, relationships, dialogue, appearance, clothing and ownership.
+- Other local changes cover the Technology Center catalogue, pet equipment, store conduct, pet routines, existing form and collar behavior, household supplies, commerce, freight, navigation and civilian encounters. The client manifest supplies the file-level comparison.
+- The combined client retains the v1.0.143 starter outfit and conversation behavior. A Repository fee inquiry no longer intercepts the direct instruction to charge the quoted amount. The existing payment controller checks the appointment and handles the debit.
+- The AI worker, model, authentication and billing code match v1.0.143. Residential layouts and pond installation remain deferred.
+
+## Local candidate v1.0.144 · Pet Boutique
+
+This candidate retains v1.0.143 as its published baseline. It adds the local Boutique work including staff and portraits, retail equipment, habitat care, registration and the adoption gallery, boarding, grooming, laundry, clinical visits, the care bot, Room H appointments, offspring and voluntary sales. Related changes include schedules, dialogue, inventory, freight, custody, the Technology Center catalogue and supporting civilian and household systems. No new combat attributes or treatment rates apply to supplier arrivals.
+
+Supplier deliveries for completed sales can now bring adult painted turtles, neon tetra shoals and koi. New groups alternate confirmed sex within each species, starting with females. A shoal stays together as six fish of the same sex. New names, profile details, intake ages and ownership persist through saves. Existing stock and purchased pets retain their records. Partner selection and clinical checks apply to the new arrivals. No replenishment is triggered by viewing a profile.
+
+The initial 47 animals are unchanged. The new adults only arrive through funded freight for a vacancy. Existing shop limits, prices, habitat requirements and appointment checks still apply. This is a local release candidate. Publication, deployment verification and live-provider acceptance are separate.
+
 ## v1.0.143 published — 8 December 2026
 
 Merge commit `c072666` is live on GitHub Pages. Its tree is identical to the tested commit `603fc71`. The build, deploy, report and Workers check runs all succeeded at 09:14 UTC.
@@ -27,6 +66,14 @@ v1.0.143 is a client-only release fixing the issues found in an independent audi
 - **Owner-approved quadruped limbs:** Pri, Preeti, Kibbles and Dart record four legs and four paws, with no arms or hands.
 
 Verification: 3,753 native checks pass. All 138 browser suites were run: 118 pass, and the 20 failures predate this release. Scope: `releases/v1.0.143-synopsis.md`. Evidence: `releases/v1.0.143-release-summary.json`. Deployment status is recorded below this entry once verified. The Worker is unchanged (`70dcab9`).
+
+## v1.0.142 published and publicly verified — 3 December 2026
+
+The Form Repository and the verified current repair batch are live from runtime commit921f70fc25fb8987122a01722c9b512583b21f56. GitHubPages run47119169501 and the existing Worker build succeeded. All684checked public runtime/art/canon files match the tested bytes,including the new frozen142Bible and preserved141copy. All15public browser suites pass with synthetic saves. No owner save reset or new paid request was used for publication. Backendsource is identical to70dcab9;auth,billing,model settings and existing bindings are unchanged.
+
+The verified local source passes3,746native checks across292suites. Actual freshPriyadeparture and retained validNadiadelivery remain distinct from controlled public dialogue replay. Core release scope:RepositoryD/E storage/security,F optional-restoration removal,G conversion and observer narration,stand/chip systems,day/night headers,brief room summaries,green available-resistance cue,compact menus,save recovery,checkout/navigation,connected catwindow access and AI context/role/formatter/factual repairs. Existing gated stock/economy/task-source/deferred-content limits and artwork-review status remain in the synopsis;no whole-game or arbitrary-AI correctness claim.
+
+Current release record:releases/v1.0.142-release-summary.json. Public evidence:verification/release-1.0.142/. The verified rollback parent is70dcab9269605b339c6637ef4cbfbc784f163e38. Earlier candidate/preparation sections below are historical and do not describe current publication status. Reload the existing game;no save reset is required.
 
 ## v1.0.142 published and publicly verified — 3 December 2026
 

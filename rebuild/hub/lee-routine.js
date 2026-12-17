@@ -6,6 +6,7 @@ function record(s,event){if(event?.resolved!==true)throw Error('Security observa
 function queueUpdate(s,update,{resolved=false}={}){if(!resolved||typeof update?.id!=='string'||!update.id||typeof update.version!=='string'||!update.version)throw Error('Queue an actual available in-game security update.');const q=security(s);if(q.updates[update.id])return q.updates[update.id];return q.updates[update.id]={id:update.id,version:update.version,status:'available'};}
 function tick(s,to=get('./world-clock','EpiWorldClock').ensure(s).minutes){const q=s.world?.formRepository,n=q?.staff?.lee;if(!n)return [];const x=q.routine||={lastMinute:to,rotation:0,history:[],reviewedAccessThrough:0,reviewedFootageThrough:0};if(to<=x.lastMinute)return [];const sec=security(s),Q=get('./form-repository','EpiFormRepository'),B=get('./lee-belongings','EpiLeeBelongings'),out=[];
 for(let at=Math.floor(x.lastMinute)+1;at<=Math.floor(to);at++){
+ get('./repository-income','EpiRepositoryIncome').observeWork(s,'lee',at,!!n.working);
  if(['responding','assisting','returning'].includes(q.backup?.status)){x.status='backup';continue;}
  if(!n.present||!n.working||n.location!==Q.id||n.absence){x.status='absent';continue;}
  const customers=Q.inside(s)&&q.room==='C'||(s.world?.localPlayers||[]).some(p=>p.present&&p.space===Q.id+':C'),feeding=Object.values(s.world?.arousalFeeding||{}).some(f=>f.active?.npcId===Q.who&&f.active.at<=at&&at<=f.active.until);

@@ -1,3 +1,11 @@
+## Local candidate v1.0.144 · Pet Boutique
+
+This candidate retains v1.0.143 as its published baseline. It adds the local Boutique work including staff and portraits, retail equipment, habitat care, registration and the adoption gallery, boarding, grooming, laundry, clinical visits, the care bot, Room H appointments, offspring and voluntary sales. Related changes include schedules, dialogue, inventory, freight, custody, the Technology Center catalogue and supporting civilian and household systems. No new combat attributes or treatment rates apply to supplier arrivals.
+
+Supplier deliveries for completed sales can now bring adult painted turtles, neon tetra shoals and koi. New groups alternate confirmed sex within each species, starting with females. A shoal stays together as six fish of the same sex. New names, profile details, intake ages and ownership persist through saves. Existing stock and purchased pets retain their records. Partner selection and clinical checks apply to the new arrivals. No replenishment is triggered by viewing a profile.
+
+The initial 47 animals are unchanged. The new adults only arrive through funded freight for a vacancy. Existing shop limits, prices, habitat requirements and appointment checks still apply. This is a local release candidate. Publication, deployment verification and live-provider acceptance are separate.
+
 ## Current client release v1.0.143
 
 This release carries the independent-audit repairs and two owner-approved canon changes. Scope: releases/v1.0.143-synopsis.md and audits/INDEPENDENT-AUDIT-2026-12-06.md.
@@ -16,7 +24,7 @@ Deployment status is recorded in CURRENT-STATUS.md and the release summary, not 
 This candidate carries the approved Repository storage/security, Room F optional-restoration removal, Room G mastered-unworn-form conversion, biomechanical outcomes, stands/chips and existing gated casino/Aiko components, together with the owner-requested interface, save/navigation and AI integration repairs. Current component scope and deferred systems are recorded in releases/v1.0.142-synopsis.md and the source-backed snapshot. Short room summaries preserve full examination; resistance highlights reflect actual availability. Eve disregards panic/bad-event reports and offers no invented rescue/security dispatch. Accepted-cat home directions use real roads and the existing open-window/fire-escape connection. Paid model failures and authored fallback are not counted as correct generated speech. This is release preparation, not deployment or a completed-whole-game statement; later deployment evidence belongs in status/handoff rather than modifying this frozen canon.
 
 <!-- current-release-profiles:begin -->
-## Source-backed profiles for v1.0.143
+## Source-backed profiles for v1.0.144
 
 | Entity | Rarity | Endurance | Fitness | Intuition | Reflexes | Willpower | Reasoning | Stability | Presence | Insight | Influence | Total |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

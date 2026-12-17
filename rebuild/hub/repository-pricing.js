@@ -20,6 +20,8 @@ function serviceEstimate(s,service,rarity,{formId=null,to=null}={}){const baseGo
 function conversionOutcomeEstimate(s,formId,to,rarity){const result=get('./form-conversion-outcome','EpiFormConversionOutcome').preview(s,formId,to);if(result.rarity!==rarity)throw Error('Use the actual owned form rarity for its conversion estimate.');return result;}
 function serviceFeeReply(s,raw,{service=null}={}){
  const input=get('./roleplay-input','EpiRoleplayInput').parse(String(raw||''));if(!input.expressed||input.privateNarration)return null;
+ // An explicit payment order belongs to the guarded service controller.
+ if(/^(?:please[, ]+)?charge me(?: (?:the (?:quoted |agreed )?(?:amount|price|fee)|for (?:the )?(?:removal|conversion)))?(?:[, ]+please)?[.!]?$/i.test(input.expressed.trim()))return null;
  const q=input.expressed.toLowerCase();if(!/\b(?:prices?|costs?|fees?|charges?|rates?|how much|how long|duration|time|mastery|tiers?|upgrades?|xp|experience|refunds?|weight|weigh|heavier|core)\b/.test(q))return null;
  const asksRemoval=/\b(?:remov(?:al|e)s?|curs(?:ed|e))\b/.test(q),asksConversion=/\b(?:convert(?:ed|ing|s)?|conversions?|biological|biomechanical|cybernetic)\b/.test(q);
  const kinds=asksRemoval||asksConversion?[...(asksRemoval?['removal']:[]),...(asksConversion?['conversion']:[])]:service?[service]:/\bservices?\b/.test(q)?['removal','conversion']:[];if(!kinds.length)return null;

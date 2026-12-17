@@ -1,3 +1,26 @@
+Current full baseline: [NPC-AUTHORING-BASELINE.md](NPC-AUTHORING-BASELINE.md), version `npc-authoring-2026-12-04-r1`. Use the shared card's current states; earlier completion counts are historical.
+
+## Owner-approved relationship batch and corrected supplements — 4 December 2026
+
+The owner accepts the initial spoken batch (“No, that’s fine”) and the corrected courtship/private-affection/ending supplements (“No, except” that Richard and the shared template also need consistent coverage). Their consistency correction does not reject Priya's proposed character traits.
+
+- Giving affection: steady presence, thoughtful listening and low-key physical closeness whose pace/limits she controls.
+- Receiving appreciation: quiet, sincere appreciation rather than a performative response.
+- Public affection: minimal and deliberate; hand-holding or brief touch, nothing showy. No generic public kiss permission was supplied.
+- Pulling back: when pressured to perform emotionally or when her boundaries are pushed.
+- Repair: takes time to reflect, then returns with clear words and a calm tone; apology still does not erase an event automatically.
+- Dates: calm spaces with good conversation, such as a quiet café or a walk.
+- Gifts: practical or meaningful items chosen with care, not flashy. Existing authored crystal preference and actual shared reward/transfer rules remain; no new item reward is invented.
+- Courtship supplement: slow, cautious and intentional; looks for respect and reliability before opening up. Her established warm, strongly teasing private voice remains; caution concerns emotional progression, not a wholesale shy-personality rewrite or a numerical test.
+- Private-affection supplement: warm, steady and measured; closeness grows through trust rather than intensity. No unspoken cuddling/kissing scenario is added.
+- Ending supplement: she ends a relationship clearly and privately, prioritizing safety and clarity rather than public scenes. This is the approved general ending style; do not impose an additional unapproved receiving-a-breakup scenario questionnaire.
+
+These are approved character facts. They do not change dating thresholds, identity recognition, the cat-route date/kiss timing, access/physical-contact permissions, scored consequences or actual action controllers. The record distinguishes invitation rejection from the approved general relationship-ending style. No overall NPC or playable-romance completion is claimed.
+
+## Shared relationship detail review —3December2026
+
+This character uses the same twelve-field relationship review as the other applicable characters: [RELATIONSHIP-AUTHORING-COVERAGE.md](RELATIONSHIP-AUTHORING-COVERAGE.md), card `npc:priya` in `audits/RELATIONSHIP-AUTHORING-COVERAGE.json`. Prior owner answers below remain authoritative. The card separates recovered answers, partial/unknown fields and proposals for review; it does not activate missing romance/contact/date mechanics or approve new traits. Applicability: Conventional dating plus distinct existing completed-cat exception.
+
 ## v1.0.105 implementation update
 
 The approved first cat/daily-life package is implemented; see [current implementation and limits](PRIYA-CAT-IMPLEMENTATION.md) and [acceptance checklist](V1.0.105-OWNER-ACCEPTANCE.md). Earlier draft/deferred statements below describe previous checkpoints. Publication evidence belongs in CURRENT-STATUS.md.

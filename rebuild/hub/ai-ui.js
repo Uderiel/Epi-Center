@@ -11,7 +11,8 @@ let aiInputText='',aiBusy=0,aiStatus='AI is off until a private backend is conne
 const aiPendingEntries=new Set();
 const aiActorPending=new Set();
 function aiMechanicalReceipt(text){return /\b(?:d20|d50)\b|\b(?:gold|XP|EXP|health|stamina|resolve|influence|arousal|relationship|mastery)\b[^.!?\n]{0,40}(?:\d|→)|\b\d+\s*(?:gold|XP|EXP)\b/i.test(text||'');}
-function aiFeedText(entry){
+function aiFeedText(entry){if(save.settings?.aiEnabled&&aiPendingEntries.has(entry))return 'Composing a response…';if(typeof EpiAnimalComprehension!=='undefined'){EpiAnimalComprehension.stamp(save,entry);const raw=aiFeedRawText(entry),gesture=entry.aiGenerated&&entry.recognitionGesture?entry.recognitionGesture+'\n\n':'';return gesture&&raw.startsWith(gesture)?gesture+EpiAnimalComprehension.present(entry,raw.slice(gesture.length)):EpiAnimalComprehension.present(entry,raw);}return aiFeedRawText(entry);}
+function aiFeedRawText(entry){
  if(EpiAIContext.isPlayerEntry(entry))return typeof EpiPlayerFeed!=='undefined'?EpiPlayerFeed.text(entry):entry.presentationText??entry.inputText??entry.canonicalText??entry.text??'';
  if(save.settings?.aiEnabled&&aiPendingEntries.has(entry))return 'Composing a response…';
  if(entry.virusMilestone&&entry.aiGenerated&&typeof EpiTransformationHistory!=='undefined'&&EpiTransformationHistory.narrationIssues(save,entry.virusMilestone,entry.text).length)return entry.aiResultText||entry.canonicalText||('Stage '+entry.virusMilestone+' / 14 · '+EpiTransformationHistory.text(save,entry.virusMilestone));
@@ -30,7 +31,7 @@ function aiGameResultDetails(entry){
  const summary=document.createElement('summary');
  summary.textContent='Game result';
  const text=document.createElement('div');
- text.textContent=EpiWorldClock.formatText(result);
+ text.textContent=EpiWorldClock.formatText(EpiAnimalComprehension.present(entry,result));
  details.append(summary,text);
  return details;
 }

@@ -1,3 +1,24 @@
+## v1.0.144 local publication candidate · adult supplier intake
+
+This checkpoint supersedes the earlier proposal to review adult stock. The approved change is implemented. The 47 starting animals and earlier purchases retain their profiles. Fifteen of the eighteen stock types have an eligible initial Room H partner for a suitable adult form. The other three can now become available through a funded delivery following a vacancy. This does not guarantee a partner for every form at every visit.
+
+Painted turtles arrive at 96 months, koi at 60 months and neon tetras at 18 months. I selected alternating female and male deliveries by species, starting with females, with six tetras per single-sex shoal. Existing purchase prices and Room G effects are unchanged. New animals get distinct names, profiles and receipt-linked identities. Reloading the game or presenting a receipt twice does not add extra animals.
+
+The tested local candidate combines the Boutique work with public v1.0.143 at `879b795b1e2ebd6794566f063aed737684fcfa26`. It includes a correction to quoted payment routing at the Form Repository. The v1.0.142 authoring tree alone would omit published changes. This candidate is ready under the checks below. No publication or deployment has occurred.
+
+- 4,661 named native checks in 360 suites passed. Syntax, script references, worker source comparison and the frozen World Bible passed verification.
+- All 15 selected browser suites passed after corrections and retries. Separately, desktop and phone passed 36 smoke checks, 10 purchase and delivery checks and 12 eligibility checks.
+- The delivery walkthrough used a disposable save, the actual register, handover, freight clock, staff receipt and reload. The test supplied the matching adult form. Paid generation, deployed-site tests and the prior 138-suite browser matrix were outside this run. That matrix recorded 20 failures on v1.0.143.
+- Release evidence in the candidate includes `docs/releases/v1.0.144-release-summary.json`, `v1.0.144-tests.json`, `v1.0.144-client-manifest.json` and `v1.0.144-bible-integrity.json`.
+
+## Local candidate v1.0.144 · Pet Boutique
+
+This candidate retains v1.0.143 as its published baseline. It adds the local Boutique work including staff and portraits, retail equipment, habitat care, registration and the adoption gallery, boarding, grooming, laundry, clinical visits, the care bot, Room H appointments, offspring and voluntary sales. Related changes include schedules, dialogue, inventory, freight, custody, the Technology Center catalogue and supporting civilian and household systems. No new combat attributes or treatment rates apply to supplier arrivals.
+
+Supplier deliveries for completed sales can now bring adult painted turtles, neon tetra shoals and koi. New groups alternate confirmed sex within each species, starting with females. A shoal stays together as six fish of the same sex. New names, profile details, intake ages and ownership persist through saves. Existing stock and purchased pets retain their records. Partner selection and clinical checks apply to the new arrivals. No replenishment is triggered by viewing a profile.
+
+The initial 47 animals are unchanged. The new adults only arrive through funded freight for a vacancy. Existing shop limits, prices, habitat requirements and appointment checks still apply. This is a local release candidate. Publication, deployment verification and live-provider acceptance are separate.
+
 ## v1.0.142 candidate presentation clarification
 
 The resistance drawer is highlighted green only when the existing native resistance action is currently available, including the existing desperate-resistance case with positive Resolve. Rendering the cue does not roll resistance or spend Resolve. Zero Resolve, mastery or permanent binding clears availability according to the existing controller. No combat allocation, roll formula, cooldown, binding or mastery rule is changed by the highlight. Full resistance and entity rules below remain authoritative.

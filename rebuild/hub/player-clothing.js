@@ -3,6 +3,7 @@
 'use strict';let authority=null;const custodySources=new Map();
 function casinoItemGuard(s,id,record,action){const Casino=typeof module==='object'&&module.exports?require('./aiko-casino-contract'):globalThis.EpiAikoCasinoContract;for(const candidate of [record,s.itemDefinitions?.[id],s.playerClothing?.items?.[id]])Casino?.assertPlayerAction(id,candidate,action,s);}
 function registerCustodySource(id,adapter){custodySources.set(id,adapter);}
+function npcWardrobe(s,id,options={}){const adapter=custodySources.get(String(id||'').replace(/^npc:/,''));return typeof adapter?.npcContext==='function'?adapter.npcContext(s,options):null;}
 function borrowed(s,id){for(const a of custodySources.values()){const item=a.items(s)?.[id];if(item)return {item,adapter:a};}return null;}
 function garment(s,id){return state(s).items[id]||borrowed(s,id)?.item;}
 function permitted(s,item,remove=false){if(!remove&&item&&item.owner!==R.player(s)&&!borrowed(s,item.id)?.adapter.institutional){const owner=String(item.owner||'').startsWith('npc:')?item.owner:'npc:'+String(item.owner||'');(typeof module==='object'&&module.exports?require('./bimbo-virus-policy'):globalThis.EpiBimboVirusPolicy).guardSharedItem(s,owner,{...item,kind:'clothing'});}return item?.owner===R.player(s)||!!item&&((remove&&item.holder===R.player(s))||borrowed(s,item.id)?.adapter.authorized(s,item));}
@@ -19,4 +20,4 @@ function unequip(s,id){casinoItemGuard(s,id,null,'remove');const item=garment(s,
 function canDepositLaundry(s,id){const x=state(s).items[id];return !!x&&x.owner===R.player(s)&&x.location==='inventory'&&['worn','soiled'].includes(x.condition)&&x.variant.kind!=='jewelry'&&!['shoes','feet'].includes(x.slot)&&humanoid(s)&&E.inside(s)&&s.world.applewood.room==='bedroom';}
 function depositLaundry(s,id){if(!canDepositLaundry(s,id))throw Error('Carry your dirty garment to the existing bedroom hamper in Unit 3C.');authority?.(s,'household-laundry');return H.laundry(s,'deposit-owned',id);}
 function body(s,base){if(F.capabilities(s).posture!=='humanoid')return base;const worn=list(s).filter(x=>x.location==='equipped'&&Object.values(s.equipment||{}).includes(x.id));return worn.length?{...base,clothing:worn.map(x=>x.name).join('; ')}:base;}
-return Object.freeze({registerCustodySource,garment,state,list,issue,nav,view,back,humanoid,privatePlace,equip,unequip,canDepositLaundry,depositLaundry,body,setAuthority:fn=>authority=fn});});
+return Object.freeze({registerCustodySource,npcWardrobe,garment,state,list,issue,nav,view,back,humanoid,privatePlace,equip,unequip,canDepositLaundry,depositLaundry,body,setAuthority:fn=>authority=fn});});

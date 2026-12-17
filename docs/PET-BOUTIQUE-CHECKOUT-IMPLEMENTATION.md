@@ -1,0 +1,11 @@
+# First actual Pet Boutique checkout — owner-approved50openingstock
+
+Owner:“Fifty in stock is fine.” Owner also explicitly expects Sal to order more.50is opening on-hand stock,not a lifetime sales cap. Existing retail price5gold per dog snack remains.
+
+Actual controls review quantity and quote at the real register while Sal is serving this player,then pay. Successful payment transfers that quantity to the player's existing dogTreats inventory,debits actual gold,decrements actual stock,credits till and records shared retail revenue. Stale/other-owner/remote/insufficient-funds quotes cannot charge. Reload cannot replay a paid receipt or reset depleted stock. The old snack shortcut now uses the same register/stock/ledger guards and timed UI purchase.
+
+Sal's actual on-site timed work qualifies his private earned-salary account through existing500per-worked-day policy;day-end retail profit uses existing shared ledger and actual eligible workers. Wages are system-funded and independent of sales. No historical wealth is inferred;new account tracks newly earned amounts only. Other staff are not fabricated as working. With only Sal actually working,only that recorded payee is credited;the4:3weights remain unchanged for future real employee adapters.
+
+Fabricated procurement goods cost0;actualtransport is separate. Native stock projection records missing quantities. Replenishment's automatic trigger,batch,timing and actual transport quote are not silently chosen. Ordering is required,not removed;orders must be fulfilled/received before raising on-hand stock. Current next proposal:PET-BOUTIQUE-REPLENISHMENT-PROPOSAL.md. This increment does not claim a complete delivery service or new supplier fee.
+
+Verification:work/pet-boutique-checkout/verification-summary.json.159native/7suites;12actualdesktop-phonechecks plus10sharedrosterchecks. Actual browser flow covers entry,walking register,reviewing3snacks for15gold,paying,stock50→47,player100→85,till15,reload/replay and legacyremote-bypass rejection. Native day-end settlement within browser verifies500salary+15profit credited once with no buyer debit;not a whole-world day simulation. Tests use isolated saves,no paid provider calls,owner saves or publication.

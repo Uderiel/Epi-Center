@@ -1,3 +1,22 @@
+## v1.0.144 release · Pet Boutique day and night artwork
+
+The storefront and Rooms A–H now have 18 approved 1100 × 733 images. The location header and full-size viewer select the current room. Day begins at 07:00 and night begins at 19:00. Room H illustrates one woodland configuration. The illustration does not change room access, inventory, animal presence or any service rule.
+
+Final local checks passed 4,671 named cases in 361 native suites, all 18 artwork exports and 36 in-game desktop and phone views with the full-size viewer. The 15 browser suites and 58 focused checks below preceded artwork integration. The client comparison now covers 642 files. The release keeps the v1.0.143 AI worker unchanged. Earlier counts and status entries below are historical.
+
+## v1.0.144 local publication candidate · adult supplier intake
+
+This checkpoint supersedes the earlier proposal to review adult stock. The approved change is implemented. The 47 starting animals and earlier purchases retain their profiles. Fifteen of the eighteen stock types have an eligible initial Room H partner for a suitable adult form. The other three can now become available through a funded delivery following a vacancy. This does not guarantee a partner for every form at every visit.
+
+Painted turtles arrive at 96 months, koi at 60 months and neon tetras at 18 months. I selected alternating female and male deliveries by species, starting with females, with six tetras per single-sex shoal. Existing purchase prices and Room G effects are unchanged. New animals get distinct names, profiles and receipt-linked identities. Reloading the game or presenting a receipt twice does not add extra animals.
+
+The tested local candidate combines the Boutique work with public v1.0.143 at `879b795b1e2ebd6794566f063aed737684fcfa26`. It includes a correction to quoted payment routing at the Form Repository. The v1.0.142 authoring tree alone would omit published changes. This candidate is ready under the checks below. No publication or deployment has occurred.
+
+- 4,661 named native checks in 360 suites passed. Syntax, script references, worker source comparison and the frozen World Bible passed verification.
+- All 15 selected browser suites passed after corrections and retries. Separately, desktop and phone passed 36 smoke checks, 10 purchase and delivery checks and 12 eligibility checks.
+- The delivery walkthrough used a disposable save, the actual register, handover, freight clock, staff receipt and reload. The test supplied the matching adult form. Paid generation, deployed-site tests and the prior 138-suite browser matrix were outside this run. That matrix recorded 20 failures on v1.0.143.
+- Release evidence in the candidate includes `docs/releases/v1.0.144-release-summary.json`, `v1.0.144-tests.json`, `v1.0.144-client-manifest.json` and `v1.0.144-bible-integrity.json`.
+
 ## v1.0.143 published — 8 December 2026
 
 Merge commit `c072666` is live on GitHub Pages. Its tree is identical to the tested commit `603fc71`. The build, deploy, report and Workers check runs all succeeded at 09:14 UTC.
@@ -27,6 +46,56 @@ v1.0.143 is a client-only release fixing the issues found in an independent audi
 - **Owner-approved quadruped limbs:** Pri, Preeti, Kibbles and Dart record four legs and four paws, with no arms or hands.
 
 Verification: 3,753 native checks pass. All 138 browser suites were run: 118 pass, and the 20 failures predate this release. Scope: `releases/v1.0.143-synopsis.md`. Evidence: `releases/v1.0.143-release-summary.json`. Deployment status is recorded below this entry once verified. The Worker is unchanged (`70dcab9`).
+
+## v1.0.142 published and publicly verified — 3 December 2026
+
+The Form Repository and the verified current repair batch are live from runtime commit921f70fc25fb8987122a01722c9b512583b21f56. GitHubPages run47119169501 and the existing Worker build succeeded. All684checked public runtime/art/canon files match the tested bytes,including the new frozen142Bible and preserved141copy. All15public browser suites pass with synthetic saves. No owner save reset or new paid request was used for publication. Backendsource is identical to70dcab9;auth,billing,model settings and existing bindings are unchanged.
+
+The verified local source passes3,746native checks across292suites. Actual freshPriyadeparture and retained validNadiadelivery remain distinct from controlled public dialogue replay. Core release scope:RepositoryD/E storage/security,F optional-restoration removal,G conversion and observer narration,stand/chip systems,day/night headers,brief room summaries,green available-resistance cue,compact menus,save recovery,checkout/navigation,connected catwindow access and AI context/role/formatter/factual repairs. Existing gated stock/economy/task-source/deferred-content limits and artwork-review status remain in the synopsis;no whole-game or arbitrary-AI correctness claim.
+
+Current release record:releases/v1.0.142-release-summary.json. Public evidence:verification/release-1.0.142/. The verified rollback parent is70dcab9269605b339c6637ef4cbfbc784f163e38. Earlier candidate/preparation sections below are historical and do not describe current publication status. Reload the existing game;no save reset is required.
+
+## Latest approved Richard details saved and verified locally — 4 December 2026
+
+Owner accepted final relationship-ending style and good-whiskey/understated wellmade watch preferences, then requested saving. Profile/shared review/AI context/checkpoint saved; real owned-gift transfer, existing+5, negative cases and replay/reload are verified. Evidence work/relationship-consistency/richard-final-save-verification.json:94nativecases/3suites,14browserchecks from actual completed runs. Original reload-fixture failure was corrected by persisting the actual isolated browser save rather than a separate clone; no production save/controller guard was weakened. No paid calls, owner-save use, new field/stock/price, publication or fullNPC/romance-scene completion. NPC backfill remains active; Nadia next after Richard and Priya’s approved current review.
+
+## Current template consolidation and withdrawn extra requirement — 4 December 2026
+
+NPC-AUTHORING-BASELINE.md is the single consolidated existing-requirements checklist, with machine source audits/NPC-AUTHORING-BASELINE.json. ExistingNPC12/form8/appearance24/relationship12counts and original future-review field shape are preserved. No new mandatory character categories or breakup-role scenarios are introduced. The attempted extra receiving-breakup requirement was unapproved and has been removed; its recurrence is preserved in the personal false-assurance incident, not hidden.
+
+Priya's actual initial batch and three corrected supplements are approved, saved and present in her local conversation persona. Her approved clear/private general relationship-ending style is retained; no additional breakup scenario is demanded. Richard already has courtship; his actual remaining character detail gaps are approved general ending style and specific preferred-gift evidence. Broad image-conscious gift taste and invitation rejection remain saved, without being mislabeled full coverage. Current eight-card field states are authoritative over earlier completion counts.
+
+The final verification report audits/NPC-AUTHORING-BASELINE-VERIFICATION.json records actual source/coverage/native/browser results and limits. Inventory audits/NPC-AUTHORING-BASELINE-INVENTORY.json covers the current33registered scene actors,20appearance profiles,345loaded source references and25existing local image references; file existence/dimensions are not a new visual-approval claim. This reconciliation does not implement all dating/contact/gift actions or prove permanent assistant reliability. No paid call, owner save, new artwork, frozen-Bible edit, commit, push or publication.
+
+## Consolidated template baseline and corrected character coverage — 4 December 2026
+
+Current baseline: NPC-AUTHORING-BASELINE.md and audits/NPC-AUTHORING-BASELINE.json. ExistingNPC12/form8/appearance24/relationship12counts are preserved. Actual reviewed actor/profile/asset references: audits/NPC-AUTHORING-BASELINE-INVENTORY.json. Priya's approved spoken batches are saved in PRIYA-RELATIONSHIP-BATCH-APPROVAL.md and her actual local persona; unspoken proposals were not substituted. Richard courtship was already authored, but initiating/receiving breakup behavior and specific gift evidence remain incomplete. Priya’s approved general breakup style is complete for this review; the unapproved mandatory receiving-breakup scenario has been withdrawn. The eight current cards reflect those distinctions; older “Richard12complete” statements are explicitly superseded.
+
+The existing ending field distinguishes rejected initial interest from the general relationship-ending style. A new mandatory breakup-role split was withdrawn from current cards and future starters; the source guard requires actual ending-style evidence rather than rejection-only evidence. This is coverage enforcement, not proof every personality/feature is correct. Source/native/browser evidence and practical limits are recorded in audits/NPC-AUTHORING-BASELINE-VERIFICATION.json. No paid AI call, owner-save use, artwork replacement, publication or new gameplay permission is part of this work. Remaining author decisions/runtime actions stay listed; no more serial character questions before presenting the requested consolidated baseline. The repeated false assurance is recorded once as template-false-assurance-20261204 in the personal collaboration audit, not declared permanently fixed.
+
+## Resumption correction — 3 December 2026
+
+Owner corrects the reported stopping point: “That's not where you left off, check your work.” The last substantive owner assignment was consistent relationship coverage across applicable existing characters. The assistant subsequently introduced Sal's rejection-response proposal and converted it into a waiting state; that was not a new owner decision or evidence that the broader backfill had finished. Resume the cross-character source-recovery/coverage review, preserving all Sal answers. The common twelve-field structure and bounded Lee/Aniya policy correction are locally verified; the reviewed eight cards still contain67partial/unresolved fields. Those statuses mean incomplete reviewed coverage, not proof that answers are absent from every historical source. Prepared proposals remain unapproved. Do not block this review on repeating the assistant's new Sal question. No runtime change or publication follows from this correction.
+
+## Sal combat component and shared civilian archetypes — locally verified, unpublished — 3 December 2026
+
+Owner accepted Uncommon55:Endurance6,Fitness7,Intuition5,Reflexes7,Willpower6,Reasoning6,Stability5,Presence4,Insight5,Influence4. Physical39.1percent,mental33.9percent,arousal27.0percent. The current client loads `sal-combat.js`; the approved bat adds2once only when actually equipped on a matching Fitness attack. BaseFitness stays7; attack modifier9does not add damage. Native existing pools derive health230,stamina235,resolve230,arousal100; no custom arousal-capacity rule is inferred.
+
+The existing core engine already supported all three archetypes. The civilian wrapper’s explicit mental-only check has been removed; physical/arousal turns reuse existing baseMoves and costs, with original mental checks preserved. Sal has an explicit saved-result adapter, so his combat result no longer falls through to Richard’s handler. Existing NPC save routing was already correct; this is not evidence of a shipped all-NPC health corruption bug. The old department literal-source assertion is replaced by actual per-NPC routing checks.
+
+Current-source verification passed **3,775 native checks across294suites**, **18desktop/phone browser checks**, syntax/module paths and frozen Bible checks. Receipt `sal-combat-current-all`; `work/sal-combat-wiring/verification-summary.json`. Browser testing uses the real shared combat controls and saved/reloaded explicit Sal encounter fixtures. No owner saves, paid AI calls, new stock, publication or Worker changes. Existing native economic checks also run in this full suite; prior45economic browser checks remain the earlier economic checkpoint.
+
+This is a combat component, not a finished scene NPC or boutique. Actual shop placement, register bat retrieval/custody, dialogue/AI, routine and remaining template fields still need completion. Resume the existing NPC template one unanswered field at a time. Next section3field: actual bat-use/escalation threshold; pulling it out to drive off troublemakers is established, but the point at which Sal actually strikes is not authored.
+
+## Shared economy increment — locally verified, unpublished — 3 December 2026
+
+Current local native compensation/supply/receipt changes pass **3,765 checks across293suites**, plus **45 browser checks**:26desktop/phone economic checks,18Burke purchase/preparation/item-use checks and1Friday-order/Monday-delivery/reload workflow. Source remained stable during the combined run; JavaScript/module paths and frozen Bible verification passed. Receipt: `shared-economy-current-native-browser`; actual results: `work/shared-compensation/verification-summary.json`. No owner save or paid model request was used. Nothing from this increment is committed, pushed or published.
+
+Charity/Tits manager500andlower-storestaff350use actual worked days. Richard1500,Erin900andactual ordinary office staff750are separate system wages. Existing Erin autonomous compensation and weekend multiplier remain. A real locked mask wearer doing Charity’s work qualifies Charity’s day and pays Charity’s account; the player’s prior payment agreement remains separate. Holding the mask does not qualify. Paid retail receipts feed conserving daily4:3shares after actual paid transport expenses. Zero fabricated procurement preserves customer prices, finite deliveries, stock, custody, configured transport and historical receipts. Test delivery amounts are labelled synthetic values; no new production transport price was selected.
+
+Repository real stock checkout and completed paid Anya/Spectra procedures now feed actual earnings. Pending/paused/unpaid procedures pay no service commission; the existing free voluntary Erin release remains free. Anya/Spectra receive80percent of completed paid fees;20percent remains in the Repository management account, without inventing personal allocation between co-managers. Replays/reloads cannot duplicate salary, sale profit or service payment. Existing isolated bankrolls remain separate from player money.
+
+This completes this existing-controller economic increment, not every future venue or Sal’s complete NPC. D55retains unbuilt venue adapters/bespoke rates; D65retains Sal’s Wet Lily Unit2interior; D66retains the undisclosed future Tits likeness quest. Return to Sal’s existing12section template, one substantive missing field at a time. No new publication or Worker change is part of this increment.
 
 ## v1.0.142 published and publicly verified — 3 December 2026
 

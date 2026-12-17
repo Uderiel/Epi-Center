@@ -1,3 +1,7 @@
+## Consolidated review baseline — 4 December 2026
+
+Use [NPC-AUTHORING-BASELINE.md](NPC-AUTHORING-BASELINE.md), machine record `audits/NPC-AUTHORING-BASELINE.json`, for the complete current review before asking more character questions. ExistingNPC12/form8/appearance24/relationship12counts remain. Courtship/courting was already required; refused interest and the approved general relationship-ending style must be distinguished; no mandatory initiating/receiving scenario split is added. No silent extra categories or completed-by-heading claims. Preserve known answers; later reusable changes require an explicit version/reason/affected-record review in one batch.
+
 ## Natural-language baseline — owner2026-12-02
 
 Natural-language compatibility and contextual follow-ups are mandatory considerations for EVERY new/revised interaction,including AI-off play. Menu and text routes share real controllers;players must not need exact hidden commands. Read NATURAL-LANGUAGE-INTERACTION-CONTRACT.md. Supply ordinary paraphrases,polite request questions,contextual pronouns,clear yes/no follow-ups,discoverable in-character help and varied scripted replies. Distinguish requests from private/hypothetical/negated speech without blanket-rejecting polite questions or “I'd like”. Clarify genuine ambiguity. Verify through actual composer/menu paths;do not claim this contract itself implements existing parsers. This supplements existing sections without changing the template count.
@@ -71,6 +75,29 @@ This is the canonical authoring checklist. Its twelve core sections remain in fo
 **Rule precedence:** latest explicit owner direction → current reconciled character sheet and runtime evidence → historical proposals. Apply superseding decisions by subject, not merely by file date. If two approved rules still conflict, record the conflict and keep the affected behavior unresolved; do not silently select one or turn a proposal into canon. Existing source code proves behavior, not owner approval. Old test counts are historical evidence, not proof of current completeness.
 
 ### Required relationship card for every entity
+
+### Shared detailed relationship review — owner consistency correction,3December2026
+
+Apply the same twelve relationship fields below to **every applicable current and future character**. This is part of existing NPC section7 and, for forms, the origin-aware relationship section5; do not add or renumber core sections. Recover prior answers before questions. A field can be established, partial, unresolved or source-backed Not applicable. A missing field is not permission to invent a personality, physical-contact preference, favorite gift or romance route.
+
+| Shared field | Required coverage |
+| --- | --- |
+| Eligibility and context | Dateability, attraction/preferences, existing partner/marriage and representation; distinguish conventional/special routes |
+| Thresholds | Existing archetype default, authored exceptions, actual knowledge/presence and consideration-versus-consent |
+| Partner qualities | What they value, compatible qualities and relevant boundaries |
+| Courtship / courting | Initial interest, initiative, pace, insecurity/confidence and progression with actual reciprocity |
+| Giving affection | How they express care, including actions and emotional expression |
+| Receiving appreciation | How they respond to thanks, compliments and affection |
+| Public contact | Actual public-affection comfort/limits, without assuming from private behavior |
+| Private contact | Private affection/comfort/limits, without treating dating as contact permission |
+| Conflict and repair | Hurt feelings, apology style, repair and no automatic forgiveness |
+| Date preferences | First-date style/shared activities and scheduling/venue/body applicability |
+| Gifts | Existing specific preferences, discovery, actual owned transfer, rewards and repetition |
+| Refusal and endings | Declined interest/invitations; approved general relationship-ending style and boundaries; authored consequences without compulsory extra scenario variants |
+
+Current source-backed review: [RELATIONSHIP-AUTHORING-COVERAGE.md](RELATIONSHIP-AUTHORING-COVERAGE.md); data: `audits/RELATIONSHIP-AUTHORING-COVERAGE.json`. Every applicable card has all twelve fields, with independent authoring and runtime statuses. Sal's richer detail is retained. Existing profiles receive the same review; unaccepted proposals remain proposals. Do not make the owner reconstruct previous answers, equate pet affection with adult romance, or create an external duplicate of an internal form.
+
+**Reusable change propagation:** whenever any NPC/form/location template gains a reusable field, update its canonical source and applicability rules first, identify every applicable existing record, recover known answers and propagate the review before treating the newly reviewed character as uniquely complete. Keep unrelated origin branches and inapplicable relationships explicitly distinct. New field coverage is not proof that missing creative choices, runtime actions, AI projection or testing have been completed. Use `node scripts/audit-relationship-authoring.cjs` to check this review's uniform field/source coverage; its optional `--require-complete` fails while authoring choices remain open and is not a new block on the existing public release.
 
 **Dating readiness and gifts are required authoring fields.** Record the NPC’s dating archetype and threshold: mental +75, physical +65, arousal +55 unless an explicit character exception is authored. These are dating/relationship consideration thresholds, separate from friendship tiers, room access and physical-contact decisions. Record each exception’s trigger, relationship type, evidence/knowledge requirement, source and runtime/test coverage. Charity explicitly uses +90. Erin and Richard have no special threshold exception. Priya retains the completed-cat-arrangement route to an earlier date. Nadia uses +65 for conventional dating when the player actually owns a canine companion; when she knows the player owns a canine form, her distinct master–pet route uses +55. These are separate routes, never a stacked +45 threshold. Keep private motives out of public descriptions, learned information and generic narrator payloads.
 
@@ -409,3 +436,8 @@ Apply section 10 through the existing scene/living-profile registrations; do not
 Use UNIVERSAL-RELATIONSHIP-INTERACTIONS.md and `relationship-interactions.js` for the generic conversation and preferred-gift rules. They apply to current and future registered NPCs through shared hearing/relationship controllers; do not rebuild another scoring system. Add an authored `relationshipPolicy.interactionProfile` with `interests: { topic: [common words/aliases] }` and `gifts: [actual liked gift phrases]` as appropriate. Missing tastes stay unknown; do not invent favorite gifts just to populate the profile.
 
 Default outcomes: thoughtful interest/personal sharing/shared media/considerate kindness +2, specific compliment +1, dismissal −2, actual boundary pressure −3, broken accepted commitment −2, actual preferred gift +5. Existing more specific character rules remain authoritative. Use actual activity, boundary and accepted commitment records, not player assertions or generated prose. Gift actions must transfer a real owned item; reuse the shared typed route and shortcut. Verify wording variants, contextual eligibility, repeated exchanges, saves, two players and appropriate speech/body restrictions. A template registration is not evidence of a tested character-specific interaction.
+
+## Existing dietary/storage contract — owner-approved universal grocery addendum
+
+
+All applicable existing and future personal food stores use `grocery-flow.js` through `household-groceries.js`: actual paid pickup/standard delivery/paid instant delivery creates owned bags; only a separate authorized four-minute put-away makes supplies usable. Preserve actual household funds, quoted prices, existing paid orders, native workers and delivery schedules. Richard’s bot is the default worker; Charity receives supplies from couriers/helpers and stores them when free. New authored food stores must call `registerHousehold({id,resolve,exists,homeLocation,drive,...})`; incomplete registration is rejected. The live game clock automatically runs arrival/pickup/bag/put-away services for new registrations, and existing nearby controls discover registered owners. `drive` must use the actual actor route; the resolver must supply its actual catalogue, account and physical permissions. Do not invent an unbuilt home or pantry to satisfy the contract. `scripts/audit-household-groceries.cjs` is part of development validation; native conformance tests cover a future registration without editing the existing household list. Commercial sales stock remains separate from personal grocery storage.

@@ -1,3 +1,13 @@
+## Current delegated relationship characterization —4December2026
+
+DANIEL-RELATIONSHIP-BATCH-IMPLEMENTATION.md records the owner-delegated interpretation of the ten incomplete fields. It preserves the established loving marriage, understated attraction to Erin and indirect manner; no affair or current marital breakdown is created. Historical statements below that relationship expressions remain unauthored are superseded only by the explicit choices in that record. Existing75consideration and wine gifts remain. Local verification:work/daniel-relationship-batch/verification-summary.json.
+
+Current full baseline: [NPC-AUTHORING-BASELINE.md](NPC-AUTHORING-BASELINE.md), version `npc-authoring-2026-12-04-r1`. Use the shared card's current states; earlier completion counts are historical.
+
+## Shared relationship detail review —3December2026
+
+This character uses the same twelve-field relationship review as the other applicable characters: [RELATIONSHIP-AUTHORING-COVERAGE.md](RELATIONSHIP-AUTHORING-COVERAGE.md), card `npc:daniel` in `audits/RELATIONSHIP-AUTHORING-COVERAGE.json`. Prior owner answers below remain authoritative. The card separates recovered answers, partial/unknown fields and proposals for review; it does not activate missing romance/contact/date mechanics or approve new traits. Applicability: Conditional review: married to Crystal; readiness discussion does not authorize an affair.
+
 # Daniel Mercer — Sales Team Leader
 
 Status: approved character contract; baseline implemented in v1.0.95. See [implementation, scope and tests](DANIEL-IMPLEMENTATION.md). Historical design decisions and remaining proposals follow. Owner decisions recorded November 13, 2026. This document separates confirmed details from remaining proposals in the daily-life expansion.

@@ -161,6 +161,7 @@ function observeAnya(s,event,result){
 function tick(s,at=now(s)){
  const q=s.world?.formRepository;if(!q?.staff)return [];const a=actor(s,'anya-singh'),sp=actor(s,'spectra');
  if(s.encounter?.active)return [];
+ for(const id of ['anya-singh','spectra'])get('./repository-income','EpiRepositoryIncome').observeWork(s,id,at,true);
  const incidents=Object.values(q.specialistConduct?.players||{});for(const p of incidents)if(p.strikes&&at>=p.calmAt){p.strikes=0;p.cooledAt=p.calmAt;}if(incidents.length)a.emotionalState={strikes:Math.max(0,...incidents.map(p=>p.strikes||0)),visiblyHeated:incidents.some(p=>p.strikes>=2)};
  if(sp.recoveryUntil&&at>=sp.recoveryUntil){sp.recoveredAt=sp.recoveryUntil;delete sp.recoveryUntil;sp.dissipated=false;}
  const pending=sp.busy||sp.conversionActive===true||sp.recoveryUntil>at||sp.absence||!sp.present||sp.location!==LOCATION;

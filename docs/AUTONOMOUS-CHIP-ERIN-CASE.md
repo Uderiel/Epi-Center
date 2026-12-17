@@ -1,3 +1,7 @@
+## Binding heel-anchor clarification —4December2026
+
+An owned unused autonomous chip attaches to Erin’s actual unworn cursed heels. No pre-existing chip/body is assumed. Installation consumes that actual chip into a heel-linked record before the same form manifests independently;removal returns the same chip and heels through existing ownership/co-location rules. Generic neck placement applies to other supported forms,not Erin’s cursed item anchor. No new free chip,body,form,player or heal. Current relationship scope:ERIN-RELATIONSHIP-BATCH-APPROVAL.md.
+
 # Erin autonomous-routines chip — current case
 
 Owner-defined behavior is implemented locally; final combined verification passed. The owner explicitly approved exact fractional carry and full apartment access. These are not unanswered proposals. Historical draft snapshot: work/autonomous-chip-runtime/history/AUTONOMOUS-CHIP-ERIN-CASE.md. Shared rules: FORM-REPOSITORY-STOCK-DRAFT.md.

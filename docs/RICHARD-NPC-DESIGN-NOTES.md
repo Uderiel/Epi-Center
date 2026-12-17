@@ -1,3 +1,21 @@
+## Owner-approved remaining ending and concrete gifts — 4 December 2026
+
+Owner says “Okay. Yes” to the two remaining proposals and then requests “save it.” Richard handles a relationship ending **privately and composedly, focusing on practical separation while protecting his public image**. This supplies his general ending style; it adds no compulsory extra scenario, workplace retaliation, fee or new score penalty. Existing resolved invitation-rejection−3 remains its separate event rule.
+
+Specific preferred gifts: **a thoughtfully chosen bottle of good whiskey** or **an understated, well-made watch**. These extend the approved thoughtful/image-conscious/high-quality taste. Existing shared gift handling recognizes descriptive qualified aliases for good/quality/fine/premium whiskey or understated/well-made/elegant watches, transfers a real owned unequipped item and uses the existing preferred-gift+5. A generic cheap watch is not a qualified favorite. No bottle/watch is spawned and no new store, stock, price or free supply is created. Actual supplier availability is separate from defining the preference.
+
+Both details are saved in the source-backed review and actual dialogue context; specific gift aliases are registered in the existing gift controller. The local verification report is work/relationship-consistency/richard-final-save-verification.json. This finishes the current relationship-characterization review, not every dating/contact/ending scene or Richard's wholeNPC template. No publication. Remaining NPC backfill continues next with Nadia using the same baseline and grouped proposals.
+
+Current full baseline: [NPC-AUTHORING-BASELINE.md](NPC-AUTHORING-BASELINE.md), version `npc-authoring-2026-12-04-r1`. Use the shared card's current states; earlier completion counts are historical.
+
+## Completion correction — 4 December 2026
+
+Earlier “all twelve relationship fields complete” claims were too broad. Courtship was already authored (suggestive banter becoming direct/confident with actual reciprocity), so no duplicate courting category is needed. Existing refusal/endings coverage described rejected interest, not a general established-relationship ending style; keep that field partial without imposing extra role scenarios. General high-quality/image-conscious gift taste is approved, but the existing required specific preferred-gift item/alias evidence is also incomplete. All accepted character facts remain saved; this correction changes completion status, not those approvals. Full current baseline: NPC-AUTHORING-BASELINE.md.
+
+## Shared relationship detail review —3December2026
+
+This character uses the same twelve-field relationship review as the other applicable characters: [RELATIONSHIP-AUTHORING-COVERAGE.md](RELATIONSHIP-AUTHORING-COVERAGE.md), card `npc:richard` in `audits/RELATIONSHIP-AUTHORING-COVERAGE.json`. Prior owner answers below remain authoritative. The card separates recovered answers, partial/unknown fields and proposals for review; it does not activate missing romance/contact/date mechanics or approve new traits. Applicability: Player-date consideration, with actual privacy/work boundaries.
+
 ## Owner-confirmed maid-bot service fee and utility placement
 
 The maid bot's service cost is **100 gold per week**, charged to Richard's own household funds rather than the player. The charging station and cleaning supplies belong in the entry-hall utility cupboard, with laundry equipment nearby. It can place supply orders after Richard grants financial permission; the service fee is not blanket permission for additional purchases. Billing must track a persistent paid-through period and avoid duplicate charges on reload/time replay. Exact unpaid-service behavior and billing anchor are implementation defaults to make explicit before testing; no new charged fee is live yet.
@@ -68,6 +86,56 @@ With someone he genuinely trusts, Richard can admit mistakes and share worries. 
 
 Trust and an appropriate private conversation must be grounded in actual relationship/history and expressed interaction. No specific numerical disclosure threshold or automatic trust reward has been authored. Do not invent a past mistake, secret or damaging event as established fact merely to create vulnerability; draw on actual recorded problems or separately authored approved content. A confidant's response remains their choice. His wish to appear capable does not guarantee the listener shares his interpretation. Bot observations and guest prompts retain confidentiality restrictions.
 
+## Owner-confirmed date and gift preferences — 4 December 2026
+
+The owner accepts **polished dinners or cocktails where Richard sets the pace** as his date preference. This establishes his default style and preference to lead, not a requirement for the partner to agree or a particular venue/price/calendar booking. Earlier open venue-choice notes are superseded on the default date style; responses to every alternative plan are not invented.
+
+The owner also accepts **thoughtful, image-conscious, high-quality gifts that reflect well on him**. This is his preferred gift style; it does not name a particular watch, bottle or catalog item, create owned stock, transfer a gift or add an affinity award. His whiskey reflection habit is not automatically a preferred-gift entry. Preferred-item recognition still needs real catalog evidence rather than guesses from his possessions.
+
+All twelve shared relationship-characterization fields now have owner answers or recovered established detail. This completes this source-backed characterization review, not Richard's entire NPC template or playable dating/contact/gift systems. Accepted answers are in his local AI dialogue dossier. Actual date appointments/actions, physical affection and gift transaction/catalog wiring remain separate unfinished work. Nothing is published. Next reviewed character: Priya, using her existing answers first.
+
+## Owner-confirmed private affection and reflective conflict repair — 4 December 2026
+
+**Private affection:** the owner accepts closeness/cuddling in private with Richard preferring to take the lead, adding playful teasing and a little urging or guidance toward a BDSM scene. Keep this as a high-level adult preference. No particular act, equipment use, procedure or interaction permission was supplied.
+
+**Conflict repair:** the owner adds to the proposed cooling-off/practical-solution/measured-charm style that he usually enjoys **a glass of whiskey, two fingers, no ice**, while thinking things over before returning with a solution. Preserve “usually”: this is his preferred reflective habit, not a compulsory drink for every disagreement or a fixed duration. It does not establish whiskey as a preferred gift or an automatic mood/relationship modifier. Actual pouring/serving uses real reachable bar stock and an actual action; descriptive preferences do not create a drink or resolve a dispute.
+
+His already-confirmed sensitivity to perceived loss of control/power/standing remains. Returning with a proposed solution does not prove agreement, erase harm or reset scores. Exact new apology wording is not invented. His existing source-backed trusted-confidant openness remains.
+
+These owner answers are saved locally and wired into his conversation dossier. This earlier checkpoint had date/gift characterization open; the later date/gift section above now supplies those answers.
+
+## Owner-confirmed public affection, withdrawal and relationship motive — 4 December 2026
+
+**Public affection:** the owner accepts arm-in-arm walking and brief kisses with a partner Richard is openly dating outside work, avoiding prolonged public displays. He may also try a little light public flirting when he thinks he can get away with it. The target of that flirting was not further specified; do not invent a cheating incident or erase his existing discretion around Erin.
+
+**Pulling back:** he tends to go quiet or pull back when pushed on sensitive topics, confronted about his semi-flirtatious personality, or professionally challenged/questioned in ways he feels diminish his control, power or position. This is his sensitivity and perceived threat, not a new prohibition on respectful questions, automatic relationship loss, work retaliation or combat. His repair style is now supplied in the private-affection/reflective-repair section above; no new exact apology wording is invented.
+
+**Why a relationship is worth the risk:** owner approves softened wording: stability and a partner who quietly reinforces his image and momentum, rather than purely career calculations. He sees professional reliability/appearance and promotion prospects as benefits; these are his motivations, not actual guaranteed promotion bonuses or evidence of any particular partner's agreement.
+
+These answers are saved and included in his local dialogue dossier. They do not implement date scenes or contact actions. That earlier checkpoint had four open fields; the later private-affection/reflective-repair section above settles the first two, leaving date_preferences and gift_preferences. Once Richard is finished, Priya is the proposed next character in the shared review order, not a newly approved build order.
+
+## Owner-confirmed response to partner appreciation — 4 December 2026
+
+Richard openly enjoys his partner's thanks and praise, particularly knowing he has impressed her. He responds with **confident, slightly smug charm**, as approved by the owner. This fits his established self-presentation; it does not add a compulsory gesture, stock line, affinity reward or physical contact. His inconsistent everyday attention and existing private/work boundaries remain.
+
+## Owner-confirmed expression of affection — 3 December 2026
+
+The owner accepts that Richard enjoys taking his partner out and showing her off, while his everyday attention becomes inconsistent when work takes over. This preserves his ambitious, status-conscious character and uneven attention rather than making him reliably nurturing.
+
+The owner adds that he enjoys **giving his partner sensory play and embracing her kinks, especially submissive interests**. Keep this as a non-graphic adult relationship preference. It does not specify particular acts, equipment, procedures or numerical effects, and does not itself authorize an interaction. His existing private-access, actual reciprocity and contact boundaries remain in force. Local dialogue context carries the preference; complete romantic actions/scenes remain unfinished.
+
+## Owner-confirmed romantic partner qualities — 3 December 2026
+
+The owner accepts the proposed confident woman who takes an interest in Richard's ambitions and offers practical, tactful advice, adding that she should be **charming and capable of social navigation and maneuvering**, able to navigate **his lifestyle**. Preserve his established upward networking and social life, selfishness and uneven attention; this preference does not make him consistently nurturing or guarantee that he reciprocates her effort.
+
+The owner's social-maneuvering description does not prescribe deception, a new social-access permission, a numerical charm requirement, a relationship reward or an obligation for the player. His women-only attraction and general Latina/Hispanic preference remain separate from these compatibility qualities. The exact preference is included in his local dialogue dossier; complete romantic-route behavior remains unfinished.
+
+## Owner-confirmed attraction preferences — 3 December 2026
+
+Richard is attracted **only to women**, generally preferring **Latina or Hispanic women**, as explicitly confirmed by the owner. This is a general preference, not an exclusive ethnicity requirement. It does not imply automatic interest in every woman, private knowledge of ethnicity, an affinity award, or permission for contact. Richard remains single; his confirmed interest in Erin and his privacy/work boundaries remain intact.
+
+This answer is saved in the project independently of the chat display. The existing conversation dossier carries the preference locally. Complete dating/body-recognition enforcement remains part of the existing unfinished relationship runtime; no ethnicity score, new threshold or additional route is introduced.
+
 ## Owner-confirmed flirting and private interest in Erin
 
 Richard starts with suggestive banter. If the other person is receptive, he becomes more direct and confident, often leaning into bragging and self-presentation. Use actual expressed receptivity; politeness, professional competence, friendliness, accepting refreshments or being a guest do not automatically establish romantic interest. Progressing conversation is not automatic consent to physical intimacy.
@@ -86,7 +154,7 @@ This supersedes the proposal that personal rejection carries no relationship con
 
 When someone challenges an embellished story, Richard may graciously concede: “Okay, maybe I embellished a little, but that’s generally how it went.” This is an illustrative voice example, not a recorded game event. He can acknowledge exaggeration without abandoning the broad account.
 
-For direct contradiction he may first deflect playfully. If the person persists, he becomes increasingly annoyed or irritated. Do not equate annoyance with automatic workplace retaliation, combat, loss of pay or forced player agreement. Venue-choice flexibility and deeper personal rejection remain separate, unresolved questions.
+For direct contradiction he may first deflect playfully. If the person persists, he becomes increasingly annoyed or irritated. Do not equate annoyance with automatic workplace retaliation, combat, loss of pay or forced player agreement. His owner-approved default is now polished dinners/cocktails where he sets the pace; reactions to every alternative venue are not invented. Personal rejection is settled by the owner-confirmed response above: composure, space and the once-per-resolved-event −3 relationship change.
 
 ## Owner-confirmed social voice — boisterous storyteller, guarded status
 
@@ -96,13 +164,13 @@ He is not fond of jokes at his expense. Rather than openly escalating, he tends 
 
 This replaces the proposed assumption that he enjoys being teased back. Dry wit may remain a proposed accent, but his confirmed social center is confident, boisterous storytelling, audience engagement and selective embellishment, with guarded managerial status.
 
-Still open for review: whether he yields easily when someone else chooses the venue or disagrees, how he reacts to personal rejection, what he shares when genuinely vulnerable, and his flirting/romantic approach. Current relationship status remains single; a future Research Center romance is only a possibility.
+Historical refinement checklist, superseded on personal rejection and flirting by the owner-confirmed sections above: remaining venue-choice flexibility and additional private vulnerability need refinement. Current relationship status remains single; a future Research Center romance is only a possibility. Do not reopen his confirmed suggestive-to-reciprocal-direct courtship or composed rejection response.
 
 ## Social personality review — enjoyment and upward networking
 
 Owner clarifies that Richard's social behavior is still being designed; established outings and wardrobe do not constitute a finished social personality. Richard can maintain company with Erin or Nadia for genuine enjoyment rather than networking. If he has an opportunity to meet someone in a higher position, he will use that opportunity to network. This does not mean every friendship is instrumental or every conversation becomes a business pitch. No automatic relationship, access, promotion or shared interest follows from an introduction.
 
-Still to refine with owner: off-duty humor, how he shares or directs group plans, response to disagreement/rejection, vulnerability, friendship follow-ups and flirting boundaries. Earlier claims that the overall personality was fully settled are superseded. Existing workplace personality remains canon. Proposed confidence/playfulness or unsolicited advice are proposals until reviewed, not confirmed social behavior.
+Historical broad refinement list: the owner-confirmed sections above now settle boisterous storytelling, guarded reactions to teasing, challenged-story/direct-contradiction responses, reciprocal flirting and personal rejection. Remaining venue/group-plan flexibility, additional vulnerability and friendship follow-ups are not thereby complete. Existing workplace personality remains canon; unapproved extra dialogue or unsolicited advice remains proposed.
 
 ## Owner-confirmed evenings, guest access and updated-report review
 

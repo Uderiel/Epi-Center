@@ -1,0 +1,13 @@
+# Approved Sal wardrobe — local catalogue, custody and dialogue implementation
+
+Owner accepted the previously written wardrobe appearance proposal. The spoken summary omitted the actual casual/home/sleep descriptions;the accepted written descriptions are preserved in SAL-WARDROBE-VARIETY-PROPOSAL.md and are now explicitly delivered rather than replaced with category counts.
+
+sal-wardrobe.js defines ten distinct presets and24actual owned item records:four work looks,two casual,two home,two sleep,twenty garments,two different necklaces,the shared approved flip-flops and sunglasses. Every bottom fits his free-moving tail. Shirts follow their accepted sleeve/style and tanks remain tanks. Base portrait remains the original baroque look with cheese necklace;NY is a separate available necklace,not an invented new suggestion.
+
+Sal state initializes the approved known inventory once,with his existing base outfit worn and alternatives in personal storage. Initialization does not debit/award player gold,grant player items,change combat equipment or reset persistent soiled/machine/lost-item state. Existing unknown items/history are not replenished by reading the catalogue. This does not claim the known two-necklace selection is his exhaustive lifetime jewellery collection.
+
+Existing player-clothing custody registers Sal ownership and blocks player appropriation. Native physically available Sal clothing conversation and both registered AI request paths receive the catalogue/current attire;current clothing is derived from actual holders/locations,not advertised alternatives. A new look is not silently equipped because time passes or a player asks about it.
+
+Actual private home changing,room routing and laundry jobs remain under the owner-approved D65home deferral. This component does not invent a bathroom,closet,washer,player permission or completed clothes change. Wardrobe catalogue acceptance is not whole Sal/home completion. Care stocks and ordinary underlayers remain existing section6decisions,not newly added template fields.
+
+Verification:122actual native checks across five existing suites;12dedicateddesktop/phone wardrobe checks plus10shared actual registered-roster browser checks. Real entry,NPC composer,AI packet,shared custody,save/reload and stable apparel ownership passed. No owner saves,paid calls or publication. A guessed nonexistent player-clothing.test.js invocation is retained in work/sal-wardrobe/player-clothing.log and excluded from passing totals;shared ownership is exercised through the actual module in the wardrobe and browser suites. Current acceptance summary:work/sal-wardrobe/verification-summary.json.

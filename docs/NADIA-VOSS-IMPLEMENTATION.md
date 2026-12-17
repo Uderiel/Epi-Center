@@ -1,3 +1,13 @@
+## Approved relationship characterization —4December2026
+
+All eleven missing relationship fields are owner-approved in [NADIA-RELATIONSHIP-BATCH-APPROVAL.md](NADIA-RELATIONSHIP-BATCH-APPROVAL.md). Conventional romance includes both men and women; existing master-pet route stays separate. Actual shared characterization: `nadia-relationships.js`; dialogue context, qualified gift recognition and existing conventional readiness are connected locally. Local validation:108native checks across4suites and22browser checks (12Nadia desktop/phone flows plus10shared roster/baseline checks); work/nadia-relationship-batch/verification-summary.json. No whole-NPC/scene/publication claim. Charity follows after verification.
+
+Current full baseline: [NPC-AUTHORING-BASELINE.md](NPC-AUTHORING-BASELINE.md), version `npc-authoring-2026-12-04-r1`. Use the shared card's current states; earlier completion counts are historical.
+
+## Shared relationship detail review —3December2026
+
+This character uses the same twelve-field relationship review as the other applicable characters: [RELATIONSHIP-AUTHORING-COVERAGE.md](RELATIONSHIP-AUTHORING-COVERAGE.md), card `npc:nadia` in `audits/RELATIONSHIP-AUTHORING-COVERAGE.json`. Prior owner answers below remain authoritative. The card separates recovered answers, partial/unknown fields and proposals for review; it does not activate missing romance/contact/date mechanics or approve new traits. Applicability: Conventional dating and separately authored master–pet route.
+
 ## Owner household/animal refinements — design, not new runtime
 
 Owner confirms Nadia’s larger elegant wardrobe/eveningwear/designer-style heels and multiple makeup routines; charcuterie hosting; a guest-context home kennel; Dart’s usual bed-sharing, fresh quality food, many toys and protective but affectionate behavior. Pets are her soft spot. A possible Kibbles park-to-home/collar-offer route is requested, with actual travel and existing form/physical rules. See [latest confirmed decisions and proposed package](NADIA-AND-DART-HOUSEHOLD-REVIEW-DRAFT.md). Earlier no-kennel/bedside proposals are superseded; no new gameplay/test/publication claim.

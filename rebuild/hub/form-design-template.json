@@ -29,7 +29,73 @@
     },
     {
       "id": "relationships-and-memory",
-      "status": "unreviewed"
+      "status": "unreviewed",
+      "relationshipReview": {
+        "schema": 1,
+        "applicability": "unreviewed",
+        "fields": {
+          "eligibility": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "thresholds": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "partner_qualities": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "courtship": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "giving_affection": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "receiving_appreciation": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "public_contact": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "private_contact": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "conflict_repair": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "date_preferences": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "gift_preferences": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          },
+          "refusal_and_ending": {
+            "state": "unreviewed",
+            "value": null,
+            "sources": []
+          }
+        }
+      }
     },
     {
       "id": "control-and-mastery",

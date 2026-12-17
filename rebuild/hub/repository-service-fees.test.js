@@ -25,3 +25,12 @@ test('compound plural service questions include every named rarity and both actu
 test('compound fee questions stay focused while XP and weight questions retain their actual policies',()=>{const s=fresh(),before=JSON.stringify(s),q='How much are Common and Legendary cursed-item removals and form conversions, and how long do those services take now?',t=P.serviceFeeReply(s,q);A(t.split(/\s+/).length<=120);A(!/weight|upgrade tiers|XP|resource refill/.test(t));A.match(t,/Common 1000 gold/);A.match(t,/Legendary 32000 gold/);A.match(t,/paused time does not count/);const facts=P.serviceFeeReply(s,'What mastery do I need for conversion, and what happens to my spent XP?');A.match(facts,/Full mastery/);A.match(facts,/XP spent on those upgrades is refunded/);A(!facts.includes('base fees'));A.match(P.serviceFeeReply(s,'Is a conversion core required?'),/No conversion core is required/);A.equal(JSON.stringify(s),before);});
 
 test('fee information keeps the wearer separate from the submitted form and preserves paused paid work',()=>{const s=fresh(),before=JSON.stringify(s),t=P.serviceFeeReply(s,'What are Common conversion fees?');A.match(t,/submitted, unworn form/);A.match(t,/Interrupted work pauses with paid progress retained/);A.equal(JSON.stringify(s),before);});
+
+test('fee lookup distinguishes payment orders from price inquiries without touching gold',()=>{
+ const s=fresh(),before=JSON.stringify(s);
+ for(const service of ['removal','conversion']){
+  for(const order of ['Charge me the quoted amount.', 'Please charge me the agreed price.', 'Charge me.']) A.equal(P.serviceFeeReply(s,order,{service}),null);
+  for(const query of ['How much will you charge me?', 'What do you charge?', 'Charge me the quoted amount?']) A.match(P.serviceFeeReply(s,query,{service}),/base fees/);
+ }
+ A.equal(JSON.stringify(s),before);
+});

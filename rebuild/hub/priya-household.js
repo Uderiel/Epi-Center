@@ -55,5 +55,6 @@ function intent(s,raw){if(!H.inside(s))return null;const t=String(raw).trim().to
  if((m=t.match(/^(?:i )?(?:use|apply) (?:the )?(.+)$/))){const id=Object.keys(products).find(id=>[id,products[id][0].toLowerCase()].includes(m[1]));if(id)return {action:'care',id};}
  if((m=t.match(/^(?:i )?(?:suggest|ask priya to try) (?:the )?(.+)$/))){const id=Object.keys(presets).find(id=>[id,presets[id].name.toLowerCase()].includes(m[1]));if(id)return {action:'outfit',id};}return null;}
 function install(adapter){P=adapter;P.setHomeController?.({after,summary});}
-return Object.freeze({clothes,presets,products,food,state,inspect,draft,save,outfit,after,prepare,meal,addition,consume,washDishes,care,shower,summary,intent,install});
+function groceries(s,mode='standard'){const G=typeof module==='object'&&module.exports?require('./household-groceries'):globalThis.EpiHouseholdGroceries;return G.perform(s,'priya',mode==='put-away'?'put-away':mode==='collect'?'collect':'order',{mode});}
+return Object.freeze({groceries,clothes,presets,products,food,state,inspect,draft,save,outfit,after,prepare,meal,addition,consume,washDishes,care,shower,summary,intent,install});
 });

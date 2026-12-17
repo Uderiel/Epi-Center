@@ -1,2 +1,5 @@
-/* Shared completed-game-day manager income; independent from sales and player funds. */
-(function(r,f){const a=f();if(typeof module==='object'&&module.exports)module.exports=a;else r.EpiOwnerIncome=a;})(globalThis,function(){function settle(wallet,from,to,{id,rate=700}={}){if(!Number.isFinite(from)||!Number.isFinite(to)||to<=from)return null;const first=Math.max(Math.floor(from/1440),wallet.lastPaidDay+1),last=Math.floor(to/1440)-1;if(last<first)return null;const days=last-first+1,amount=days*rate;wallet.gold+=amount;wallet.lastPaidDay=last;wallet.transactions||=[];const receipt={id:id+'-salary-'+first+'-'+last,kind:'salary',fromDay:first,toDay:last,amount};wallet.transactions.push(receipt);wallet.transactions=wallet.transactions.slice(-100);return {...receipt,days};}return Object.freeze({settle});});
+/* Worked-day manager income; historical receipts and private accounts are retained. */
+(function(r,f){const a=f(typeof module==='object'&&module.exports?require('./business-economy'):r.EpiBusinessEconomy);if(typeof module==='object'&&module.exports)module.exports=a;else r.EpiOwnerIncome=a;})(globalThis,function(P){
+function mark(wallet,at,options){return P.markWork(wallet,at,options);}
+function settle(wallet,from,to,{id,rate=500}={}){return P.settleWork(wallet,from,to,{id,rate});}
+return Object.freeze({mark,settle});});

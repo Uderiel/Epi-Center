@@ -1,0 +1,39 @@
+# Pet Boutique — approved first-half VR boarding
+
+The owner approved40gold per animal for daycare up to8hours,and80gold per animal per24hours of boarding. Multiple whole boarding days are quoted at that exact rate. Housing,food,water,cleaning,climate control and appropriate activity/enrichment are included;grooming and medical treatments remain separate. The owner’s setting is the first-half virtual reality game. Nanotech capacity and dependable care are authored systems,not a physical-world failure simulation. No random illness,injury or medical crisis generator was added.
+
+## Actual check-in and escort
+
+Customer check-in is from Room A’s side of Register B,with the actual associate in Room B. This overrides the earlier proposed customer-in-B boarding flow. Existing accessory,animal-sale,grooming and clinical counter flows keep their established routes. The boarding UI is in the existing Location drawer.
+
+A free on-duty Sal,Terrence or Trixie walks to B. The quote identifies the actual owned animal/established group,package,duration and total. The associate’s disclosure records morning/evening food and three activity periods:08:00,noon,and before daytime care service closes. Payment holds actual funds before intake. It does not relocate an animal or create completed care merely from a quote.
+
+The same associate who checked the animal in collects the existing business transfer kit in A,takes the actual animal from its owner at A,and escorts it through the existing A–D–C–E route. Care starts only after that associate actually places the original animal/group in its adaptive habitat in E. The business kit is physically returned to A and stowed. Current schedules,active services and actual staff presence are respected. No new employee,night shift or teleport was added.
+
+The service receipt settles held funds once through the existing worker/management service-split policy. Sal working his own intake receives the management-owner share under the existing policy. Customer rates remain40/80gold;these are separate from worker earnings allocation. Unfulfilled intake cancellation refunds held funds once and returns any carried animals. Collection requests fetch the same animals from E and return them to their owner at the A counter;the actual staff route and transport custody are retained through reload. No unquoted late fee or automatic extension charge is invented. A booked period ending marks the stay awaiting collection;dependable VRcare continues until actual handover.
+
+## Adaptive saved housing and custody
+
+pet-boutique-boarding.js stores actual bookings,quotes,receipts,desk requests and adaptive habitat allocations. There is no fixed animal-count capacity. New occupied habitats are created as required. Each habitat preserves full internal space while its external footprint is independently nanotech-compressed. Numeric internal dimensions adapt from the authored species/group baseline and any native requiredHabitatMetres body requirement;growth/reconfiguration preserves the same habitat and animal identities. This is saved game state,not real-world construction or3D physics certification.
+
+The full resident roster can occupy its existing downstairs group allocations between displays. Guest records are references to original identities and owners,not copied animals or retail stock. Established groups remain together. Normal owned retail pets use their actual owned transport;return restores those original IDs to that transport. The native Nadia/Dart owner adapter requires the real owner and dog at the counter and actual Nadia funds. Its custody protects Dart from his normal follow/home routine during a real stay and restores him to Nadia on collection. No autonomous daily Nadia drop-off decision was invented. Native tests use explicit owner-presence fixtures for that adapter.
+
+## Meals and activity
+
+Included nanotech care maintains food,water,cleanliness,climate and appropriate enrichment during actual occupied minutes. It does not roll random problems. Scheduled meal provision is07:30and18:00. Care/meal records reflect actual occupied time;there is no retroactive credit across unobserved clock gaps.
+
+Dog/cat activity periods begin08:00,12:00,and one hour before daytime staffed service ends:17:00weekdays and16:00weekends. Each lasts45minutes,ending before the daytime counter closes. This does not change the boutique’s already recorded public opening hours. The smart-habitat gate provides actual access to the designated Ecanine/feline play zone with a private/familiar-group lane. During activity,the animal’s saved area/housing location changes and its habitat presentAnimalIds reflect that it is out of the kennel. It returns after the period. No unfamiliar groups or predator/prey species are merged. Suitable small prey animals retain complete enriched natural habitats and appropriate compatible communities,without forced external play. Aquatic/reptile care remains species-appropriate within its habitat.
+
+## Nurse first,only when explicitly needed
+
+The owner corrected the earlier proposed Trixie-first kennel alert order. An explicitly recorded native kennel assessment request informs the nurse bot first. The same approved bot undocks from G,traverses the actual G–E connection,takes time to assess the original occupant,and returns to its charging station in G. A clear assessment places no staff call. Only an assessment explicitly requiring additional help creates a staff escalation;the existing Trixie/Sal response machinery then targets E rather than G. Answers and actual arrivals remain separate records. Existing clinical observation/discharge in G is preserved and pauses when its bot is physically away;no observation is fabricated.
+
+Normal VRboarding does not generate these requests or any illness/injury. The fallback tests use explicit QA-authored requests,including one further-help case. No new medication,dose,medical effects or unrequested failure simulation is created. This fallback is capability coverage,not a recurring game event.
+
+## Cross-system fix and verification
+
+The complete overnight browser walkthrough exposed an integration bug from the newly listed Technology Center kennel product:the marketing sales simulator could select an available product without an authored price and break the game clock. marketing.js now selects only products with a positive,safe authored price for simulated sales. The unpriced kennel technology remains in the product catalogue;no price or sale is fabricated. A regression test covers this case. The broad run also found a stale design-only assertion that boarding must remain unavailable;it now expects the implemented service. Browser request assembly found that standalone overnight-care wording omitted the approved boarding facts;the topic matcher now includes overnight/nurse-bot queries,with existing context-size limits preserved.
+
+Current actual verification is recorded in work/pet-boutique-boarding/verification-summary.json and copied into the original unified project handoff. Native coverage includes actual ownership/payments/escort/care/schedules,adaptive body sizing,Nadia/Dart custody and conditional nurse/staff routes. Desktop/phone coverage uses an isolated save with a dog acquired through the real animal-sale controls,then completes a two-day boarding stay and actual collection. AI dialogue calls are disabled;request assembly is checked without paid calls. No owner save or publication is involved.
+
+Apartment layouts/interiors D10 and player-residence/pond installation D27 remain deferred. This component is not whole-boutique,NPC-template,reproductive-treatment or full physical-reality-half completion. Next remaining room-detail work is F’s physical grooming fixtures/layout around its existing working service,followed by G/H’s remaining room/service details.

@@ -1,0 +1,557 @@
+{
+  "version": "1.0.144",
+  "baseline": "879b795b1e2ebd6794566f063aed737684fcfa26",
+  "state": "Predeployment verification for the approved v1.0.144 client. See publication record for live status.",
+  "published": false,
+  "scope": "docs/releases/v1.0.144-synopsis.md",
+  "clientManifest": "docs/releases/v1.0.144-client-manifest.json",
+  "clientFiles": 642,
+  "workerUnchanged": true,
+  "bible": {
+    "version": "1.0.144",
+    "canonical": "docs/EPI-CENTER-WORLD-BIBLE.md",
+    "frozen": "docs/bible/v1.0.144-world-bible.md",
+    "bytes": 148519,
+    "sha256": "39e53eafdc3a515c2fa8a7acac2fe049967d80533e78a9af8c17f763ad3d991e"
+  },
+  "verification": {
+    "native": {
+      "command": "node scripts/verify-development.cjs",
+      "namedCases": 4671,
+      "suites": 361,
+      "syntax": "PASS",
+      "modulePaths": "PASS",
+      "record": "docs/releases/v1.0.144-tests.json"
+    },
+    "browserReleaseSuites": {
+      "room-f": "passed",
+      "room-g": "passed",
+      "room-display": "passed",
+      "window": "passed",
+      "work-menu": "passed",
+      "save-retry": "passed",
+      "cat-controls": "passed",
+      "eve-navigation": "passed",
+      "text-shopping": "passed",
+      "discount": "passed",
+      "room-e": "passed",
+      "formatting": "passed",
+      "nadia-delivery": "passed",
+      "release-smoke": "passed",
+      "eve-distress": "passed"
+    },
+    "controlledDesktopPhone": {
+      "delivery": [
+        {
+          "device": "desktop",
+          "name": "Six starter fish registered and handed over for 30 gold",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "replacementwaitsforactualnextdayfreightinsteadofrespawningonsave",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Six distinct adults and unchanged original shoal after reload",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Customer card shows the new individual and adult status",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Matching test form sees all six eligible adults at 30% and panel fits viewport",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Six starter fish registered and handed over for 30 gold",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "replacementwaitsforactualnextdayfreightinsteadofrespawningonsave",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Six distinct adults and unchanged original shoal after reload",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Customer card shows the new individual and adult status",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Matching test form sees all six eligible adults at 30% and panel fits viewport",
+          "passed": true
+        }
+      ],
+      "eligibility": [
+        {
+          "device": "desktop",
+          "name": "Rendered room directory, prices, window and handover",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "No booking offered for Dapple in Room H",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Actual staffed submission rejected with no case, stock, custody or gold change",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Reload preserves refusal and the same animal",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Adult leopard gecko form sees Juniper alone at base odds",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Room H options fit the viewport",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Rendered room directory, prices, window and handover",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "No booking offered for Dapple in Room H",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Actual staffed submission rejected with no case, stock, custody or gold change",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Reload preserves refusal and the same animal",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Adult leopard gecko form sees Juniper alone at base odds",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Room H options fit the viewport",
+          "passed": true
+        }
+      ],
+      "smoke": [
+        {
+          "device": "desktop",
+          "name": "Title loads with current144 assets",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "New Character opens character creation",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Hub loads and identifies actual build144",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Synthetic player loaded with AI and live time off",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Navigate character",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Navigate appearance",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Navigate equipment",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Navigate inventory",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Navigate journal",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Navigate map",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Navigate settings",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Navigate play",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Play composer and Send are accessible",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Wait one hour advances real game clock by60minutes",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Reload retains synthetic player and advanced clock",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "Play has no horizontal viewport overflow",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "No uncaught browser errors",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "name": "No failed same-site assets",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Title loads with current144 assets",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "New Character opens character creation",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Hub loads and identifies actual build144",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Synthetic player loaded with AI and live time off",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Navigate character",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Navigate appearance",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Navigate equipment",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Navigate inventory",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Navigate journal",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Navigate map",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Navigate settings",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Navigate play",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Play composer and Send are accessible",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Wait one hour advances real game clock by60minutes",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Reload retains synthetic player and advanced clock",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "Play has no horizontal viewport overflow",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "No uncaught browser errors",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "name": "No failed same-site assets",
+          "passed": true
+        }
+      ]
+    },
+    "diagnostics": {
+      "initialNativeFailures": [
+        "rebuild/hub/ai-client.test.js",
+        "rebuild/hub/cat-narrative-frame.test.js",
+        "rebuild/hub/erin-life.test.js",
+        "rebuild/hub/erin-release.test.js",
+        "rebuild/hub/npc-appearance-access.test.js",
+        "rebuild/hub/office-batch-work.test.js",
+        "rebuild/hub/roleplay-footwear.test.js"
+      ],
+      "fixtureAndTestRepairs": "Recovered the legacy attribute fixture and four QA portrait records. Loaded dependencies in isolated AI and office tests. Aligned two legacy dossier caps to complete dossier transport within the request limit. Matched the Priya collar and escape sequence to the approved flow.",
+      "browserSetup": "Initial attempts used inactive loopback ports and lacked the offline response recording. Reruns use the same local candidate and retained response. Save retry exceeded a five-second navigation deadline during concurrent verification.",
+      "clientFix": "An imperative to charge the quoted amount was misclassified as a fee query. The fee lookup now leaves a direct order to the service controller. Both relevant Repository scenarios and the inquiry regression passed.",
+      "finalRetriedSuites": [
+        "save-retry",
+        "text-shopping"
+      ]
+    },
+    "artwork": {
+      "images": 18,
+      "size": [
+        1100,
+        733
+      ],
+      "inGameViews": 36,
+      "passLocal": true,
+      "checks": [
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/outside.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/outside.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/a.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/a.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/b.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/b.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/c.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/c.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/d.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/d.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/e.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/e.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/f.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/f.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/g.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/g.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/day/h.jpg",
+          "passed": true
+        },
+        {
+          "device": "desktop",
+          "path": "assets/pet-boutique/v1/night/h.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/outside.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/outside.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/a.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/a.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/b.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/b.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/c.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/c.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/d.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/d.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/e.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/e.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/f.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/f.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/g.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/g.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/day/h.jpg",
+          "passed": true
+        },
+        {
+          "device": "phone",
+          "path": "assets/pet-boutique/v1/night/h.jpg",
+          "passed": true
+        }
+      ]
+    },
+    "scope": "Final client native, image and in-game room checks. Selected release and supplier walkthroughs on the preceding build before adding artwork. Full browser matrix not repeated."
+  },
+  "limits": [
+    "Disposable test saves and local browser sessions. No public site checks or new live provider calls.",
+    "The earlier 138-suite matrix had 20 failures on v1.0.143. This focused run does not resolve or reclassify that matrix.",
+    "Initial adult partner availability is 15 out of 18 types. Future funded intake can supply the other three."
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "status": "approved",
+  "location": "Pet Boutique",
+  "assets": [
+    {
+      "id": "storefront",
+      "label": "Storefront",
+      "period": "day",
+      "file": "day/outside.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "462e4c8be553f28c5e0ab4c194235ff7c83383f114232c025df71278bf3c1b16",
+      "status": "approved",
+      "sourceOriginalSha256": "40d948553e2c0e47d86b6efaaa2319fd8f983dacaad957729488a29605c1dc75"
+    },
+    {
+      "id": "storefront",
+      "label": "Storefront",
+      "period": "night",
+      "file": "night/outside.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "9c11dbe0f557a266d2955b367f4ad1f0cbc1760557b81ca8c4cabca3da60b7ae",
+      "status": "approved",
+      "sourceOriginalSha256": "40d948553e2c0e47d86b6efaaa2319fd8f983dacaad957729488a29605c1dc75"
+    },
+    {
+      "id": "A",
+      "label": "Sales floor and animal displays",
+      "period": "day",
+      "file": "day/a.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "1ba990d66a808cc48c59ee7b818d584bb9b516b8fce2c741c57fe1ef118eb226",
+      "status": "approved",
+      "sourceOriginalSha256": "05e44d77d5ec0c48da473ef9ff3cd296ff8cb835e7837f26827aea6df25a255f"
+    },
+    {
+      "id": "A",
+      "label": "Sales floor and animal displays",
+      "period": "night",
+      "file": "night/a.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "7bc17b8cb3f38d982b9708e926ef02fbb1068d7d6d73e18ea4cd969cc62736bb",
+      "status": "approved",
+      "sourceOriginalSha256": "05e44d77d5ec0c48da473ef9ff3cd296ff8cb835e7837f26827aea6df25a255f"
+    },
+    {
+      "id": "B",
+      "label": "Register",
+      "period": "day",
+      "file": "day/b.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "6e646de94c42fa549f5d5294bae5e372b6db246b0fe4189be538b439c085e216",
+      "status": "approved",
+      "sourceOriginalSha256": "f3ac722ea03d63e9af2808149c9f251701c5df803b9f11b4dabffea1dc6793c0"
+    },
+    {
+      "id": "B",
+      "label": "Register",
+      "period": "night",
+      "file": "night/b.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "78cd24810d99f81ed84ca1df4b0fee288e52e55943174ca6d1a29c27a6d39664",
+      "status": "approved",
+      "sourceOriginalSha256": "f3ac722ea03d63e9af2808149c9f251701c5df803b9f11b4dabffea1dc6793c0"
+    },
+    {
+      "id": "C",
+      "label": "Adoption office and stairs",
+      "period": "day",
+      "file": "day/c.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "9a97dff22384678d7e401b858d3810aefcab6859d953435f354a7c4c9e192aee",
+      "status": "approved",
+      "sourceOriginalSha256": "53dd1efe24e668cf1381c91117b701768b1ecf12e8ceccc1422392bb5549057f"
+    },
+    {
+      "id": "C",
+      "label": "Adoption office and stairs",
+      "period": "night",
+      "file": "night/c.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "a4ee7ad0f85f70361439e4f929baf402477c16dce3df91649ac79be61874df66",
+      "status": "approved",
+      "sourceOriginalSha256": "53dd1efe24e668cf1381c91117b701768b1ecf12e8ceccc1422392bb5549057f"
+    },
+    {
+      "id": "D",
+      "label": "Adoption photo hallway",
+      "period": "day",
+      "file": "day/d.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "8a210c31176981a54d85053fcd75ee5c205fe446ed045b315b8fc30efb0e0772",
+      "status": "approved",
+      "sourceOriginalSha256": "ed0396117e8eee7d207e8a6faf25a1b944075fd731039f5f89da8e31c9d97715"
+    },
+    {
+      "id": "D",
+      "label": "Adoption photo hallway",
+      "period": "night",
+      "file": "night/d.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "78fd987b55686d54ecf9d60b2aec8e4b41a59ef1593b006c4919ee107ce3c0e9",
+      "status": "approved",
+      "sourceOriginalSha256": "ed0396117e8eee7d207e8a6faf25a1b944075fd731039f5f89da8e31c9d97715"
+    },
+    {
+      "id": "E",
+      "label": "Kennels and play areas",
+      "period": "day",
+      "file": "day/e.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "6e021bbbe693ada80aeb0aaf44936054e587cfd5524253fd2656f7f76ec31a26",
+      "status": "approved",
+      "sourceOriginalSha256": "818aee1c4c6c6e4b3e4e194a38d6506671213e222c912fdac0ddb904a2157fc1"
+    },
+    {
+      "id": "E",
+      "label": "Kennels and play areas",
+      "period": "night",
+      "file": "night/e.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "d393350014ec4eb27a077d89c89273681418c39c0e48516bfe1f487ea8840289",
+      "status": "approved",
+      "sourceOriginalSha256": "818aee1c4c6c6e4b3e4e194a38d6506671213e222c912fdac0ddb904a2157fc1"
+    },
+    {
+      "id": "F",
+      "label": "Grooming room",
+      "period": "day",
+      "file": "day/f.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "ae8ffc62fadedeaa5230ea9ba58df2e76b586f057e2aaef6fdd7324c7fc8fc87",
+      "status": "approved",
+      "sourceOriginalSha256": "754238be01eac3f283a5cafaae4febf258c28639d211af40475964be24f31aeb"
+    },
+    {
+      "id": "F",
+      "label": "Grooming room",
+      "period": "night",
+      "file": "night/f.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "c330c474aca8a57fe860d55287f99fdb7860807226b089bf8e2438b4c3d32c98",
+      "status": "approved",
+      "sourceOriginalSha256": "754238be01eac3f283a5cafaae4febf258c28639d211af40475964be24f31aeb"
+    },
+    {
+      "id": "G",
+      "label": "Treatment room",
+      "period": "day",
+      "file": "day/g.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "5fbb28c5319ecc01199d95ff0e389124089539929cdaab83a3292e66b526b555",
+      "status": "approved",
+      "sourceOriginalSha256": "c46e3bc2723dab9cdd949b38b6971ef3d8ecef198264d362118739511954aeac"
+    },
+    {
+      "id": "G",
+      "label": "Treatment room",
+      "period": "night",
+      "file": "night/g.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "dc6923a64a0d0eb4658729af8d73f711613a8b1bbb8758fac468ded8368b048b",
+      "status": "approved",
+      "sourceOriginalSha256": "c46e3bc2723dab9cdd949b38b6971ef3d8ecef198264d362118739511954aeac"
+    },
+    {
+      "id": "H",
+      "label": "Adaptive habitat",
+      "period": "day",
+      "file": "day/h.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "773b2170c09681a79ca08c9efdcabbf445079dd2bb1dfac653defb5c689f8d4b",
+      "status": "approved",
+      "sourceOriginalSha256": "41f5978d0e333b22e562cea778c223b63233698be927956b9fd2526d4f094d16"
+    },
+    {
+      "id": "H",
+      "label": "Adaptive habitat",
+      "period": "night",
+      "file": "night/h.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "1838e18a98bb03b1293633e3a86d99d8dce4c99274c22aa49a4acbae700de1f3",
+      "status": "approved",
+      "sourceOriginalSha256": "41f5978d0e333b22e562cea778c223b63233698be927956b9fd2526d4f094d16"
+    }
+  ]
+}

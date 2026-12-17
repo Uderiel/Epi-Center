@@ -1,0 +1,21 @@
+/* Accepted public waterfront date adapter;shared appointments/activity and actual Sal travel. */
+(function(r,f){const a=f((p,k)=>typeof module==='object'&&module.exports?require(p):r[k]);if(typeof module==='object'&&module.exports)module.exports=a;else r.EpiSalDates=a;})(globalThis,function(get){
+'use strict';const LOCATION='Dock Gazebo',HOME='Wet Lily Apartments',now=s=>s.worldClock?.minutes||0;let installed=false;
+const Q=()=>get('./social-appointments','EpiSocialAppointments'),S=()=>get('./sal','EpiSal'),R=()=>get('./relationships','EpiRelationships');
+function identity(s){const a=get('./current-appearance','EpiCurrentAppearance').current(s);return JSON.stringify([s.activeForm||null,s.erinRestoration?.stage||0,a.gender||null,a.face||null,a.species||null]);}
+function presentationEligible(s){const a=get('./current-appearance','EpiCurrentAppearance').current(s),F=get('../combat/kibbles-form','EpiKibblesForm').capabilities(s);return /\b(?:female|woman)\b/i.test(a.gender||'')&&F.speech&&F.walking&&F.manipulation&&F.posture==='humanoid';}
+function eligible(s){const n=S().state(s);return presentationEligible(s)&&!s.encounter?.active&&!n.sleeping&&!/sleep/i.test(n.activity||'')&&n.resources.health>0&&n.resources.resolve>0&&get('./dating-readiness','EpiDatingReadiness').status(s,'sal',{readOnly:true}).eligible;}
+function present(s){return get('./scene-presence','EpiScene').player(s)===LOCATION+':outside'&&get('./scene-presence','EpiScene').space(s,'sal')===LOCATION+':outside'&&!s.encounter?.active;}
+function minutes(from,to,pace=8){return get('./npc-travel','EpiNPCTravel').route(from,to).length*pace+1;}
+function validTime(s,at,{activeAt}={}){const T=get('./world-clock','EpiWorldClock'),m=at%1440,day=Math.floor(at/1440)%7,window=get('./shared-activities','EpiSharedActivities').OFFER_WINDOW_MINUTES;if(day<5||m<T.SUNRISE||m+window+30>T.SUNSET)return false;if(activeAt!==undefined)return Math.floor(activeAt/1440)===Math.floor(at/1440)&&activeAt%1440<T.SUNSET;if(at<=now(s))return false;try{return at-now(s)>=minutes(s.hub.location,LOCATION,get('./travel-modes','EpiTravelModes').current(s).minutes)&&at-now(s)>=minutes(S().state(s).location,LOCATION);}catch{return false;}}
+function install(){if(installed)return;get('./dating-readiness','EpiDatingReadiness').registerEligibility('sal',presentationEligible);Q().register('sal',{location:LOCATION,duration:30,title:'A waterfront walk with Sal',eligible,discuss:s=>S().available(s)&&get('../combat/kibbles-form','EpiKibblesForm').capabilities(s).speech,identity,validateTime:validTime,departure:(s,at)=>at-minutes(HOME,LOCATION),present,opening:(s,q)=>{const a=S().state(s),first=!a.dateOpeningUsed;a.dateOpeningUsed=true;return first?'“A date? With a rat? You sure about your reputation? ... Yeah,all right. A walk by the water sounds good.”':'“Yeah,a walk by the water. Let’s pick a time we can both actually make.”';},startText:'“All right. Just us and the water for a bit.” You both agree to begin the30-minute waterfront walk. No contact or purchase is assumed.'});installed=true;}
+function suggestions(s){install();const rows=[];for(let d=Math.floor(now(s)/1440);d<=Math.floor(now(s)/1440)+8;d++)for(const hour of [9,12,15]){const at=d*1440+hour*60;if(validTime(s,at))rows.push(at);}return rows.slice(0,6);}
+function offer(s,at){install();return Q().offer(s,'sal',at);}
+function confirm(s,accept){install();return Q().confirm(s,'sal',accept);}
+function start(s){install();return Q().start(s,'sal');}
+function cancel(s){install();return Q().cancel(s,'sal');}
+function goal(s,base,at){install();const q=Q().peek(s,'sal'),g=Q().goal(s,'sal',base,at);if(q?.status==='booked'&&at>=q.departAt){const a=S().state(s);if(at<q.meetAt&&!a.travel&&minutes(a.location,LOCATION)>q.meetAt-at+1){q.status='missed';q.endedAt=at;q.reason='Actual travel can no longer reach the agreed meeting.';return base;}}return g;}
+function tick(s,from,to){install();return Q().tick(s,'sal',from,to);}
+function context(s){return Q().context(s,'sal');}
+function atDate(s){const q=Q().peek(s,'sal');return !!q&&q.ownerId===R().player(s)&&['booked','active'].includes(q.status)&&present(s);}
+return Object.freeze({LOCATION,HOME,identity,eligible,present,minutes,validTime,install,suggestions,offer,confirm,start,cancel,goal,tick,context,atDate});});

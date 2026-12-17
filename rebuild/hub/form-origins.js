@@ -1,5 +1,5 @@
 /* Form background is separate from its persona and experiences earned during play. */
-(function(r,f){const a=f();if(typeof module==='object'&&module.exports)module.exports=a;else r.EpiFormOrigins=a;})(globalThis,function(){
+(function(r,f){const a=f(typeof module==='object'&&module.exports?require('./relationship-authoring'):r.EpiRelationshipAuthoring);if(typeof module==='object'&&module.exports)module.exports=a;else r.EpiFormOrigins=a;})(globalThis,function(RelationshipAuthoring){
 'use strict';
 const copy=x=>JSON.parse(JSON.stringify(x)),KINDS=Object.freeze(['world-established','store-bought']);
 const SECTIONS=Object.freeze(['origin-and-identity','body-and-capabilities','mind-and-communication','needs-and-impulses','relationships-and-memory','control-and-mastery','ownership-and-equipment','persistence-and-verification']);
@@ -42,7 +42,7 @@ function storeRecord(record){
 function authoring(kind){
  const origin=template(kind);
  return {schema:1,template:'form-design-v1',formOrigin:origin,
-  sections:SECTIONS.map(id=>({id,status:'unreviewed'})),
+  sections:SECTIONS.map(id=>({id,status:'unreviewed',...(id==='relationships-and-memory'?{relationshipReview:RelationshipAuthoring.createReview()}:{})})),
   inheritedLife:kind==='store-bought'?{status:'not-applicable',home:null,employer:null,calendar:null}:{status:'authored-only'},
   playable:false};
 }

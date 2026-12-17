@@ -1,3 +1,11 @@
+## Current consolidated authoring baseline — 4 December 2026
+
+Use NPC-AUTHORING-BASELINE.md and the current source-backed relationship cards. Existing twelve relationship fields remain; courtship is already included. Refused interest and general relationship-ending style remain in the existing field; an unapproved separate receiving-breakup scenario is not mandatory. Current source states supersede earlier heading-count completion claims; no consideration threshold or actual permission changes from this consolidation.
+
+## Consistent detailed character review —3December2026
+
+The shared interaction rewards below remain unchanged. Lee/Aniya’s existing no-dating rules now have explicit readiness-policy flags. Character authoring now uses the same twelve-field review across the current applicable roster: [RELATIONSHIP-AUTHORING-COVERAGE.md](RELATIONSHIP-AUTHORING-COVERAGE.md), data `audits/RELATIONSHIP-AUTHORING-COVERAGE.json`. Existing owner answers are recovered and linked; missing details and unaccepted proposals remain visible. Uniform field/source coverage is distinct from full authoring and live AI/runtime acceptance. No new romance permission, affinity reward, contact or publication is created by this record repair.
+
 # Relationship rollout coverage
 
 The shared default is implemented for current and future human NPCs. This is not a claim that every character has a fully authored bespoke relationship tree or favorite-gift catalogue.

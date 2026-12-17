@@ -1,3 +1,7 @@
+## Current consolidated authoring baseline — 4 December 2026
+
+Use NPC-AUTHORING-BASELINE.md and the current source-backed relationship cards. Existing twelve relationship fields remain; courtship is already included. Refused interest and general relationship-ending style remain in the existing field; an unapproved separate receiving-breakup scenario is not mandatory. Current source states supersede earlier heading-count completion claims; no consideration threshold or actual permission changes from this consolidation.
+
 # Dating readiness: current owner-approved baseline
 
 Mental NPCs begin considering dating at +75 relationship, physical at +65, and arousal at +55. The NPC’s authored archetype applies; the player’s archetype is not substituted. Existing attribute specialization supplies a unique archetype where authored; future/hybrid characters must explicitly declare `relationshipPolicy.datingArchetype`. An explicit `datingThreshold` overrides the default. These are consideration thresholds, not automatic bookings, consent, entry, transformation, control or intimacy permissions.
@@ -29,3 +33,17 @@ Companion ownership uses a resolved adoption/ownership receipt matching an actua
 ## Verification scope
 
 Focused tests cover all three defaults, Charity/Erin/Richard, Priya’s exception, real companion versus form ownership, unknown/known form distinction, separate Nadia routes, threshold edges, reload, player isolation, actual speech/presence and private-context filtering. Browser verification uses isolated QA actors/ownership receipts where pet acquisition is not yet built, plus actual composer/controller/clock routing. No owner saves or paid model calls. Nothing published.
+
+
+## Shared characterization coverage
+
+Dating eligibility is only one field of the common detailed relationship review. [RELATIONSHIP-AUTHORING-COVERAGE.md](RELATIONSHIP-AUTHORING-COVERAGE.md) and `audits/RELATIONSHIP-AUTHORING-COVERAGE.json` apply the same twelve fields to Sal, the six existing baseline characters and conditional Daniel. Existing thresholds/exceptions above remain; an authored marriage or excluded route is not erased. This addition does not make a readiness request a complete dating scene or approve the proposed missing characterization.
+
+
+## Existing Repository family boundaries
+
+Lee and Aniya’s documented faithful-family/no player-dating rules are now explicit `datingEnabled:false` policies, matching the existing protected-specialist mechanism. Even100affinity does not open/book a date or reduce their friendship score. Family conversation, accepted feeding, gifts, counter service and other actual permissions remain separate. A generic readiness threshold previously appeared in the client; that did not authorize an affair. The source-backed authoring audit includes this local gate correction and the unchanged six baseline thresholds.
+
+## Current Erin embodiment clarification —4December2026
+
+AUTONOMOUS-CHIP-ERIN-CASE.md records the already implemented routines-chip case:the SAME Erin form/body can be independently present, with gender-independent visits and external conversation. Internal-only contact is still inapplicable while worn; actual externally embodied contact uses that body, co-location and existing consent/authority rules. This is not a second Erin clone, a new NPC or permission to invent physical contact. The existing public-contact field is conditionally applicable, not a new field.

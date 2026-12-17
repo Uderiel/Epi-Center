@@ -1,0 +1,15 @@
+# Sal preferred-gift transfer — approved and locally connected
+
+Owner's spoken Accepted/Approved and subsequent typed Approved!!!!!! approve SAL-GIFTING-PROPOSAL.md. Existing shared +5,actual ownership,physical presence,replay limits and deferred home boundaries remain authoritative.
+
+`sal-gifts.js` qualifies authored item metadata. Good/fine/premium/excellent cheese and meat (including salami) qualify. Gaudy clothes require recorded fit for Sal and tail clearance. Sunglasses qualify. Watches require a strap; stretch metal-link or unknown bands do not qualify. A metal case is allowed. Labels alone cannot supply absent quality,fit or band facts. Worn,borrowed,quest,bound and other protected items retain the existing shared custody restrictions.
+
+The existing relationship controller now accepts reusable qualification/readiness/response hooks; future NPCs can call `registerGiftPolicy` without creating a separate transfer path. Existing NPC policies and Tits's established controller remain intact. Actual shared gift buttons,typed Give commands and native action resolver all call the same `give` function. Sal must be present,awake,able to engage and outside combat; a customer browsing after refusing a sale remains eligible to offer a gift.
+
+Acceptance transfers exactly one actual owned unit. Remaining fungible units retain player ownership; Sal gets a real item definition and inventory entry. A saved item/award receipt prevents replay after reload. Individual clothing retains its shared garment record and changes ownership/custody; it is not automatically worn. The established +5 is per real resolved gift event,subject to the existing relationship clamp. No new daily cap was invented. A watch has no special numeric bonus. Food and style receive specific understated thanks; a watch receives more surprised appreciation.
+
+Sal's actual dialogue/AI packet reads these resolved gift receipts without initializing or changing relationship memory. Gifting does not eat food,change his wardrobe,grant a date,move actors,spend money or open the deferred home. No vendor,production stock,free item or completed purchase was created. Browser acceptance uses clearly isolated QA-owned item definitions,not an owner save or live shop-stock claim. Future catalogues can carry the same metadata.
+
+Current source-stable evidence: work/sal-gifting/verification-summary.json. Dedicated native tests cover all accepted/rejected classes,custody,protection,availability,sales refusal,reload,clamp,specific responses,AI projection and future registered gift policies. Desktop/phone browser checks use real gift buttons and typed commands,receipt replay and real page reload. Failed development logs remain saved. Two existing regression suites caught a context-read mutation; the final code uses the existing read-only relationship snapshot API and both state-invariance suites pass.
+
+Full Sal character,private home/cooking/cleanup and complete dating runtime remain unfinished. Next existing section7proposal: SAL-FIRST-DATE-PROPOSAL.md. Nothing published;no paid AI calls or owner saves used.

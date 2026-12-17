@@ -13,7 +13,7 @@ function form(s,id){return id==='erin'?s.erinRestoration:s.forms?.[id];}
 function registerProfile(id,adapter){if(profiles.has(id)||typeof adapter?.activate!=='function')throw Error('Register one actual autonomous routine per form.');profiles.set(id,adapter);return ()=>profiles.delete(id);}
 function position(s){const N=get('./navigation','EpiNavigation');return N.current(s);}
 function actionsAllowed(s){if(s.encounter?.active)throw Error('Finish the encounter before changing form equipment.');if(!get('../combat/kibbles-form','EpiKibblesForm').capabilities(s).manipulation)throw Error('Your current body cannot handle the chip.');if(get('./sleeping-contact','EpiSleepingContact').sleeping(s,who(s)))throw Error('Wake before handling form equipment.');}
-function targets(s){return get('./form-storage','EpiFormStorage').list(s).filter(r=>r.location==='inventory'&&!r.equipped&&!r.record.autonomousRoutinesChip&&!get('./form-storage','EpiFormStorage').autonomousChipEquipReason(s,r.id)).map(r=>({...r,available:profiles.has(r.id)}));}
+function targets(s){return get('./form-storage','EpiFormStorage').list(s).filter(r=>r.location==='inventory'&&!r.equipped&&!r.record.autonomousRoutinesChip&&!get('./form-storage','EpiFormStorage').autonomousChipEquipReason(s,r.id)).map(r=>({...r,available:profiles.has(r.id),attachmentLabel:profiles.get(r.id)?.attachmentLabel||null}));}
 function install(s,chipId,formId){
  const draft=copy(s);actionsAllowed(draft);const chip=chips(draft).find(c=>c.id===chipId),row=targets(draft).find(r=>r.id===formId);
  if(!chip)throw Error('Select an unused autonomous-routines chip in your own inventory.');
@@ -22,10 +22,10 @@ function install(s,chipId,formId){
  const existing=Object.values(draft.forms||{}).concat(draft.erinRestoration||[]).some(f=>f?.autonomousRoutinesChip?.instanceId===chipId);if(existing)throw Error('That chip is already installed.');
  if(row.record.ownerId&&row.record.ownerId!==who(draft))throw Error('Only your own form can receive this chip.');
  const f=form(draft,formId),at=get('./world-clock','EpiWorldClock').ensure(draft).minutes;
- f.ownerId||=who(draft);f.owned=true;f.autonomousRoutinesChip={instanceId:chipId,ownerId:who(draft),installedAt:at};
+ f.ownerId||=who(draft);f.owned=true;const attachment=adapter.attachment?.(draft,f);f.autonomousRoutinesChip={instanceId:chipId,ownerId:who(draft),installedAt:at,...(attachment?{attachment}:{} )};
  adapter.activate(draft,f,{at,location:position(draft),ownerId:who(draft)});
  delete draft.inventory[chipId];Object.assign(s,draft);
- const name=adapter.formName||row.name;return {minutes:0,text:'You fit the autonomous-routines chip inside '+name+', near the base of the neck at the back of the skull. '+name+' takes on a complete, living shape and begins acting independently.',formId,chipId};
+ const name=adapter.formName||row.name;return {minutes:0,text:adapter.installationText||'You fit the autonomous-routines chip inside '+name+', near the base of the neck at the back of the skull. '+name+' takes on a complete, living shape and begins acting independently.',formId,chipId};
 }
 function remove(s,formId){
  const draft=copy(s);
@@ -37,7 +37,7 @@ function remove(s,formId){
  if(draft.inventory?.[link.instanceId])throw Error('This chip is already in inventory.');
  const adapter=profiles.get(formId);adapter?.checkRemove?.(draft,f);adapter?.deactivate?.(draft,f);draft.inventory||={};draft.inventory[link.instanceId]=1;delete f.autonomousRoutinesChip;delete f.autonomy;
  if(formId==='erin'){f.heels.location='inventory';draft.inventory[get('./erin-restoration','EpiErin').ITEM]=1;}else f.storage='inventory';
- Object.assign(s,draft);return {minutes:0,text:'You remove the same chip from inside '+(f.name||formId)+' and return it to your inventory. The form is available for ordinary use.',chipId:link.instanceId};
+ Object.assign(s,draft);return {minutes:0,text:adapter?.removalText||'You remove the same chip from inside '+(f.name||formId)+' and return it to your inventory. The form is available for ordinary use.',chipId:link.instanceId};
 }
 function kibbles(s){const f=s.forms?.kibbles;return f?.autonomousRoutinesChip?.ownerId===who(s)&&f.autonomy?f:null;}
 function companion(s){const f=kibbles(s);return f&&f.autonomy.mode==='following'&&f.autonomy.location===position(s)&&f.resources?.health>0&&f.resources?.resolve>0&&f.resources?.arousal<f.max?.arousal?f:null;}

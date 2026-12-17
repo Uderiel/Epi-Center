@@ -4,7 +4,11 @@
 const M=()=>get('./repository-removal','EpiRepositoryRemoval'),C=()=>get('./repository-consultation','EpiRepositoryConsultation');
 function interpret(s,raw){
  const p=get('./roleplay-input','EpiRoleplayInput').parse(raw);if(!p.expressed)return null;
- const t=p.expressed.replace(/[’]/g,"'").trim(),j=M().job(s),c=j?.consultation,a=s.world?.formRepository?.removal?.accounts?.[get('./relationships','EpiRelationships').player(s)];
+ const t=p.expressed.replace(/[’]/g,"'").trim();
+ // An autonomous chip is the requested object even when its anchor is a heel.
+ // Its owner-operated controller handles it; this is not cursed-item removal.
+ if(/\b(?:autonomous(?:[- ]routines?)?|autonomy)[- ]chip\b/i.test(t))return null;
+ const j=M().job(s),c=j?.consultation,a=s.world?.formRepository?.removal?.accounts?.[get('./relationships','EpiRelationships').player(s)];
  // Private narration has already been separated. Quoted/reported/hypothetical
  // requests cannot grant consent, move a body, spend money or perform treatment.
  const nonRequest=/^(?:imagine|suppose|hypothetically|what if)\b|\b(?:said|says|told me|would say)\b|^[\"“].*[\"”][.!?]?$/i.test(t);

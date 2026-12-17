@@ -3,6 +3,7 @@
 'use strict';const A=get('./appearance-alignment','EpiAppearanceAlignment'),T=get('./appearance-template','EpiAppearanceTemplate'),copy=x=>JSON.parse(JSON.stringify(x)),profiles=new Map();
 function add(id,name,bodyType,raw,answers,source,options={}){const p=A.record({id,name,bodyType,raw,answers,source:[source],...options});profiles.set(id,p);return p;}
 const defs={richard:get('./richard','EpiRichard').definition,daniel:get('./department','EpiDepartment').definition,nadia:get('./marketing','EpiMarketing').definition,priya:get('./priya','EpiPriya').definition,charity:get('./charity','EpiCharity').definition,tits:get('./tits','EpiTits').definition};
+const approvedTrixie=get('./trixie-appearance','EpiTrixieAppearance');profiles.set(approvedTrixie.id,approvedTrixie);
 const approvedLayla=get('./layla-appearance','EpiLaylaAppearance');profiles.set(approvedLayla.id,approvedLayla);
 const approvedAiko=get('./aiko-appearance','EpiAikoAppearance');profiles.set(approvedAiko.id,approvedAiko);
 const approvedRichard=get('./richard-appearance','EpiRichardAppearance');

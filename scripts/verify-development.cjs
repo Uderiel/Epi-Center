@@ -6,6 +6,7 @@ require('./freeze-world-bible.cjs')(process.cwd(),{verifyOnly:true});
 {const r=cp.spawnSync('python3',['scripts/verify-assistant-workflow.py'],{encoding:'utf8'});console.log(r.stdout);if(r.status!==0)throw Error('Assistant workflow verification failed: '+r.stderr);}
 // Check decoded exports against the standing artwork contract, not generator defaults.
 {const r=cp.spawnSync('python3',['scripts/artwork_contract.py','--manifest','rebuild/hub/assets/form-repository/v1/manifest.json'],{encoding:'utf8'});if(r.status!==0)throw Error('Repository artwork contract failed: '+r.stdout+' '+r.stderr);console.log('Repository artwork: 16 exports match the owner standard.');}
+require('./audit-household-groceries.cjs');
 const results=[];let failed=false,namedCases=0;
 for(const dir of ['rebuild/combat','rebuild/hub'])for(const file of fs.readdirSync(dir).filter(n=>n.endsWith('.test.js'))){
  const r=cp.spawnSync(process.execPath,[path.join(dir,file)],{encoding:'utf8'});results.push({file:path.join(dir,file),exitCode:r.status,output:r.stdout,stderr:r.stderr});
