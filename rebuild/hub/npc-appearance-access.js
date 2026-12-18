@@ -9,6 +9,7 @@ for(const [id,args]of Object.entries({'lee-singh':['./lee-appearance','EpiLeeApp
 for(const id of ['anya-singh','spectra'])register(id,()=>({portrait:'assets/character-art-review/'+(id==='anya-singh'?'anya-singh-v1':'spectra-v1')+'.png'}));
 register('eve',()=>{const d=get('./eve-appearance','EpiEveAppearance');return {name:'Eve',overview:d.description,portrait:d.portrait};});
 register('dart',()=>({name:'Dart',portrait:'assets/nadia-voss-dart.jpg',portraitCaption:'Approved reference with Nadia'}));
+register('alia',()=>({name:'Alia',portrait:{src:'assets/character-art-review/alia-v1.png',alt:'Alia at Daily Needs with golden amber eyes and long, flowing waves of dark teal slime.'},portraitSize:{width:1024,height:1536}}));
 register('trixie',()=>{const p=get('./trixie-appearance','EpiTrixieAppearance');return {name:p.name,overview:p.overview,portrait:p.portrait};});
 function eligible(s,id){if(String(id||'').startsWith('form:'))return false;id=idOf(id);if(id==='eve')return true;if(!id||id==='erin'||!Scene().defs[id])return false;const p=Scene().aiProfile(id);return p?.kind!=='form'&&!p?.formDerived;}
 function available(s,id){return eligible(s,id)&&(idOf(id)==='eve'?get('./eve-appearance','EpiEveAppearance').projectionAllowed(s.hub?.location):Scene().canSee(s,idOf(id)));}

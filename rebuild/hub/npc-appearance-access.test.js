@@ -9,3 +9,21 @@ test('every visible independent named NPC uses its actual name rather than a gen
 test('shared control escapes names/public descriptions and never exposes hidden AI dossier',()=>{register('escape-look','A < B',{publicAppearance:'A <green> shirt.'});const s=fresh();s.world.lookActors={'escape-look':{space:B.id+':A'}};const html=Access.panel(s,'escape-look');A(html.includes('A &lt; B'));A(html.includes('&lt;green&gt;'));A(!html.includes('Private hidden'));});
 test('existing old portrait assets are retained at their actual ratio without rewriting their bytes',()=>{const s=fresh();register('legacy-look','Legacy',{portrait:'assets/character-art-review/charity-v1.png',publicAppearance:'Public record'});s.world.lookActors={'legacy-look':{space:B.id+':A'}};const p=Access.resolve(s,'legacy-look');A.equal(p.portrait.width,1024);A.equal(p.portrait.height,1536);A(Access.portrait(s,'legacy-look').includes('aspect-ratio:1024/1536'));});
 test('approved Trixie pixels and public source resolve through the same control only for actual visible presence',()=>{const record=JSON.parse(fs.readFileSync('docs/verification/boutique-art-v144/trixie-appearance.json'));register('trixie','Trixie');const s=fresh();A.equal(Access.resolve(s,'trixie'),null);s.world.lookActors={trixie:{space:B.id+':A'}};const before=JSON.stringify(s),p=Access.resolve(s,'trixie'),bytes=fs.readFileSync('rebuild/hub/'+p.portrait.src);A.equal(record.approved,true);A.equal(crypto.createHash('sha256').update(bytes).digest('hex'),record.sha256);A.equal(p.label,'Look at Trixie');A.equal(p.portrait.width,bytes.readUInt32BE(16));A.equal(p.portrait.height,bytes.readUInt32BE(20));A.match(p.overview,/Australian Shepherd/);A(!p.overview.includes('precise bedside'));A(Access.portrait(s,'trixie').includes('aspect-ratio:1536/1024'));A.equal(JSON.stringify(s),before);s.world.lookActors.trixie.space='Elsewhere:outside';A.equal(Access.panel(s,'trixie'),'');});
+
+test('Alia uses the approved download at Daily Needs only while visible',()=>{
+  const D=require('./daily-needs');
+  D.install();
+  const s={slot:3,playerId:'alia-look',name:'QA',world:{},worldClock:{minutes:1260},hub:{location:D.id},forms:{},appearance:{skin:'human'},inventory:{}};
+  D.enter(s);
+  A.equal(Access.panel(s,'alia'),'');
+  D.ring(s);
+  const {portrait,label}=Access.resolve(s,'npc:alia');
+  A.equal(label,'Look at Alia');
+  A.equal(portrait.src,'assets/character-art-review/alia-v1.png');
+  const png=fs.readFileSync('rebuild/hub/'+portrait.src);
+  A.equal(crypto.createHash('sha256').update(png).digest('hex'),'d8e0fd8fd0e7e3a87dec6d925f2a157e90dd4abe0f0569fb73bfc046e22f8939');
+  A.deepEqual([portrait.width,portrait.height],[png.readUInt32BE(16),png.readUInt32BE(20)]);
+  A(Access.panel(s,'alia').includes(portrait.src));
+  D.leave(s);
+  A.equal(Access.panel(s,'alia'),'');
+});

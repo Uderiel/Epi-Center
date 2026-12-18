@@ -180,7 +180,7 @@ Her normal shower remains the approved **eight-minute shower**. Drying, changing
 
 ## Related rules retained
 
-Weekday24-hour service remains; there is no owner-approved normal midnight–06:08 closure. Before coverage is available, Charity asks players for Daily Needs fatigue-reducing items. No named product, quantity, price, reimbursement or recovery amount is established by that request.
+Weekday24-hour service remains; there is no owner-approved normal midnight–06:08 closure. Before coverage, a player can ask Charity about her fatigue in person or through Customer service at Cherished Touch. The same player can bring one paid Second Wind or Trail Spark of any flavor. Accepting her reimbursement transfers the purchase price from her own wallet and awards +3 relationship points. Declining the payment awards +6 total. Both follow the normal relationship cap. If she is short on gold the player may return later. There is one request per player across appearances and reloads. Charity uses the serving if tired or saves it until the full fatigue relief would apply.
 
 Private/behind-counter access requires75+and her explicit purpose-specific permission; the mask-offer threshold does not replace those permissions. Protected stock stays protected. Selective sensitive disclosure remains separately controlled. The hideout invitation still requires100relationship and success in the twentieth mastery challenge; lowering the ordinary coverage threshold does not lower that gate or invent an entrance quest.
 

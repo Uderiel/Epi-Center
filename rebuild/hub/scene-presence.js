@@ -19,6 +19,7 @@ function present(s,id){return !!defs[id]&&space(s,id)===player(s);}
 function listeners(s){return Object.entries(defs).filter(([id])=>canHear(s,id)&&!actor(s,id)?.sleeping).map(([id,d])=>({id:'npc:'+id,name:d.name})).concat((s.world?.localPlayers||[]).filter(p=>p.present&&sameRoom(p.space,player(s))).map(p=>({id:p.id,name:p.name})));}
 function heard(s,event,recipient){if(!event?.listeners?.includes(recipient))return null;return event.listenerPerceptions?.[recipient]||{understands:true,text:event.text};}
 function speak(s,text,directedTo=null){
+ if(s.world?.dailyNeeds?.conversion?.voluntary)throw Error('You cannot speak during conversion.');
  if(s.world?.priyaFlats?.active)throw Error('An inanimate body cannot speak aloud.');
  const node=typeof module==='object'&&module.exports,P=node?require('./bimbo-virus-penalties'):globalThis.EpiBimboVirusPenalties,V=node?require('./bimbo-virus-presentation'):globalThis.EpiBimboVirusPresentation,R=node?require('./relationships'):globalThis.EpiRelationships;
  const L=node?require('./layla-expression'):globalThis.EpiLaylaExpression;

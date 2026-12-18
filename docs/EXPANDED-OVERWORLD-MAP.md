@@ -107,7 +107,7 @@ Map rendering covers34columns ×27rows, scrolls within the viewport, retains dis
 | 93 | NW Alley (6) | -1 | -3 |
 | 94 | The Doll House | -4 | -3 |
 | 95 | The Cloistered Madame | 4 | -3 |
-| 96 | Nip Tuck Cosmetics | -4 | 3 |
+| 96 | Nip Tiht Cosmetics | -4 | 3 |
 | 97 | Applewood Apartments | 2 | -7 |
 | 98 | Technology Center | 1 | -6 |
 | 99 | Groceries Aplenty | 2 | -4 |

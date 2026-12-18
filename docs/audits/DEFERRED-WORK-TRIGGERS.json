@@ -184,7 +184,26 @@
             "nightlife",
             "household-suppliers"
           ]
+        },
+        {
+          "entities": [
+            "terrence"
+          ]
+        },
+        {
+          "entities": [
+            "trixie"
+          ]
         }
+      ],
+      "next_action": "Keep Wet Lily building/layout and assigned-unit interiors deferred until the owner provides the initial draft and resumes apartment development. Preserve TitsUnit1,SalUnit2,Terrence and Trixie second-floor Unit3 assignments and continue other applicable NPC-template fields. A context reminder is not permission to begin the deferred build.",
+      "must_preserve": [
+        "Owner16December2026 defers Terrence home/building/interior design;personality and approved routine continue. Terrence second-floor Unit3 remains assigned.",
+        "Owner approves Trixie residence Wet Lily Apartments floor2Unit3 while keeping all apartment layouts/interiors deferred. Retain Terrence Unit3;no relationship or room arrangement inferred."
+      ],
+      "sources": [
+        "Owner realtime16December2026:Just add it to the deferred list;Wet Lily initial layout not designed.",
+        "Owner approves Trixie residence Wet Lily Apartments floor2Unit3 while keeping all apartment layouts/interiors deferred. Retain Terrence Unit3;no relationship or room arrangement inferred."
       ]
     },
     "D11": {
@@ -899,6 +918,8 @@
       "triggers": [
         {
           "locations": [
+            "nip-tiht-cosmetics",
+            "nip-tight-cosmetics",
             "nip-tite-cosmetics",
             "nip-tuck-cosmetics"
           ]
@@ -1252,6 +1273,182 @@
         "The F/G consultation corridor is distinct; naming/correcting it does not activate or remove security from D64."
       ],
       "next_action": "Surface D64 for either endpoint/tunnel work; recover private owner record and actual access controllers. Keep traversal and further tunnel design deferred until the owner supplies details."
+    },
+    "D65": {
+      "status": "deferred",
+      "triggers": [
+        {
+          "locations": [
+            "wet-lily-apartments"
+          ]
+        },
+        {
+          "entities": [
+            "sal"
+          ]
+        },
+        {
+          "systems": [
+            "wet-lily-housing",
+            "sal-residence"
+          ]
+        }
+      ],
+      "sources": [
+        "docs/SAL-NPC-DESIGN.md",
+        "rebuild/hub/tits.js"
+      ],
+      "must_preserve": [
+        "Owner moved Sal to Wet Lily233Unit2, the next unit after verified Tits1; Gilded Key plan is superseded.",
+        "Do not reopen unit assignment. Home interior/access/fixtures remain undesigned.",
+        "Routine proposal does not fabricate a finished residence or actual meals/stock/visits."
+      ],
+      "next_action": "Return to Sal home interior/functionality at Wet Lily build; preserve address and continue current NPC review."
+    },
+    "D66": {
+      "status": "deferred",
+      "triggers": [
+        {
+          "locations": [
+            "burkes-sweets"
+          ]
+        },
+        {
+          "entities": [
+            "tits"
+          ]
+        },
+        {
+          "systems": [
+            "tits-likeness-quest",
+            "represented-work"
+          ]
+        }
+      ],
+      "sources": [
+        "docs/BUSINESS-COMPENSATION-AND-SUPPLY-POLICY.md",
+        "docs/DEFERRED-SYSTEMS-TRACKER.md"
+      ],
+      "must_preserve": [
+        "Future quest remains undisclosed and unbuilt; do not invent steps or equivalence proof.",
+        "Recognized work pays the NPC account; player payment follows the private agreement."
+      ],
+      "next_action": "Return only when the owner supplies the future Burke quest design."
+    },
+    "D67": {
+      "triggers": [
+        {
+          "entities": [
+            "mech",
+            "mechs",
+            "mech faction",
+            "mecha faction",
+            "mech foundation"
+          ]
+        },
+        {
+          "systems": [
+            "mech",
+            "mech faction",
+            "mecha faction",
+            "mech combat",
+            "mech encounters",
+            "mech production"
+          ]
+        },
+        {
+          "locations": [
+            "mech territory",
+            "mech faction",
+            "mech foundation"
+          ]
+        }
+      ],
+      "sources": [
+        "docs/COMBAT-FOUNDATIONS-GUIDE.md",
+        "docs/EPI-CENTER-WORLD-BIBLE.md"
+      ],
+      "must_preserve": [
+        "Mech deals 1.60× to Slime and takes 0.40×. Most are electrically charged. No extra charge multiplier specified.",
+        "Material-dependent Mech production is slower than Slime twinning. Slimes often outnumber Mechs and gain attack advantage near water."
+      ],
+      "next_action": "At Mech development, remind the owner of the combat guide chart before refining encounters or choosing missing archetype matchups."
+    },
+    "D68": {
+      "triggers": [
+        {
+          "entities": [
+            "countess",
+            "the countess",
+            "countess minions",
+            "countess associates",
+            "countess faction"
+          ]
+        },
+        {
+          "systems": [
+            "countess",
+            "countess faction",
+            "countess encounters",
+            "countess minions",
+            "countess associates",
+            "countess locations",
+            "countess combat"
+          ]
+        },
+        {
+          "locations": [
+            "countess territory",
+            "countess domain",
+            "countess locations"
+          ]
+        }
+      ],
+      "sources": [
+        "docs/COMBAT-FOUNDATIONS-GUIDE.md",
+        "docs/EPI-CENTER-WORLD-BIBLE.md"
+      ],
+      "must_preserve": [
+        "Defer the Countess and associates until near the end of the first-quarter build after other systems are in place.",
+        "Every directly linked location should reward coordination against a purposeful local advantage. There are no approved blanket multipliers."
+      ],
+      "next_action": "When the Countess or her associates enter development, review the combat guide and remind the owner of the teamwork goal before choosing local threats."
+    },
+    "D69": {
+      "triggers": [
+        {
+          "entities": [
+            "alia-guard-friend",
+            "npc:alia-guard-friend",
+            "Alia’s friend",
+            "Alia",
+            "E6 guard"
+          ]
+        },
+        {
+          "locations": [
+            "Daily Needs",
+            "Daily Needs E6",
+            "Slime Queendom"
+          ]
+        },
+        {
+          "systems": [
+            "Daily Needs quests",
+            "Alia backstory",
+            "Royal Slime Guard backstory"
+          ]
+        }
+      ],
+      "sources": [
+        "docs/DAILY-NEEDS-DESIGN.md",
+        "work/alia-capabilities/author-only.md"
+      ],
+      "must_preserve": [
+        "Use the existing E6 occupant identity. Leave the name and full characterization to the owner.",
+        "Five cylinders are occupied, including Alia’s former parasite. A sixth is empty and reserved for the parasite still embedded in the guard."
+      ],
+      "next_action": "Build out the existing E6 guard once the owner provides her name and fuller backstory. Defer plot outcomes to later quests."
     }
   }
 }

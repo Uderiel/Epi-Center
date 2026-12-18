@@ -14,7 +14,17 @@ function transfer(s,id,{from=playerId(s),to}={}){if(from===playerId(s)||to===pla
 function consume(s,id){guard(s);const item=state(s).records[id];if(item?.source==='burkes'&&item.foodId==='gum')return (typeof module==='object'&&module.exports?require('./gum-effects'):globalThis.EpiGumEffects).start(s,id);if(item?.source==='burkes'&&item.foodId==='cotton')return (typeof module==='object'&&module.exports?require('./candy-effects'):globalThis.EpiCandyEffects).start(s,id);return consumeRecord(s,item);}
 function consumeForActor(s,id,consumer,needs){const item=state(s).records[id];if(!consumer||consumer===playerId(s)||item?.holder!==consumer||!needs||typeof needs!=='object')throw Error('A recorded actor-owned serving and needs record are required.');return consumeRecord(s,item,{consumer,needs});}
 function returnContainer(s,id){guard(s);const item=state(s).records[id],h=item?homeFor(s,item,playerId(s)):null;if(!item||item.status!=='empty'||s.inventory[id]!==1)throw Error('That container is not carried.');if(item.disposable)return dispose(s,id);if(!h?.inside||!(sources.get(item.source)?.canReturn?.(s,h,playerId(s))??(item.source==='burkes'?h.room==='C':h.room==='kitchen')))throw Error('Return this host’s used dish in their kitchen during an actual visit.');item.status='returned';delete s.inventory[id];h.household||={usedDishes:0};h.household.usedDishes=(h.household.usedDishes||0)+1;return {minutes:1,text:item.source==='burkes'?'You return the empty cup at Burke’s counter for '+(item.disposable?'disposal.':'washing.'):'You return the same used container to its host’s kitchen for washing.'};}
-function dispose(s,id){guard(s);const item=state(s).records[id];if(!item||item.status!=='empty'||!item.disposable||s.inventory[id]!==1)throw Error('Only a carried used disposable cup can be disposed of.');item.status='disposed';item.disposedAt=C.ensure(s).minutes;delete s.inventory[id];if(s.equipment?.hands===id)delete s.equipment.hands;return {minutes:0,text:'You dispose of the used cup. It breaks into a brief shimmer of particles, then disappears.'};}
+function dispose(s,id){
+ const disposal=(typeof module==='object'&&module.exports?require('./digital-disposal'):globalThis.EpiDigitalDisposal);
+ const item=s.world?.servedItems?.records?.[id];
+ if(!item)return disposal.dispose(s,id);
+ guard(s);
+ if(item.status!=='empty'||!item.disposable||s.inventory[id]!==1||item.holder&&item.holder!==playerId(s)||s.hub?.travel)throw Error('Only your carried used disposable cup can be disposed of.');
+ const text='You drop the empty cup. '+disposal.release(s);
+ item.status='disposed';item.disposedAt=C.ensure(s).minutes;
+ delete s.inventory[id];if(s.equipment?.hands===id)delete s.equipment.hands;
+ return {minutes:0,text};
+}
 function hold(s,id){guard(s);const x=state(s).records[id];if(!x||x.status!=='ready'||x.kind!=='tea'||s.inventory[id]!==1)throw Error('Carry a ready drink before holding it.');s.equipment||={};if(s.equipment.hands&&s.equipment.hands!==id)throw Error('Put down the item in your hands first.');s.itemDefinitions||={};s.itemDefinitions[id]={id,name:x.name,slot:'hands',kind:'held-drink',coverage:['hands']};s.equipment.hands=id;return {minutes:0,text:'You hold '+x.name+'. It is the same drink in your carried inventory.'};}
 function unhold(s,id){guard(s);if(s.equipment?.hands!==id)throw Error('That drink is not held.');delete s.equipment.hands;return {minutes:0,text:'You put the drink back among your carried items.'};}
 return Object.freeze({guardServing,registerSource,transfer,consumeForActor,hold,unhold,dispose,ownerName,state,issue,list,consume,returnContainer});});

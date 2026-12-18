@@ -1,0 +1,318 @@
+{
+  "status": "approved",
+  "location": "Daily Needs",
+  "assets": [
+    {
+      "id": "storefront",
+      "label": "Storefront",
+      "period": "day",
+      "file": "day/outside.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "8c1ee3ff32dc4dcac7e442daf455f0ad6f97aee4c14b816af86ce0c56bcd1b10",
+      "status": "approved",
+      "sourceOriginalSha256": "59ca71322ef68c7dfb5ce9a17331152f606fd162ab17841909f4c810b2d6cf05"
+    },
+    {
+      "id": "storefront",
+      "label": "Storefront",
+      "period": "night",
+      "file": "night/outside.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "01a9913783e95e16383b9298de79a02bc3816631454bb3bd2c4c4dfc83938d8a",
+      "status": "approved",
+      "sourceOriginalSha256": "59ca71322ef68c7dfb5ce9a17331152f606fd162ab17841909f4c810b2d6cf05"
+    },
+    {
+      "id": "A",
+      "label": "Sales floor",
+      "period": "day",
+      "file": "day/a.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "95f21ed73e623982d49f3e027b85ef9e864c5e20f528cb4cb77b4bc8b478dc28",
+      "status": "approved",
+      "sourceOriginalSha256": "0441f6d614d44d330756431fba688b0cd3636941165df7a3a30972da21f38282"
+    },
+    {
+      "id": "A",
+      "label": "Sales floor",
+      "period": "night",
+      "file": "night/a.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "2fe302667a3c38968babfb0914225dc1f2cb97daf98057d6e135e5b95fd6ccdb",
+      "status": "approved",
+      "sourceOriginalSha256": "0441f6d614d44d330756431fba688b0cd3636941165df7a3a30972da21f38282"
+    },
+    {
+      "id": "B",
+      "label": "Register",
+      "period": "day",
+      "file": "day/b.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "69cf6ebcaf11c4015a729641cd336a19e0eb0f78f8e3018ff980c3d9c0472481",
+      "status": "approved",
+      "sourceOriginalSha256": "f13c90059b876210edaf28be733657192bc05db775ab45dcf95971ffb4e3eb25"
+    },
+    {
+      "id": "B",
+      "label": "Register",
+      "period": "night",
+      "file": "night/b.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "0d6b97f2f037950dae5185c548b885734a07c4e6c1f124b9f2782c5f5001cb56",
+      "status": "approved",
+      "sourceOriginalSha256": "f13c90059b876210edaf28be733657192bc05db775ab45dcf95971ffb4e3eb25"
+    },
+    {
+      "id": "C",
+      "label": "Staff room",
+      "period": "day",
+      "file": "day/c.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "221782ffd93b5b5b4d366cd6956b7b087f998b45a0af387eee67a2d0532be50c",
+      "status": "approved",
+      "sourceOriginalSha256": "73341a69e7a79ffb9d6fb95b4eb0fb8580f5c015e0b71df0acf34f3ffbac1424"
+    },
+    {
+      "id": "C",
+      "label": "Staff room",
+      "period": "night",
+      "file": "night/c.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "2b61825cbf4612c122a77bc291c2277d94ffc7f2449fc75f999ed6ab05b5956f",
+      "status": "approved",
+      "sourceOriginalSha256": "73341a69e7a79ffb9d6fb95b4eb0fb8580f5c015e0b71df0acf34f3ffbac1424"
+    },
+    {
+      "id": "D",
+      "label": "Stair landing and cell corridor",
+      "period": "day",
+      "file": "day/d.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "e0669e43ac71e840f04a0da36b77c64ba532d9715a1751466397e3e64d3b649d",
+      "status": "approved",
+      "sourceOriginalSha256": "57578190fb15176ac759df119b93951800a4adadd91ce01b2f5e0542cfac7868"
+    },
+    {
+      "id": "D",
+      "label": "Stair landing and cell corridor",
+      "period": "night",
+      "file": "night/d.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "9f2d312f30f32707092f363384d46d002a12502e2393aecd3e4e190ad507e857",
+      "status": "approved",
+      "sourceOriginalSha256": "57578190fb15176ac759df119b93951800a4adadd91ce01b2f5e0542cfac7868"
+    },
+    {
+      "id": "E1",
+      "label": "West cell 1",
+      "period": "day",
+      "file": "day/e1.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "da73e8b84ac9ec1c79e6675792bf169b5c8d57af8dfedc6ae6737db8d24c9eae",
+      "status": "approved",
+      "sourceOriginalSha256": "9b646a913837d2a167d0dd2191ec8d992dc57bd06fee6c558b96b9d938f83d8a"
+    },
+    {
+      "id": "E1",
+      "label": "West cell 1",
+      "period": "night",
+      "file": "night/e1.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "e75eea47d7aec9bec0026673067bd48b7da06d8c23d51a459fa49d81e8be135a",
+      "status": "approved",
+      "sourceOriginalSha256": "9b646a913837d2a167d0dd2191ec8d992dc57bd06fee6c558b96b9d938f83d8a"
+    },
+    {
+      "id": "E2",
+      "label": "West cell 2",
+      "period": "day",
+      "file": "day/e2.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "254d8ed1844121dd20ec7103a365a34dd5802a093626b6f2f7445e5475038034",
+      "status": "approved",
+      "sourceOriginalSha256": "5bc40ccbc9836a9c6f349c1c4c72a9d82c5b47aa124b69b009ebc5d8fd6d2aba"
+    },
+    {
+      "id": "E2",
+      "label": "West cell 2",
+      "period": "night",
+      "file": "night/e2.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "1093c9ce46eb13bc6bcad5054d0589ee3443ea7fbd2eaa4f08d5e94ca030722d",
+      "status": "approved",
+      "sourceOriginalSha256": "5bc40ccbc9836a9c6f349c1c4c72a9d82c5b47aa124b69b009ebc5d8fd6d2aba"
+    },
+    {
+      "id": "E3",
+      "label": "West cell 3",
+      "period": "day",
+      "file": "day/e3.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "5f2e6e523ba775c0f93c050812876c9b9346ea6312dea726d5407c883d7c1931",
+      "status": "approved",
+      "sourceOriginalSha256": "76a6d1cdbedfcaff89676835d668694cd06d046da6793aa64b7261fe9c00f3b5"
+    },
+    {
+      "id": "E3",
+      "label": "West cell 3",
+      "period": "night",
+      "file": "night/e3.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "111aefe73b28757f8ea57119e66d2993227a17a934ca06dd2cc00cd08401c311",
+      "status": "approved",
+      "sourceOriginalSha256": "76a6d1cdbedfcaff89676835d668694cd06d046da6793aa64b7261fe9c00f3b5"
+    },
+    {
+      "id": "E4",
+      "label": "East cell 1",
+      "period": "day",
+      "file": "day/e4.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "4fe6c2ca8b9ffc0adab5dc43e15411e92a31ed0313f7bc7525f035f7ea5e81ad",
+      "status": "approved",
+      "sourceOriginalSha256": "5b174188b9bc07fdfe88badf7a30f010a6901238ca316fba3ad96881b18ad958"
+    },
+    {
+      "id": "E4",
+      "label": "East cell 1",
+      "period": "night",
+      "file": "night/e4.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "967472dfd6b40bf07ca61d1b447e75ebb411fa6e0cee69b2b578b533eca54202",
+      "status": "approved",
+      "sourceOriginalSha256": "5b174188b9bc07fdfe88badf7a30f010a6901238ca316fba3ad96881b18ad958"
+    },
+    {
+      "id": "E5",
+      "label": "East cell 2",
+      "period": "day",
+      "file": "day/e5.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "0f24dc6986ca189d32772b1d2a2661b57999907604a84f429aa623d2d9a1c0ff",
+      "status": "approved",
+      "sourceOriginalSha256": "4ea8cc0af55f7cbb93c455252254416f428ddafb74167ac788dce444ee9b9b59"
+    },
+    {
+      "id": "E5",
+      "label": "East cell 2",
+      "period": "night",
+      "file": "night/e5.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "527872d605015b36030fdfc252ce0478ff74276149c99be9480d8c1f0c4da3ef",
+      "status": "approved",
+      "sourceOriginalSha256": "4ea8cc0af55f7cbb93c455252254416f428ddafb74167ac788dce444ee9b9b59"
+    },
+    {
+      "id": "E6",
+      "label": "Occupied northeast cell",
+      "period": "day",
+      "file": "day/e6.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "3498e3b67dc0b346d03e13f1a00114a5bc45ef94ef17dab51d5ddc2974dd1b62",
+      "status": "approved",
+      "sourceOriginalSha256": "9f37252d33562bb87acecd647e0506656ae9b8d1e0068b2d08fc6c740566ca2a"
+    },
+    {
+      "id": "E6",
+      "label": "Occupied northeast cell",
+      "period": "night",
+      "file": "night/e6.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "c7ccc2b7e71c19cea597ce552743c7e607c95d5227b9f5340e7fb971cec92509",
+      "status": "approved",
+      "sourceOriginalSha256": "9f37252d33562bb87acecd647e0506656ae9b8d1e0068b2d08fc6c740566ca2a"
+    },
+    {
+      "id": "F",
+      "label": "Alia’s study",
+      "period": "day",
+      "file": "day/f.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "a7c68892860c6a2bd5b751eb5834673b132b990383c96d9fd845cdb6f596211b",
+      "status": "approved",
+      "sourceOriginalSha256": "e4286eaed32a853f71df4834a4f2d9be7defdb4e32b3b30d432119ef3daa1a37"
+    },
+    {
+      "id": "F",
+      "label": "Alia’s study",
+      "period": "night",
+      "file": "night/f.jpg",
+      "size": [
+        1100,
+        733
+      ],
+      "sha256": "0f12f2c698497d7cfda9e08c163c7cbcc62dbda006446570b0b0d63730745426",
+      "status": "approved",
+      "sourceOriginalSha256": "e4286eaed32a853f71df4834a4f2d9be7defdb4e32b3b30d432119ef3daa1a37"
+    }
+  ]
+}

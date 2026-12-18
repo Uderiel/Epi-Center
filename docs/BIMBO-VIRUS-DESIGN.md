@@ -312,3 +312,27 @@ Owner viewed and approved actual neon-pink v2. The unchanged1024×1536 image is 
 Fourteen focused cases/two suites and eight simulated browser checks pass,including exact approved image loading,phone/desktop layout,reload,read-only lookup,current24-field inspection and body isolation. Approved club appearance,dimensions and High1.05 gain remain;later saved physical/cosmetic changes stay current. Image outfit/background do not grant equipment,change skin material or define a room. Black v1 is retained as an archive. No image generation,Cydonia call,worker change or publication. Evidence:verification/club-portrait-approved/results.json.
 
 This completes the variant artwork pass. Earlier remaining gym/sorority full-template additions remain separately marked proposal-only;image approval does not silently implement those body additions.
+
+## Animal immunity and character vulnerability
+
+Ordinary animals, including dogs, cats, Dart and all Pet Boutique species, cannot contract the bimbo virus. Immunity follows the actual animal record. A player switching into a temporary form retains the player’s underlying identity and any previous infection.
+
+Sal, Trixie and Terrence have skin and a protective layer of fur. They remain susceptible and comfortable serving carriers. Alia has no protective epidermis and is among the most vulnerable characters even when her gel firms.
+
+### Susceptibility defaults for qualifying game events
+
+| Character or form | Endurance | DC adjustment | First check | Second check |
+| --- | ---: | ---: | ---: | ---: |
+| Standard example | 4 | 0 | 35% | 45% |
+| Sal | 6 | −3 | 10% | 20% |
+| Terrence | 5 | −3 | 15% | 25% |
+| Trixie | 4 | −3 | 20% | 30% |
+| Alia | 8 | +10 | 65% | 75% |
+| Alia with firm gel | 8 | +8 | 55% | 65% |
+| Ordinary animal | — | No roll | 0% | 0% |
+
+Each percentage is the chance of failing a single required resistance check. Roll d20 plus current Endurance against DC 12 plus the profile adjustment and two per prior check. A tie succeeds. A natural 1 fails and a natural 20 succeeds, limiting nonimmune odds to 5–95%. The sequence resets after 120 game minutes without exposure. Each full Endurance point removes one failing face until the floor is reached.
+
+All three staff share the same 15 percentage point reduction. An active Royal Slime Guard body adds 50 points, or 40 if the event specifies firm gel. These figures use the same Endurance as the comparison body. A player in guard form uses the player's own Endurance. Returning to human form restores the usual modifier.
+
+The shared resolver can calculate NPC rolls. The existing event and progression controller applies to players. These defaults introduce no autonomous NPC infection events. Shopping, handling currency and checking the odds generate no rolls.

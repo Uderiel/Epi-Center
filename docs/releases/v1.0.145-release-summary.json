@@ -1,0 +1,56 @@
+{
+  "version": "1.0.145",
+  "baseline": "dd237f3f384f69366e6b68629ff80572f084cb88",
+  "state": "Verified local candidate",
+  "published": false,
+  "scope": "docs/releases/v1.0.145-synopsis.md",
+  "clientManifest": "docs/releases/v1.0.145-client-manifest.json",
+  "clientFiles": 682,
+  "workerUnchanged": true,
+  "bible": {
+    "version": "1.0.145",
+    "canonical": "docs/EPI-CENTER-WORLD-BIBLE.md",
+    "frozen": "docs/bible/v1.0.145-world-bible.md",
+    "bytes": 150124,
+    "sha256": "87bc2fb59b19faa68d49757ed32349823ac8582b9a82144b60c5a23313a5bd7b"
+  },
+  "verification": {
+    "native": {
+      "namedCases": 4915,
+      "suites": 377,
+      "report": "docs/releases/v1.0.145-tests.json",
+      "reruns": [
+        "rebuild/hub/erin-life.test.js",
+        "rebuild/hub/form-reference.test.js"
+      ]
+    },
+    "browser": {
+      "desktop": {
+        "jump": 15,
+        "clock": 15,
+        "artwork": 28,
+        "slots": 10,
+        "carrier": 5,
+        "immunity": 1,
+        "items": 5,
+        "offline": 1,
+        "rates": 1
+      },
+      "phone": {
+        "jump": 15,
+        "clock": 15,
+        "artwork": 28,
+        "slots": 10,
+        "carrier": 5,
+        "immunity": 1,
+        "items": 5,
+        "offline": 1,
+        "rates": 1
+      }
+    },
+    "artwork": 24,
+    "paidAI": false,
+    "ownerSavesUsed": false,
+    "limits": "Targeted Chromium tests at desktop and phone widths. The historical full browser matrix was outside this run."
+  }
+}

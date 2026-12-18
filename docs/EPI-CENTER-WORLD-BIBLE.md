@@ -1,3 +1,15 @@
+## Epi-Center v1.0.145 · Daily Needs
+
+This update builds on v1.0.144 and preserves the Pet Boutique and existing saves.
+
+- Daily Needs opens off the Central Hub. The cherry blossoms continue across the storefront. Twelve views switch between day and night, including the sales floor, register, staff spaces and secure sublevel.
+- Alia handles stock, checkout, interruptions and the night chime. Room A cameras record silent in-game events. Conversations stay on their own floor.
+- Players can carry supplies, use the Consumables drawer, set up Homehands and help Charity. Tits pays for her own fatigue relief. Used disposables disappear after five game minutes.
+- Relationship decisions and personal conversations persist by player. Room C visits require an invitation at 75. The six cells and study remain restricted.
+- Voluntary Royal Slime Guard conversion opens at 50 and takes two game hours. The form persists until reconstruction. Alia teaches defense, recovery and the concealed spear and shield. A 5,000-gold reconstruction at Nip Tiht Cosmetics restores the original body and supplies one return vial.
+- Restoratives cost a Main action during combat. Arousal relief cannot interrupt the virus. The shared resistance calculation uses Endurance and the current body. The three furred staff share one modifier. Ordinary animals are immune.
+- Future quests, the hidden tunnel, the guard’s full character story, faction damage integration and autonomous NPC infection progression stay outside this release. The AI worker is unchanged.
+
 ## Local candidate v1.0.144 · Pet Boutique
 
 This candidate retains v1.0.143 as its published baseline. It adds the local Boutique work including staff and portraits, retail equipment, habitat care, registration and the adoption gallery, boarding, grooming, laundry, clinical visits, the care bot, Room H appointments, offspring and voluntary sales. Related changes include schedules, dialogue, inventory, freight, custody, the Technology Center catalogue and supporting civilian and household systems. No new combat attributes or treatment rates apply to supplier arrivals.
@@ -24,10 +36,11 @@ Deployment status is recorded in CURRENT-STATUS.md and the release summary, not 
 This candidate carries the approved Repository storage/security, Room F optional-restoration removal, Room G mastered-unworn-form conversion, biomechanical outcomes, stands/chips and existing gated casino/Aiko components, together with the owner-requested interface, save/navigation and AI integration repairs. Current component scope and deferred systems are recorded in releases/v1.0.142-synopsis.md and the source-backed snapshot. Short room summaries preserve full examination; resistance highlights reflect actual availability. Eve disregards panic/bad-event reports and offers no invented rescue/security dispatch. Accepted-cat home directions use real roads and the existing open-window/fire-escape connection. Paid model failures and authored fallback are not counted as correct generated speech. This is release preparation, not deployment or a completed-whole-game statement; later deployment evidence belongs in status/handoff rather than modifying this frozen canon.
 
 <!-- current-release-profiles:begin -->
-## Source-backed profiles for v1.0.144
+## Source-backed profiles for v1.0.145
 
 | Entity | Rarity | Endurance | Fitness | Intuition | Reflexes | Willpower | Reasoning | Stability | Presence | Insight | Influence | Total |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Alia | Rare | 8 | 8 | 6 | 7 | 8 | 7 | 7 | 4 | 7 | 3 | 65 |
 | Richard Carter | Common | 3 | 3 | 4 | 3 | 6 | 7 | 6 | 5 | 4 | 4 | 45 |
 | Daniel Mercer | Common | 5 | 4 | 4 | 4 | 5 | 7 | 5 | 4 | 4 | 3 | 45 |
 | Nadia Voss | Common | 3 | 3 | 4 | 3 | 5 | 6 | 5 | 6 | 5 | 5 | 45 |

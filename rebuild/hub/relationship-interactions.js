@@ -27,15 +27,43 @@ function award(s,id,kind,key,details={}){const R=get('./relationships','EpiRelat
 function media(s,id){const R=get('./relationships','EpiRelationships'),key=R.entity(id),d=s.world?.priyaCat?.date;if(key==='npc:priya'&&d?.status==='watching'&&get('./priya','EpiPriya').identity(s)===d.identity&&s.world.priyaHome?.inside&&s.world.priyaHome.room==='living')return {id:'date:'+d.at,title:'romantic comedy'};const a=s.world?.sharedActivities?.current;if(a?.status==='active'&&a.participants?.some(p=>p===key||'npc:'+p===key)&&/watch|film|movie|television|comedy/i.test([a.kind,a.title].join(' ')))return {id:'shared:'+a.id,title:a.title};if(key==='form:erin'&&s.erinRestoration?.activities?.current?.kind==='watch'&&s.erinRestoration.activities.current.status==='active'&&get('./erin-restoration','EpiErin').inside(s)&&s.world.applewood?.room===s.erinRestoration.activities.current.room)return {id:'erin-watch:'+s.erinRestoration.activities.current.startedAt,title:'television'};return null;}
 function keySpecialist(s,id,raw,options){if(get('./relationships','EpiRelationships').entity(id)!=='npc:spectra')return null;return get('./repository-specialists','EpiRepositorySpecialists')?.processSpeech(s,id,raw,options);}
 function conversation(s,id,raw,{remote=false,event}={}){if(!available(s,id,{remote,audible:true}))return null;const Boundaries=get('./repository-social-boundaries','EpiRepositorySocialBoundaries'),boundary=Boundaries?.process(s,id,raw,{event});if(boundary)return boundary;const specialist=keySpecialist(s,id,raw,{event});if(specialist)return specialist;const compliment=get('./aniya-compliments','EpiAniyaCompliments')?.process(s,id,raw,{event});if(compliment)return compliment;const Input=get('./roleplay-input','EpiRoleplayInput'),p=Input.parse(String(raw||''));if(!p.expressed||p.privateNarration)return null;const text=p.expressed.trim().replace(/^i (?:say|speak|talk) to [^:\n]{1,60}:\s*/i,'').replace(/…/g,' ').replace(/\.{2,}/g,' ').replace(/\b(?:[Mm]y\s+\w+(?:\s+\w+)?|[Ss]omeone|[Ss]omebody|[Hh]e|[Ss]he|[Tt]hey|[A-Z][a-z]+)\s+(?:said|says|wrote|writes|claimed|told me)\b[^.!?\n]*/g,'').trim();if(/\b(?:hypothetically|imagine|pretend|what if|if i|if we|suppose|never said|didn[’']t say|not saying|someone said|she said|he said|they said)\b/i.test(text))return null;const R=get('./relationships','EpiRelationships'),key=R.entity(id);if(key==='npc:dart')return null;const m=memory(s,key),pr=profile(key),at=now(s),sc=scope(s,key),normalized=words(text).join(' '),old=m.turns.find(t=>t.normalized===normalized&&t.scope===sc);if(old)return old.result?{...old.result,applied:false,delta:0,duplicate:true}:null;
+const alia=key==='npc:alia'?get('./alia-character','EpiAliaCharacter'):null;
+if(alia&&event?.directedTo===key&&event.playerId===R.player(s)){
+ const repair=alia.conflict(text,m.aliaRepair);
+ if(repair){
+  if(repair.stage)m.aliaRepair=repair.stage;
+  return null;
+ }
+}
+const reaction=alia?.storyReaction(text);
 let kind=null,topic=null;const topicRow=Object.entries(pr.interests||{}).find(([,aliases])=>aliases.some(a=>phrase(text,a))),question=/^(?:(?:like|uhm|um|uh|er)[,\s]*)*(?:what|why|how|tell me|do you|can you tell|could you tell)\b/i.test(text),detail=words(text).length>=7;
 if(!/\b(?:don[’']t think|do not think|never thought|isn[’']t|is not|not boring|not pointless|not stupid)\b/i.test(text)&&/\b(?:who cares|that(?:'s| is) (?:boring|pointless|stupid)|your .{0,30} (?:is|are) (?:stupid|pointless)|i don'?t care (?:about|what))\b/i.test(text)){kind='dismissal';topic=m.pendingInterest?.topic||topicRow?.[0]||'conversation';}
 else if(Object.values(m.boundaries).some(b=>b.presentation===presentation(s)&&b.active&&b.scope===sc&&b.space===get('./scene-presence','EpiScene').player(s))&&/\b(?:do it anyway|i insist|i don'?t care|you must|you have to|i won'?t take no)\b/i.test(text)){kind='boundary-pressure';topic=Object.keys(m.boundaries).find(k=>m.boundaries[k].active);}
+else if(alia?.compliment(text)){kind='specific-compliment';topic='compliment';}
+else if(reaction?.boast||reaction?.claim){topic=reaction.boast?'boast':'claim';}
+else if(reaction?.personal){kind='personal-sharing';topic='personal-story';}
 else if(topicRow&&m.pendingInterest?.topic===topicRow[0]&&m.pendingInterest.scope===sc&&m.pendingInterest.presentation===presentation(s)&&m.pendingInterest.space===get('./scene-presence','EpiScene').player(s)&&!question&&detail){kind='thoughtful-interest';topic=topicRow[0];}
 else if(!/\b(?:you made me (?:smile|laugh)|i appreciate how|i(?:'m| am) here (?:for you|to listen)|that sounds (?:hard|difficult|tough)|you deserve|i respect)\b/i.test(text)&&media(s,key)&&/\b(?:film|movie|scene|character|characters|ending|plot|lead|leads|comedy|joke|story)\b/i.test(text)&&detail&&!/\b(?:want to watch|let.?s watch|could we watch)\b/i.test(text)){kind='shared-media';topic=media(s,key).id;}
 else if(/\b(?:i (?:once|used to|grew up|visited|learned|remember|tried|baked|cooked|made|collect)|when i was|my (?:family|first|favorite|favourite|experience|childhood))\b/i.test(text)&&detail){kind='personal-sharing';topic='personal-story';}
 else if(/\b(?:i(?:'m| am) here (?:for you|to listen)|that sounds (?:hard|difficult|tough)|you deserve (?:a break|kindness|credit)|i respect (?:your|that)|i appreciate how|you made me (?:smile|laugh))\b/i.test(text)){kind='considerate-kindness';topic='kindness';}
 else if(/\b(?:i (?:really )?(?:like|love|admire|appreciate) your|your .{1,35} (?:is|are|looks?|sounds?) (?:beautiful|lovely|wonderful|thoughtful|creative|great)|you(?:'re| are) (?:so )?(?:thoughtful|creative|kind|lovely|wonderful|beautiful))\b/i.test(text)){kind='specific-compliment';topic='compliment';}
-if(question&&topicRow)m.pendingInterest={topic:topicRow[0],scope:sc,at,presentation:presentation(s),space:get('./scene-presence','EpiScene').player(s)};let result=kind?award(s,key,kind,sc+':'+kind+':'+topic,{topic}):null;m.turns.push({at,scope:sc,normalized,result});m.turns=m.turns.slice(-60);return result;}
+if(question&&topicRow)m.pendingInterest={topic:topicRow[0],scope:sc,at,presentation:presentation(s),space:get('./scene-presence','EpiScene').player(s)};let result=kind?award(s,key,kind,sc+':'+kind+':'+topic,{topic}):null;
+if(reaction&&kind!=='boundary-pressure'&&kind!=='dismissal'){
+ // One receipt per distinct reaction per game day, even on a rephrased retelling.
+ for(const bonus of reaction.bonuses){
+  const extra=award(s,key,bonus,sc+':'+bonus,{topic:bonus});
+  result=result?{...result,applied:result.applied||extra.applied,delta:result.delta+extra.delta,value:extra.value}:extra;
+ }
+ if(reaction.boast||reaction.claim)result={kind:topic,applied:false,delta:0,value:R.peek(s,key)};
+}
+if(alia&&event?.directedTo===key&&event.playerId===R.player(s)&&kind!=='dismissal'&&kind!=='boundary-pressure'&&!reaction?.boast){
+ const visit=s.world?.dailyNeeds?.visit;
+ // Room C has its own short-lived conversation. Never recycle it as a public follow-up.
+ const heard=get('./scene-presence','EpiScene').heard(s,event,key);
+ if(!visit?.paused&&event.space!=='Daily Needs:C'&&heard?.understands)
+  alia.rememberDetails(m,heard.text===event.text?p.expressed:heard.text,event.presentationKey,at,visit?.player===event.playerId?visit:null);
+}
+m.turns.push({at,scope:sc,normalized,result});m.turns=m.turns.slice(-60);return result;}
 function observeReply(s,id,text){if(!available(s,id,{speech:false}))return;const key=get('./relationships','EpiRelationships').entity(id);if(key==='npc:dart')return;const m=memory(s,key);const isBoundary=/\b(?:please stop|i(?:'m| am) not comfortable|i don[’']t want (?:that|this)|give me (?:some )?space|do not do that|don[’']t do that)\b/i.test(text);m.lastReply={text:String(text).slice(0,1200),at:now(s),space:get('./scene-presence','EpiScene').player(s),boundary:isBoundary};if(/\b(?:please stop|i(?:'m| am) not comfortable|i don[’']t want (?:that|this)|give me (?:some )?space|do not do that|don[’']t do that)\b/i.test(text))recordBoundary(s,key,{resolved:true,eventId:'spoken-boundary:'+scope(s,key),subject:'the stated boundary'});}
 function recordBoundary(s,id,{resolved,eventId,subject,active=true}={}){if(resolved!==true||!eventId||!subject)throw Error('Record an actual NPC boundary.');const m=memory(s,id);m.boundaries[eventId]={subject,active,presentation:presentation(s),scope:scope(s,id),at:now(s),space:get('./scene-presence','EpiScene').player(s)};m.lastReply={...m.lastReply,boundary:active,at:now(s)};}
 function recordCompletedHelp(s,id,eventId){const R=get('./relationships','EpiRelationships'),m=memory(s,id),c=m.commitments[eventId];if(c?.status!=='completed'||c.kind!=='help')throw Error('A real accepted help commitment must be completed first.');const event='universal-help:'+eventId,out=R.event(s,id,'favor',event,{delta:0});if(out.applied)m.receipts.push({kind:'favor',eventId:event,at:now(s),...out,details:{commitmentId:eventId,status:'completed'}});return out;}

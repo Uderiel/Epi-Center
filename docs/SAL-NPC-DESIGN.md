@@ -299,3 +299,7 @@ Owner approved concrete retrieval-versus-strike draft. SAL-CORE-AGGRESSION-IMPLE
 ## Portrait accepted and shared access —5December2026
 
 Owner accepts exact sal-v1.png depiction as-is. No image regeneration or written-anatomy changes. Named Look at Sal control now uses shared current/future independent NPC appearance contract in communication and boutique panels. Phones remain deferred. Currentproof:work/npc-appearance-access/verification-summary.json. WholeNPC/boutique dependencies remain;approved universalbusinessdelivery fees/restocking remain the next known business implementation.
+
+## Contact with carriers
+
+Sal is comfortable serving bimbo virus carriers. Fur adds a protective layer over the epidermis, so Sal is less apprehensive than Alia. Infection remains possible. Keep the usual precautions and respect customer privacy. Ordinary animals of every species are immune.
