@@ -1,8 +1,8 @@
 {
   "version": "1.0.145",
   "baseline": "dd237f3f384f69366e6b68629ff80572f084cb88",
-  "state": "Verified local candidate",
-  "published": false,
+  "state": "Published and verified on GitHub Pages",
+  "published": true,
   "scope": "docs/releases/v1.0.145-synopsis.md",
   "clientManifest": "docs/releases/v1.0.145-client-manifest.json",
   "clientFiles": 682,
@@ -51,6 +51,767 @@
     "artwork": 24,
     "paidAI": false,
     "ownerSavesUsed": false,
-    "limits": "Targeted Chromium tests at desktop and phone widths. The historical full browser matrix was outside this run."
+    "limits": "Targeted Chromium tests at desktop and phone widths. The historical full browser matrix was outside this run.",
+    "public": {
+      "total": 124,
+      "results": [
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Title loads with current145 assets",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "New Character opens character creation",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Hub loads and identifies actual build145",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Synthetic player loaded with AI and live time off",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Navigate character",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Navigate appearance",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Navigate equipment",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Navigate inventory",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Navigate journal",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Navigate map",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Navigate settings",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Navigate play",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Play composer and Send are accessible",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Wait one hour advances real game clock by60minutes",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Reload retains synthetic player and advanced clock",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "Play has no horizontal viewport overflow",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "No uncaught browser errors",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "desktop",
+          "name": "No failed same-site assets",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Title loads with current145 assets",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "New Character opens character creation",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Hub loads and identifies actual build145",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Synthetic player loaded with AI and live time off",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Navigate character",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Navigate appearance",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Navigate equipment",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Navigate inventory",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Navigate journal",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Navigate map",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Navigate settings",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Navigate play",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Play composer and Send are accessible",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Wait one hour advances real game clock by60minutes",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Reload retains synthetic player and advanced clock",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "Play has no horizontal viewport overflow",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "No uncaught browser errors",
+          "passed": true
+        },
+        {
+          "suite": "smoke",
+          "device": "phone",
+          "name": "No failed same-site assets",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "Tuesday dawn stock count",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "one receipt and final bar sold",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "sold out shelf",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "service pauses a visit",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "visit resumes on right subject",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "weekly and threshold orders reconciled",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "quiet hours before chime",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "night service",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "six changes before mid-stay reload",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "trained bindings",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "overnight and pre-delivery",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "Wednesday 11 delivery exactly once",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "player ledger and staff return",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "original human restored for 5000 gold",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "desktop",
+          "name": "return vial consumed once with training",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "Tuesday dawn stock count",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "one receipt and final bar sold",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "sold out shelf",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "service pauses a visit",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "visit resumes on right subject",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "weekly and threshold orders reconciled",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "quiet hours before chime",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "night service",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "six changes before mid-stay reload",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "trained bindings",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "overnight and pre-delivery",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "Wednesday 11 delivery exactly once",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "player ledger and staff return",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "original human restored for 5000 gold",
+          "passed": true
+        },
+        {
+          "suite": "shop",
+          "device": "phone",
+          "name": "return vial consumed once with training",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "night outside",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "night outside expanded",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "day outside expanded",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "day outside",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "day a",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "day b expanded",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "register stays in A",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "night b expanded",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "night a",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "silent playback after unpaid exit and reload",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "sales floor only",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "after-hours lab work",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "eight full oak barrels",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "E6 is sole occupant, all door indicators secure",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "five specimens and a reserved empty cylinder",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "open side aisle",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "no unattended tablet access",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "Alia returns to B",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "tablets at counter",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "purchase from A",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "night c",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "invited visit to C",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "locked stair interaction",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "back to work",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "customer cannot see private details",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "notebook resumes through the chime and reload",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "night outside",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "desktop",
+          "name": "no restricted image request",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "night outside",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "night outside expanded",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "day outside expanded",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "day outside",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "day a",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "day b expanded",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "register stays in A",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "night b expanded",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "night a",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "silent playback after unpaid exit and reload",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "sales floor only",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "after-hours lab work",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "eight full oak barrels",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "E6 is sole occupant, all door indicators secure",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "five specimens and a reserved empty cylinder",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "open side aisle",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "no unattended tablet access",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "Alia returns to B",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "tablets at counter",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "purchase from A",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "night c",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "invited visit to C",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "locked stair interaction",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "back to work",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "customer cannot see private details",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "notebook resumes through the chime and reload",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "night outside",
+          "passed": true
+        },
+        {
+          "suite": "views",
+          "device": "phone",
+          "name": "no restricted image request",
+          "passed": true
+        },
+        {
+          "suite": "rates",
+          "device": "desktop",
+          "name": "read-only previews and all d20 outcomes for seven profiles",
+          "passed": true
+        },
+        {
+          "suite": "rates",
+          "device": "phone",
+          "name": "read-only previews and all d20 outcomes for seven profiles",
+          "passed": true
+        }
+      ],
+      "matched": 682,
+      "files": 682
+    }
+  },
+  "runtimeCommit": "7f79a5fd6ab0aa13fda8eebb9c754dceb638bc7a",
+  "url": "https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.145",
+  "pagesBuild": {
+    "commit": "7f79a5fd6ab0aa13fda8eebb9c754dceb638bc7a",
+    "error": {
+      "message": null
+    },
+    "status": "built",
+    "updated_at": "2026-12-18T17:38:31Z"
   }
 }

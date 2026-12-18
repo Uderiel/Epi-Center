@@ -1,3 +1,11 @@
+## v1.0.145 · Daily Needs · Published 18 December 2026
+
+[Play v1.0.145](https://uderiel.github.io/Epi-Center/rebuild/title-screen/?v=1.0.145)
+
+GitHub Pages deployed [the approved game build](https://github.com/Uderiel/Epi-Center/commit/7f79a5fd6ab0aa13fda8eebb9c754dceb638bc7a). All 682 public files matched the client manifest, including the 24 day and night views and both World Bible copies. The live build passed 124 desktop and phone checks for startup, navigation, shopping, staff behavior, conversion, artwork, privacy, and susceptibility.
+
+Local testing passed 4,915 named checks across 377 suites. The release used isolated test saves and AI-off browser sessions. The AI worker is unchanged. Earlier release notes below are historical.
+
 ## Epi-Center v1.0.145 · Daily Needs
 
 This update builds on v1.0.144 and preserves the Pet Boutique and existing saves.
